@@ -37,3 +37,18 @@ build/
 
 ### Mac OS ###
 .DS_Store
+/.idea/codeInsightSettings.xml
+/combined_output.csv
+/combined_records.csv
+/.idea/copilot.data.migration.agent.xml
+/.idea/copilot.data.migration.ask.xml
+/.idea/copilot.data.migration.ask2agent.xml
+/.idea/copilot.data.migration.edit.xml
+/DRG_AT_2025.csv
+/DRG_AT_2026.csv
+/DRG_AT_AMB_2025.csv
+/DRG_AT_AMB_2026.csv
+/DRG_AT_Ambu_2026.csv
+/.idea/encodings.xml
+/.idea/misc.xml
+/.idea/vcs.xml
