@@ -1,4 +1,42 @@
-public static void main(String[] args) {
-    System.out.println("Hello, World!");
+import java.io.IOException;
+import java.nio.file.Paths;
+import java.util.Calendar;
+import java.util.Date;
+import java.util.HashMap;
+import java.util.List;
 
+public class Main {
+    
+    public static void main(String[] args) throws IOException {
+
+        var importDir = args[0];
+
+        var ldfFile = Paths.get(importDir, "ldflist.dat").toString();
+        var treelistFile = Paths.get(importDir, "treelist.dat").toString();
+        Calendar cal = Calendar.getInstance();
+        cal.setTime(new Date());
+        var year = cal.get(Calendar.YEAR) + 1;
+        LDFCreator.createDrgAT20XxCsv(ldfFile, treelistFile, year);
+
+    }
+    
+    
+    private static void printRecords(List<HashMap<String, String>> records, DataTypeDefinition dataTypeDefinition) {
+        for (var record : records) {
+            printRecord(record, dataTypeDefinition);
+        }
+    }
+    
+    private static void printRecord(HashMap<String, String> record) {
+        for (var entry : record.entrySet()) {
+            System.out.print(entry.getKey() + ": " +  entry.getValue() + ", ");
+        }
+        System.out.println("\r");
+    }
+    private static void printRecord(HashMap<String, String> record, DataTypeDefinition dataTypeDefinition) {
+        for (var column : dataTypeDefinition.getColumnDefinitions()) {
+            System.out.print(record.get(column.name()) + ", ");
+        }
+        System.out.println("\r");
+    }
 }
