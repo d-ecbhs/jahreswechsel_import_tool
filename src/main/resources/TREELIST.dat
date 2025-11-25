@@ -1,0 +1,538 @@
+AMG00.90 Ambulanter Kontakt mit anderen, nicht-tagesklinischen Leistungen aus dem stationären Bepunktungsmodell                                                 A
+AMG20.05 Ambulante Tagesbehandlung in der Psychiatrie                                                                                                           A
+AMG20.06 Ambulante tagesstrukturierende Behandlung in der Psychiatrie                                                                                           A
+AMG20.07 Ambulante Tagesbehandlung in der Kinder- und Jugendpsychiatrie (KJP)                                                                                   A
+AMG20.08 Ambulante tagesstrukturierende Behandlung in der Kinder- und Jugendpsychiatrie (KJP)                                                                   A
+AMG20.11 Ambulante Tagesbehandlung in der Akutgeriatrie/Remobilisation (AG/R)                                                                                   A
+AMG20.12 Ambulante Tagesbehandlung auf einer Einheit für PSO (Erwachsene)                                                                                       A
+AMG20.13 Ambulante Tagesbehandlung auf einer Einheit für PSO (Kinder und Jugendliche)                                                                           A
+AMG21.15 Andere, zusätzliche oder begleitende onkologische Therapie - Antimykotika                                                                              A
+AMG21.25 Andere, zusätzliche oder begleitende onkologische Therapie - antivirale Therapie                                                                       A
+AMG21.51 Zusätzliche onkologische Therapie - bestrahltes Erythrozytenkonzentrat                                                                                 A
+AMG21.52 Zusätzliche onkologische Therapie - Leukozytenkonzentrat                                                                                               A
+AMG21.53 Behandlung mit unspezifischen IgG 10-35g                                                                                                               A
+AMG21.54 Behandlung mit unspezifischen IgG > 35g                                                                                                                A
+AMG21.55 Antilymphozytenglobulin bei aplastischer Anämie                                                                                                        A
+APG00.00 Ambulanter Kontakt ohne codierte Leistungen                                                                                                            A
+APG00.11 Ambulanter Kontakt mit sonstigen Diagnostik/Therapie-Leistungen                                                                                        A
+APG00.12 Ambulanter Kontakt mit sonstigen operativen Leistungen                                                                                                 A
+APG00.30 Fachspezifische Konsultation                                                                                                                           A
+APG01.00 Ambulante Diagnostik/Therapie - Nervensystem, Psyche                                                                                                   A
+APG01.01 Spezielle Diagnostik - Nervensystem                                                                                                                    A
+APG01.02 Spezielle neurophysiologische Diagnostik (Langzeit-EEG)                                                                                                A
+APG01.03 Spezielle Diagnostik - Nervensystem (Magnetenzephalographie)                                                                                           A
+APG01.04 Schlaflabor                                                                                                                                            A
+APG01.10 Strukturierte Diagnostik/Therapie/Nachsorge bei neurologischen Erkrankungen                                                                            A
+APG01.21 Spezielle Diagnostik/Therapie - Psyche                                                                                                                 A
+APG01.31 Transkranielle Magnetstimulation                                                                                                                       A
+APG01.32 Elektrokonvulsionstherapie                                                                                                                             A
+APG02.00 Ambulante Diagnostik/Therapie - Auge                                                                                                                   A
+APG02.01 Spezielle Diagnostik - Auge                                                                                                                            A
+APG02.11 Spezielle Therapien - Auge                                                                                                                             A
+APG02.12 Lasertherapie - Auge                                                                                                                                   A
+APG02.13 Photodynamische Therapie der Makula                                                                                                                    A
+APG02.14 Intravitreale Injektion mit Anti-VEGF                                                                                                                  A
+APG02.15 Kryokoagulation der Netzhaut                                                                                                                           A
+APG02.21 Orthoptik                                                                                                                                              A
+APG03.00 Ambulante Diagnostik/Therapie - Ohr                                                                                                                    A
+APG03.01 Spezielle Diagnostik/Therapie - Ohr                                                                                                                    A
+APG03.10 Ambulante Diagnostik/Therapie - Nase/Rachen/Kehlkopf                                                                                                   A
+APG03.11 Spezielle Diagnostik/Therapie - Nase/Rachen                                                                                                            A
+APG03.12 Spezielle Diagnostik/Therapie - Kehlkopf                                                                                                               A
+APG03.21 Ambulante Eingriffe - Ohr/Nase/Rachen                                                                                                                  A
+APG03.25 Ambulante Eingriffe - Kehlkopf/Trachea                                                                                                                 A
+APG03.31 Logopädisch-phoniatrische Diagnostik/Therapie (einzel)                                                                                                 A
+APG03.50 Ambulante Diagnostik/Therapie - Mundhöhle/Zähne/Kiefer                                                                                                 A
+APG03.51 Spezielle Diagnostik/Therapie - Mundhöhle/Zähne/Kiefer                                                                                                 A
+APG03.61 Kieferorthopädische Behandlung                                                                                                                         A
+APG04.00 Ambulante Diagnostik/Therapie - Atmung, Respirationstrakt                                                                                              A
+APG04.01 Spezielle Diagnostik - Atmung, Respirationstrakt                                                                                                       A
+APG05.00 Ambulante Diagnostik/Therapie - Blut/Herz/Kreislauf                                                                                                    A
+APG05.01 Spezielle Diagnostik - Herz/Kreislauf                                                                                                                  A
+APG05.11 Ambulante Eingriffe - Venen                                                                                                                            A
+APG06.01 Spezielle Diagnostik/Therapie - Diabetes mellitus                                                                                                      A
+APG07.00 Ambulante Diagnostik/Therapie - Gastrointestinaltrakt                                                                                                  A
+APG07.01 Spezielle Diagnostik - Gastrointestinaltrakt 1                                                                                                         A
+APG07.02 Spezielle Diagnostik - Gastrointestinaltrakt 2                                                                                                         A
+APG07.11 Ambulante Eingriffe - Gastrointestinaltrakt                                                                                                            A
+APG08.00 Ambulante Diagnostik/Therapie - Urogenitaltrakt                                                                                                        A
+APG08.02 Zystomanometrie                                                                                                                                        A
+APG08.03 Videourodynamik                                                                                                                                        A
+APG08.11 Ambulante Eingriffe - Urogenitaltrakt 1                                                                                                                A
+APG08.12 Ambulante Eingriffe - Urogenitaltrakt 2                                                                                                                A
+APG08.21 Spezielle Diagnostik - Schwangerschaft/Geburt                                                                                                          A
+APG08.22 Invasive Diagnostik - Schwangerschaft/Geburt                                                                                                           A
+APG08.25 Spezielle Therapie - Schwangerschaft/Geburt                                                                                                            A
+APG09.00 Ambulante Diagnostik/Therapie - Haut/Allergie                                                                                                          A
+APG09.01 Spezielle Diagnostik - Haut/Allergie                                                                                                                   A
+APG09.11 Ambulante Eingriffe - Haut/Weichteile/Knochen                                                                                                          A
+APG09.12 Photodynamische Therapie                                                                                                                               A
+APG09.21 Spezielle Eingriffe - Haut/Weichteile                                                                                                                  A
+APG10.11 Reposition/Fixation                                                                                                                                    A
+APG10.12 Ambulante Eingriffe – Bewegungsapparat                                                                                                                 A
+APG12.11 CT und CT-Angio                                                                                                                                        A
+APG12.12 CT gezielte Interventionen                                                                                                                             A
+APG12.21 MR und MR-Angio                                                                                                                                        A
+APG12.22 MR gezielte Interventionen                                                                                                                             A
+APG12.23 Funktionelle Magnetresonanztomographie                                                                                                                 A
+APG12.41 Phlebographie                                                                                                                                          A
+APG12.51 Punktionen/Drainagen/Infiltrationen 1                                                                                                                  A
+APG12.52 Punktionen/Drainagen/Infiltrationen 2                                                                                                                  A
+APG12.53 Punktionen/Drainagen/Infiltrationen 3                                                                                                                  A
+APG12.54 Stereotaktische Mammabiopsie                                                                                                                           A
+APG12.55 Spezielle Gewebemarkierungen                                                                                                                           A
+APG12.60 Röntgen                                                                                                                                                A
+APG12.61 Konventionelles Röntgen                                                                                                                                A
+APG12.62 Funktionelles Röntgen                                                                                                                                  A
+APG12.71 Sonographie                                                                                                                                            A
+APG14.01 Nuklearmedizinische Diagnostik 1                                                                                                                       A
+APG14.02 Nuklearmedizinische Diagnostik 2                                                                                                                       A
+APG14.03 Nuklearmedizinische Diagnostik 3                                                                                                                       A
+APG14.04 Nuklearmedizinische Diagnostik 4                                                                                                                       A
+APG15.01 Endoskopische Diagnostik/Therapie GIT                                                                                                                  A
+APG15.02 Endoskopische Diagnostik/Therapie UGT1                                                                                                                 A
+APG15.03 Endoskopische Mukosaresektion                                                                                                                          A
+APG15.04 Bronchoskopie                                                                                                                                          A
+APG15.05 Endoskopische Interventionen 1                                                                                                                         A
+APG15.06 Endoskopische Diagnostik/Therapie UGT2                                                                                                                 A
+APG15.08 Endoskopie des Dünndarms                                                                                                                               A
+APG18.00 Physikalische und andere Therapie                                                                                                                      A
+APG18.01 Ergotherapie/Physiotherapie (einzel)                                                                                                                   A
+APG18.02 Ambulant durchgeführte Schulungen                                                                                                                      A
+APG18.04 Entwicklungsdiagnostik                                                                                                                                 A
+APG18.06 Ambulante hyperbare Oxygenierung                                                                                                                       A
+APG18.07 Komplexe physikalische Therapie                                                                                                                        A
+APG18.10 Ergotherapie/Physiotherapie/logopäd.-phoniatr. Therapie (Gruppe)                                                                                       A
+APG18.50 Ambulante Diagnostik/Therapie - allgemein                                                                                                              A
+APG18.60 Opferschutz                                                                                                                                            A
+APG21.01 Beobachtung/Therapie/Nachsorge bei Kindern mit spezifischen Erkrankungen                                                                               A
+APG21.02 Ambulante Besuche mit spezifischer Pharmakotherapie bei Kindern mit seltenen Erkrankungen                                                              A
+APG23.01 Anästhesie durch Anästhesisten                                                                                                                         A
+APG23.02 Spezielle Schmerztherapie                                                                                                                              A
+APG24.00 Labordiagnostik                                                                                                                                        A
+APG25.00 Histologische/zytologische Diagnostik                                                                                                                  A
+HDG01.01 Infektiöse Erkrankung des Gehirns/Rückenmarks und seiner Häute                                                                                         S
+HDG01.02 Maligne Neoplasien - Nervensystem                                                                                                                      S
+HDG01.03 Benigne Neoplasien und Abszesse - Nervensystem                                                                                                         S
+HDG01.04 Zerebrale Degeneration/Kindheit                                                                                                                        S
+HDG01.05 Systematrophien und andere Degenerationen des Nervensystems                                                                                            S
+HDG01.06 Parkinson-Syndrom                                                                                                                                      S
+HDG01.07 Andere extrapyramidale Erkrankungen                                                                                                                    S
+HDG01.08 Essentieller Tremor/Tick                                                                                                                               S
+HDG01.09 Hereditäre und idiopathische Erkrankungen                                                                                                              S
+HDG01.10 Multiple Sklerose und andere demyelinisierende Erkrankungen des zentralen Nervensystems                                                                S
+HDG01.11 Zerebrale Kinderlähmung                                                                                                                                S
+HDG01.12 Epilepsie                                                                                                                                              S
+HDG01.13 Primäre Kopfschmerzen                                                                                                                                  S
+HDG01.14 Erkrankungen der Hirnnerven                                                                                                                            S
+HDG01.15 Erkrankungen der Spinalnerven/Nervenwurzeln                                                                                                            S
+HDG01.16 Mononeuropathien                                                                                                                                       S
+HDG01.17 Erkrankungen der Nervengeflechte                                                                                                                       S
+HDG01.18 Polyneuropathien                                                                                                                                       S
+HDG01.19 Myasthenie und akute Polyradikuloneuritis                                                                                                              S
+HDG01.20 Subarachnoidalblutung                                                                                                                                  S
+HDG01.21 Intrazerebrale Blutungen                                                                                                                               S
+HDG01.22 Ischämische zerebrale Erkrankungen                                                                                                                     S
+HDG01.23 Transiente ischämische Attacken                                                                                                                        S
+HDG01.24 Andere Hirngefäßerkrankungen und Spätfolgen                                                                                                            S
+HDG01.25 Kongenitale Anomalien - Nervensystem                                                                                                                   S
+HDG01.26 Schädelfrakturen                                                                                                                                       S
+HDG01.27 Frakturen und Luxationen der Wirbelsäule mit/ohne Rückenmarksverletzungen                                                                              S
+HDG01.28 Commotio cerebri                                                                                                                                       S
+HDG01.29 Contusio cerebri                                                                                                                                       S
+HDG01.30 Spätfolgen von Verletzungen des Nervensystems                                                                                                          S
+HDG01.31 Sonstige Erkrankungen - Nervensystem                                                                                                                   S
+HDG01.32 Lokale und pseudoradikuläre Syndrome der Wirbelsäule                                                                                                   S
+HDG01.33 Myelopathien unterschiedlicher Genese                                                                                                                  S
+HDG01.34 Chronische Schmerzsyndrome                                                                                                                             S
+HDG02.01 Infektionen im Nasen-/Rachenbereich                                                                                                                    S
+HDG02.02 Maligne Neoplasien - HNO                                                                                                                               S
+HDG02.03 Benigne Neoplasien - HNO                                                                                                                               S
+HDG02.04 Erkrankungen des Ohres/Mittelohres                                                                                                                     S
+HDG02.06 Komplizierte Mittelohraffektionen                                                                                                                      S
+HDG02.07 Otoneuropathien                                                                                                                                        S
+HDG02.08 Sonstige Erkrankungen Nase, Nasennebenhöhlen, Rachen                                                                                                   S
+HDG02.09 Akute Affektionen Nase, NNH, Rachen, obere Luftwege                                                                                                    S
+HDG02.10 Chronische Affektionen der Nase                                                                                                                        S
+HDG02.11 Chronische Rachenaffektionen                                                                                                                           S
+HDG02.12 Chronische Affektionen des Larynx                                                                                                                      S
+HDG02.13 Kongenitale Anomalien im HNO-Bereich                                                                                                                   S
+HDG02.14 Traumen im HNO-Bereich                                                                                                                                 S
+HDG03.01 Maligne Neoplasien des Auges                                                                                                                           S
+HDG03.02 Operative Diagnosen am Auge                                                                                                                            S
+HDG03.03 Augen-Diagnosen I                                                                                                                                      S
+HDG03.04 Augen-Diagnosen II                                                                                                                                     S
+HDG03.05 Augen-Diagnosen III                                                                                                                                    S
+HDG03.06 Augen-Diagnosen IV                                                                                                                                     S
+HDG03.07 Augen-Diagnosen V                                                                                                                                      S
+HDG03.08 Augen-Diagnosen VI                                                                                                                                     S
+HDG04.01 Akute Affektionen der Mundhöhle                                                                                                                        S
+HDG04.02 Sonstige Erkrankungen Zähne/Zahnhalteapparat/Mundhöhle                                                                                                 S
+HDG04.03 Krankheiten der Kiefer                                                                                                                                 S
+HDG04.04 Dentofaziale Anomalien                                                                                                                                 S
+HDG04.05 Frakturen der Gesichtsknochen                                                                                                                          S
+HDG05.01 Tuberkulose                                                                                                                                            S
+HDG05.02 Akute Affektionen der mittleren Atemwege und Atelektase                                                                                                S
+HDG05.03 Pneumonie und Bronchiolitis                                                                                                                            S
+HDG05.04 Chronische Bronchialerkrankungen und Emphysem                                                                                                          S
+HDG05.05 Maligne Neoplasien der unteren Atmungsorgane                                                                                                           S
+HDG05.06 Benigne Neoplasien der unteren Atmungsorgane                                                                                                           S
+HDG05.07 Diffuse Lungenparenchymerkrankungen                                                                                                                    S
+HDG05.08 Erkrankungen des Pleuraraumes                                                                                                                          S
+HDG05.09 Kongenitale Anomalien der Atmungsorgane                                                                                                                S
+HDG05.10 Larynx- Thoraxverletzungen außer Herz                                                                                                                  S
+HDG05.11 Affektionen der Atmungsorgane                                                                                                                          S
+HDG06.02 Hypertonie                                                                                                                                             S
+HDG06.03 Linksherzinsuffizienz und akute Herzerkrankungen                                                                                                       S
+HDG06.04 Chronische Herzerkrankungen                                                                                                                            S
+HDG06.05 Akute entzündliche Herzkrankheiten                                                                                                                     S
+HDG06.06 Herzklappenfehler und Kardiomyopathie                                                                                                                  S
+HDG06.07 Komplizierte Herzrhythmusstörungen                                                                                                                     S
+HDG06.08 Herzrhythmusstörungen                                                                                                                                  S
+HDG06.09 Aortenaneurysmen, andere Affektionen der Aorta                                                                                                         S
+HDG06.10 Symptome und Zustände betreffend Herz und Kreislauf                                                                                                    S
+HDG06.11 Kongenitale Anomalien des Herzens und der großen Gefäße                                                                                                S
+HDG07.01 Nichtentzündliche Affektionen der Arterien, außer Aorta                                                                                                S
+HDG07.02 Entzündliche Affektionen der Arterien                                                                                                                  S
+HDG07.04 Affektionen der Venen                                                                                                                                  S
+HDG07.05 Komplizierte Affektionen der Venen                                                                                                                     S
+HDG07.06 Verletzung der peripheren Blutgefäße                                                                                                                   S
+HDG07.07 Affektionen des Lymphsystems                                                                                                                           S
+HDG08.01 Maligne Neoplasien des Gastrointestinums                                                                                                               S
+HDG08.02 Maligne Neoplasien Leber, Galle, Pankreas                                                                                                              S
+HDG08.03 Benigne Neoplasien des Gastrointestinaltrakts                                                                                                          S
+HDG08.04 Einfache Affektionen Ösophagus, Magen, Duodenum                                                                                                        S
+HDG08.05 Komplizierte Affektionen Ösophagus, Magen, Duodenum                                                                                                    S
+HDG08.06 Appendicitis und Darmdivertikel                                                                                                                        S
+HDG08.07 Komplizierte abdominale Hernien                                                                                                                        S
+HDG08.08 Chronisch entzündliche Darmerkrankung                                                                                                                  S
+HDG08.09 Malabsorption                                                                                                                                          S
+HDG08.10 Komplizierte Darmerkrankungen                                                                                                                          S
+HDG08.11 Sonstige Magen-Darm Affektionen                                                                                                                        S
+HDG08.12 Komplizierte anorektale Erkrankungen                                                                                                                   S
+HDG08.13 Andere anorektale Erkrankungen                                                                                                                         S
+HDG08.14 Akute Hepatitis                                                                                                                                        S
+HDG08.15 Erkrankungen von Leber, Galle, Pankreas                                                                                                                S
+HDG08.16 Komplizierte Erkrankungen von Leber, Galle, Pankreas                                                                                                   S
+HDG08.17 Kongenitale Anomalien des Verdauungstraktes                                                                                                            S
+HDG08.18 Symptome und Zustände betreffend Verdauungssystem                                                                                                      S
+HDG08.19 Verletzung intraabdominaler Organe und Blutgefäße                                                                                                      S
+HDG09.01 Andere Infektionen der Urogenitalorgane                                                                                                                S
+HDG09.02 Maligne Neoplasien der Harnblase, Niere, anderer Harnorgane                                                                                            S
+HDG09.03 Benigne Neoplasien der Niere und anderer Harnorgane                                                                                                    S
+HDG09.04 Nephropathie                                                                                                                                           S
+HDG09.05 Urethralsyndrom                                                                                                                                        S
+HDG09.06 Nephropathie mit schweren systemischen Komplikationen                                                                                                  S
+HDG09.07 Nephrolithiasis                                                                                                                                        S
+HDG09.08 Affektionen der ableitenden Harnwege                                                                                                                   S
+HDG09.09 Verletzungen der Beckenorgane und Niere                                                                                                                S
+HDG10.01 Maligne Neoplasien der Prostata, Hoden, Penis, andere                                                                                                  S
+HDG10.02 Benigne Neoplasien der Genitalorgane                                                                                                                   S
+HDG10.03 Erkrankungen der Prostata und der äußeren Genitale                                                                                                     S
+HDG10.04 Affektionen der äußeren Genitale                                                                                                                       S
+HDG10.05 Verletzungen der Genitalorgane                                                                                                                         S
+HDG11.01 Maligne Neoplasien der weiblichen Genitalorgane                                                                                                        S
+HDG11.02 Benigne Neoplasien der weiblichen Genitalorgane                                                                                                        S
+HDG11.03 Akute entzündliche Erkrankungen der weiblichen Genitalorgane                                                                                           S
+HDG11.04 Chronische entzündliche Erkrankungen der weiblichen Genitalorgane                                                                                      S
+HDG11.05 Lageanomalien des Uterus                                                                                                                               S
+HDG11.06 Nichtentzündliche Affektionen der Adnexe                                                                                                               S
+HDG11.07 Funktionelle Störungen der weiblichen Genitalorgane                                                                                                    S
+HDG11.08 Nichtentzündliche Affektionen des Uterus, Vagina, Vulva inklusive Dysplasien                                                                           S
+HDG11.09 Sonstige Erkrankungen der weiblichen Genitalorgane                                                                                                     S
+HDG11.10 Kongenitale Anomalien der weiblichen Genitalorgane                                                                                                     S
+HDG12.01 Abortus                                                                                                                                                S
+HDG12.03 Blutung in der Spätschwangerschaft                                                                                                                     S
+HDG12.04 Komplikationen in der Schwangerschaft und im Wochenbett                                                                                                S
+HDG12.07 Peri-/postpartale Komplikationen                                                                                                                       S
+HDG13.01 Schwere fetale Schädigungen                                                                                                                            S
+HDG13.02 Leichte fetale Schädigungen                                                                                                                            S
+HDG14.01 Maligne Neoplasien von Knochen, Bindegewebe und Weichteilen                                                                                            S
+HDG14.02 Benigne Neoplasien von Knochen, Bindegewebe und Weichteilen                                                                                            S
+HDG14.03 Osteomyelitis und akute Arthritis                                                                                                                      S
+HDG14.04 Chronisch entzündliche und degenerative Erkrankungen am Bewegungsapparat                                                                               S
+HDG14.05 Affektionen der Weichteile am Bewegungsapparat                                                                                                         S
+HDG14.06 Anomalien und Deformitäten des Bewegungsapparates                                                                                                      S
+HDG14.07 Andere Affektionen am Bewegungsapparat                                                                                                                 S
+HDG14.08 Spätfolgen von Verletzungen von Muskeln, Skelett, Bindegewebe, Haut                                                                                    S
+HDG15.01 Frakturen der oberen Extremität, außer Hand                                                                                                            S
+HDG15.02 Frakturen Hand/Vorfuß                                                                                                                                  S
+HDG15.03 Frakturen der unteren Extremität/Becken, außer Vorfuß                                                                                                  S
+HDG15.04 Luxationen, Distorsionen, Kontusionen, Quetschungen                                                                                                    S
+HDG15.05 Kniegelenkschädigungen                                                                                                                                 S
+HDG15.06 Hautverletzungen, Verbrennungen Grad I-II                                                                                                              S
+HDG15.07 Verbrennungen großflächig, Grad III-IV                                                                                                                 S
+HDG15.08 Traumatische Amputationen                                                                                                                              S
+HDG16.01 Komplizierte Infektionen des Verdauungstraktes                                                                                                         S
+HDG16.02 Andere Infektionen des Verdauungstraktes                                                                                                               S
+HDG16.03 Bakterielle Zoonosen                                                                                                                                   S
+HDG16.04 Andere bakterielle Krankheiten                                                                                                                         S
+HDG16.05 Komplizierte bakterielle Infektionen, Sepsis                                                                                                           S
+HDG16.06 Virusinfektionen                                                                                                                                       S
+HDG16.07 Nichtheimische Infektionen durch Protozoen                                                                                                             S
+HDG16.08 Mykosen                                                                                                                                                S
+HDG16.09 Andere infektiöse und parasitäre Krankheiten                                                                                                           S
+HDG16.10 Helminthosen                                                                                                                                           S
+HDG16.11 Befunde und Zustände betreffend Infektionen                                                                                                            S
+HDG16.12 AIDS-Erkrankung                                                                                                                                        S
+HDG16.13 HIV-Infektion und assoziierte Erkrankungen                                                                                                             S
+HDG17.01 Akute Leukämie                                                                                                                                         S
+HDG17.02 Hochmaligne Non-Hodgkin Lymphome                                                                                                                       S
+HDG17.03 Morbus Hodgkin                                                                                                                                         S
+HDG17.04 Andere hämatologische Neoplasien                                                                                                                       S
+HDG17.05 Mangelanämien                                                                                                                                          S
+HDG17.06 Andere Erkrankungen des Blutes                                                                                                                         S
+HDG17.07 Aplastische Anämien                                                                                                                                    S
+HDG17.08 Koagulopathien                                                                                                                                         S
+HDG18.01 Maligne Neoplasien anderer endokriner Drüsen                                                                                                           S
+HDG18.02 Benigne Neoplasien anderer endokriner Drüsen                                                                                                           S
+HDG18.03 Erkrankungen der Schilddrüse und Nebenschilddrüse                                                                                                      S
+HDG18.04 Diabetisches Koma u. komplizierte Stoffwechselstörungen                                                                                                S
+HDG18.05 Erkrankungen der Bauchspeicheldrüse                                                                                                                    S
+HDG18.06 Sekretionsstörungen der Hypophyse und Nebenniere                                                                                                       S
+HDG18.07 Funktionsstörungen der Gonaden                                                                                                                         S
+HDG18.08 Andere endokrine Störungen                                                                                                                             S
+HDG18.09 Mangelerkrankungen und Störungen des Flüssigkeitshaushaltes                                                                                            S
+HDG18.10 Stoffwechselstörungen                                                                                                                                  S
+HDG19.03 Andere Erkrankungen der Mamma                                                                                                                          S
+HDG19.04 Virale Infektionen der Haut                                                                                                                            S
+HDG19.05 Geschlechtskrankheiten                                                                                                                                 S
+HDG19.06 Einfache Mykosen                                                                                                                                       S
+HDG19.07 Komplizierte Affektionen der Haut                                                                                                                      S
+HDG19.08 Einfache Affektionen der Haut                                                                                                                          S
+HDG19.09 Kollagenosen und Sarkoidose                                                                                                                            S
+HDG19.10 Maligne Neoplasien der Haut                                                                                                                            S
+HDG19.11 Benigne Neoplasien der Haut                                                                                                                            S
+HDG19.12 Maligne Neoplasien der Mamma                                                                                                                           S
+HDG19.13 Benigne Neoplasien der Mamma                                                                                                                           S
+HDG20.01 Alzheimersche Krankheit und nicht-vaskuläre Demenzen                                                                                                   S
+HDG20.02 Demenzen mit psychiatrischen Syndromen                                                                                                                 S
+HDG20.03 Vaskuläre Demenz                                                                                                                                       S
+HDG20.04 Alkoholentzugssyndrom und -psychosen                                                                                                                   S
+HDG20.06 Drogenentzugssyndrome und -psychosen                                                                                                                   S
+HDG20.08 Akute exogene Reaktionstypen/ Psychogene Reaktion                                                                                                      S
+HDG20.09 Schizophrene Psychosen                                                                                                                                 S
+HDG20.10 Affektive Psychosen                                                                                                                                    S
+HDG20.11 Psychosen des Kindesalters                                                                                                                             S
+HDG20.12 Neurosen/Persönlichkeitsstörungen/Eßstörungen                                                                                                          S
+HDG20.13 Alkoholismus                                                                                                                                           S
+HDG20.14 Medikamenten-, Drogenabhängigkeit                                                                                                                      S
+HDG20.15 Funktionelle Störungen psychischen Ursprungs                                                                                                           S
+HDG20.16 Spezielle emotionale Störungen des Kindes- und Jugendalters                                                                                            S
+HDG20.17 Oligophrenien                                                                                                                                          S
+HDG21.01 Vergiftungen                                                                                                                                           S
+HDG21.03 Toxische Wirkungen exogener Noxen                                                                                                                      S
+HDG22.01 Schwerwiegende akute Zustände und Komplikationen                                                                                                       S
+HDG22.03 Tod und Todesursachen                                                                                                                                  S
+HDG22.04 Komplikationen nach Verletzungen und chirurgischen Eingriffen                                                                                          S
+HDG22.05 Schädigungen durch äußere Einflüsse                                                                                                                    S
+HDG23.02 Verdacht auf Neoplasie                                                                                                                                 S
+HDG23.03 Andere Faktoren zur Inanspruchnahme des Gesundheitswesens                                                                                              S
+HDG24.01 Chromosomenanomalien                                                                                                                                   S
+HDG24.02 Andere kongenitale Anomalien                                                                                                                           S
+HDG24.03 Sonstige unspezifische Befunde                                                                                                                         S
+MEL01.01 Eingriffe an der Schädeldecke                                                                                                                          S
+MEL01.02 Eingriffe am Gehirnschädel und oberflächliche intrakranielle Eingriffe, stereotaktische Eingriffe                                                      S
+MEL01.03 Tiefe intrakranielle Eingriffe I                                                                                                                       S
+MEL01.04 Tiefe intrakranielle Eingriffe II                                                                                                                      S
+MEL01.06 Laminektomien und Bandscheiben-Eingriffe / Eingriffe bei Sakralteratom                                                                                 S
+MEL01.07 Eingriffe am Rückenmark und seinen Hüllen                                                                                                              S
+MEL01.08 Funktionelle Eingriffe an Rückenmark, Nerven und vegetativem Nervensystem / Implantation von Pumpensystemen                                            S
+MEL01.09 Eingriffe zur Stabilisierung der Wirbelsäule I                                                                                                         S
+MEL01.10 Eingriffe zur Stabilisierung der Wirbelsäule II                                                                                                        S
+MEL01.11 Zervikale Bandscheiben-Operation                                                                                                                       S
+MEL01.12 Implantation von Elektroden zur Epilepsiediagnostik                                                                                                    S
+MEL01.13 Implantation von Elektroden zur Hinterstrangstimulation und Stimulation peripherer Nerven                                                              S
+MEL01.14 Implantation von Elektroden zur Tiefenhirnstimulation                                                                                                  S
+MEL01.15 Implantation eines Impulsgenerators am Nervensystem                                                                                                    S
+MEL01.16 Implantation eines Systems zur N. Vagusstimulation                                                                                                     S
+MEL01.17 Minimal-invasive Eingriffe im Bereich der Wirbelsäule                                                                                                  S
+MEL01.18 Komplexe Eingriffe an der Wirbelsäule                                                                                                                  S
+MEL01.19 Teilimplantation eines Impulsgenerators                                                                                                                S
+MEL01.20 Transkranielle Eingriffe                                                                                                                               S
+MEL02.01 Eingriffe an den peripheren Nerven                                                                                                                     S
+MEL02.02 Funktionell-plastische Eingriffe mit Beteiligung der peripheren Nerven                                                                                 S
+MEL02.03 Kleine Eingriffe an Bindegewebe, Haut und Weichteilen                                                                                                  S
+MEL02.04 Plexuseingriffe                                                                                                                                        S
+MEL03.01 Osteotomie, Resektion und Osteosynthese am Gesichtsschädel und Kiefer                                                                                  S
+MEL03.02 Rekonstruktive Eingriffe an Gesicht, Lippen und Mundhöhle                                                                                              S
+MEL03.03 Eingriff zur Korrektur von Deformitäten an Ober- und Unterkiefer                                                                                       S
+MEL03.04 Eingriffe zur Korrektur kraniofazialer Deformitäten                                                                                                    S
+MEL04.01 Eingriffe am äußeren Ohr und Mittelohr, Eingriffe zur Versorgung einer Liquorrhoe                                                                      S
+MEL04.02 Eingriffe am intrakraniellen Innenohr                                                                                                                  S
+MEL04.03 Eingriffe an der Nase und Nasennebenhöhlen                                                                                                             S
+MEL04.04 Tonsillektomie, Adenotomie, Paracentese                                                                                                                S
+MEL04.05 Mikrochirurgische und endoskopische Eingriffe an den Nasennebenhöhlen                                                                                  S
+MEL04.06 Eingriffe an den Speicheldrüsen                                                                                                                        S
+MEL04.07 Komplexe Eingriffe am Hals und den oberen Atemwegen                                                                                                    S
+MEL04.08 Eingriffe an den oberen Atemwegen                                                                                                                      S
+MEL04.09 Cochlearimplantat und elektronisches Mittelohrimplantat                                                                                                S
+MEL04.10 Eingriffe an der Schilddrüse und Nebenschilddrüse                                                                                                      S
+MEL05.01 Eingriffe am Ösophagus, Magen und Zwerchfell                                                                                                           S
+MEL05.02 Ösophagusresektion                                                                                                                                     S
+MEL05.03 Magenteilresektion                                                                                                                                     S
+MEL05.04 Totale und subtotale Gastrektomie                                                                                                                      S
+MEL05.05 Cholezystektomie                                                                                                                                       S
+MEL05.06 Eingriffe am Gallengangsystem                                                                                                                          S
+MEL05.07 Eingriffe an Milz, Leber, Duodenum und Pankreas                                                                                                        S
+MEL05.08 Eingriffe am Pankreas                                                                                                                                  S
+MEL06.01 Appendektomie                                                                                                                                          S
+MEL06.02 Eingriffe an Dünndarm und Dickdarm                                                                                                                     S
+MEL06.03 Eingriffe an Dickdarm und Rektum                                                                                                                       S
+MEL06.04 Komplexe Eingriffe an Dickdarm und Rektum                                                                                                              S
+MEL06.05 Eingriffe an der Bauchwand, Laparotomie                                                                                                                S
+MEL06.06 Eingriffe bei Bauchwandhernien, Leistenhernien beim Kind                                                                                               S
+MEL06.08 Komplexe Eingriffe an Rektum und Anus                                                                                                                  S
+MEL06.09 Eingriffe an Rektum und Anus                                                                                                                           S
+MEL06.11 Laparoskopie diagnostisch/therapeutisch                                                                                                                S
+MEL07.01 Anatomische Lungenresektion                                                                                                                            S
+MEL07.02 Einfache thoraxchirurgische Eingriffe                                                                                                                  S
+MEL07.03 Erweiterte anatomische Lungenresektionen                                                                                                               S
+MEL07.04 Eingriffe an der Thoraxwand                                                                                                                            S
+MEL07.05 Implantation eines Zwerchfell-Schrittmachers                                                                                                           S
+MEL07.06 Bronchoskopische Lungenvolumenreduktion                                                                                                                S
+MEL08.01 Eingriffe am Herzen ohne Herz-Lungen-Maschine                                                                                                          S
+MEL08.02 Koronare Revaskularisation und andere Eingriffe am Herzen mit HLM                                                                                      S
+MEL08.03 Eingriffe an den Herzklappen und Aorta ascendens mit HLM                                                                                               S
+MEL08.05 Rekonstruktion der Aorta ascendens und des Aortenbogens mit Kreislaufstillstand, Korrektur komplexer Herzfehler                                        S
+MEL08.06 Ventrikelersatz                                                                                                                                        S
+MEL08.07 Rekonstruktionen an der thorakalen-thorakoabdominellen Aorta                                                                                           S
+MEL08.08 Thorakoskopische Eingriffe                                                                                                                             S
+MEL08.09 Implantation eines Aortenstents                                                                                                                        S
+MEL08.10 Implantation eines Systems zur extrakorporalen Membranoxygenierung (ECMO)                                                                              S
+MEL08.11 Implantation eines herzunterstützenden Systems                                                                                                         S
+MEL09.01 Rekonstruktionen an den peripheren Gefäßen                                                                                                             S
+MEL09.02 Rekonstruktionen an der abdominellen Aorta und den viszeralen Gefäßen                                                                                  S
+MEL09.03 Eingriffe an den peripheren Gefäßen                                                                                                                    S
+MEL09.04 Isolierte Organperfusion                                                                                                                               S
+MEL09.05 Implantation eines Loop-Recorders                                                                                                                      S
+MEL10.01 Implantation eines Schrittmachers                                                                                                                      S
+MEL10.02 Implantation eines Defibrillators                                                                                                                      S
+MEL10.03 Implantation von Systemen zur kardialen Resynchronisation                                                                                              S
+MEL10.04 Implantation eines automatischen Kardioverters -Defibrillators mit kardialer Resynchronisationsfunktion                                                S
+MEL10.05 Extraktion von Schrittmachersonden                                                                                                                     S
+MEL11.01 Eingriffe an Niere und Harnleiter I                                                                                                                    S
+MEL11.02 Komplexe Eingriffe an der Harnblase                                                                                                                    S
+MEL11.03 Eingriffe an Niere und Harnleiter II                                                                                                                   S
+MEL11.04 Eingriffe an Niere und Harnleiter III                                                                                                                  S
+MEL11.05 Eingriffe an Harnblase und Urethra                                                                                                                     S
+MEL11.06 Funktionseingriffe an Harnblase und Urethra                                                                                                            S
+MEL11.07 Transurethrale Resektion der Harnblase                                                                                                                 S
+MEL12.01 Prostatektomie                                                                                                                                         S
+MEL12.02 Implantation Penisprothese                                                                                                                             S
+MEL12.03 Transurethrale Resektion der Prostata                                                                                                                  S
+MEL12.04 Eingriffe am äußeren männlichen Genitale                                                                                                               S
+MEL12.05 Einfache Eingriffe am äußeren männlichen Genitale                                                                                                      S
+MEL13.01 Komplexe Hysterektomien / intraabdominelle Tumorreduktion                                                                                              S
+MEL13.02 Eingriffe am Uterus                                                                                                                                    S
+MEL13.03 Laparoskopische Eingriffe an den weiblichen Beckenorganen                                                                                              S
+MEL13.04 Eingriffe an den weiblichen Beckenorganen und Beckenboden I                                                                                            S
+MEL13.05 Eingriffe an den weiblichen Beckenorganen und Beckenboden II                                                                                           S
+MEL13.06 Hysterektomien                                                                                                                                         S
+MEL13.07 Einfache Eingriffe am Uterus                                                                                                                           S
+MEL13.09 Entbindung                                                                                                                                             S
+MEL13.10 Eingriffe an den Adnexen                                                                                                                               S
+MEL13.13 Fetoskopische Eingriffe                                                                                                                                S
+MEL14.01 Osteosynthesen und Osteotomien an Schulter, Oberarm und Ellbogen                                                                                       S
+MEL14.02 Eingriffe an Schulter, Oberarm und Ellbogen                                                                                                            S
+MEL14.03 Eingriffe an Unterarm, Handwurzel und Hand                                                                                                             S
+MEL14.04 Endoprothetik des Schultergelenks                                                                                                                      S
+MEL14.05 Endoprothetik des Ellbogengelenks                                                                                                                      S
+MEL14.06 Endoprothetik der Hand                                                                                                                                 S
+MEL14.07 Teilendoprothetik des Hüftgelenks                                                                                                                      S
+MEL14.08 Totalendoprothetik des Hüftgelenks                                                                                                                     S
+MEL14.09 Teilendoprothetik des Kniegelenks                                                                                                                      S
+MEL14.10 Totalendoprothetik des Kniegelenks                                                                                                                     S
+MEL14.11 Endoprothetik des Sprunggelenks                                                                                                                        S
+MEL14.12 Wechsel von Prothesenteilen                                                                                                                            S
+MEL14.13 Komplexe Eingriffe an Knie und Unterschenkel                                                                                                           S
+MEL14.14 Eingriffe an Knie und Unterschenkel                                                                                                                    S
+MEL14.15 Eingriffe an Fuß, Mittelfuß und Zehen                                                                                                                  S
+MEL14.16 Amputationen                                                                                                                                           S
+MEL14.17 Komplexe Eingriffe am Beckenring                                                                                                                       S
+MEL14.18 Eingriffe an Hüfte und Oberschenkel                                                                                                                    S
+MEL14.19 Replantationseingriffe                                                                                                                                 S
+MEL14.21 Arthroskopische Eingriffe                                                                                                                              S
+MEL14.22 Eingriffe an Bewegungsapparat und Haut                                                                                                                 S
+MEL14.23 Entfernung von Osteosynthesematerial                                                                                                                   S
+MEL14.24 Komplexe plastische Eingriffe an der Haut/ Lappenchirurgie                                                                                             S
+MEL14.25 Komplexe orthopädische Eingriffe                                                                                                                       S
+MEL14.26 Implantation von Spezialprothesen                                                                                                                      S
+MEL14.27 Endoprothetik Mittelfuß und Zehen                                                                                                                      S
+MEL14.28 Endoprothetik des Kiefergelenks                                                                                                                        S
+MEL15.01 Plastische Eingriffe am äußeren Auge                                                                                                                   S
+MEL15.02 Eingriffe an der Orbita und am Bulbus                                                                                                                  S
+MEL15.03 Schiel-Operationen                                                                                                                                     S
+MEL15.04 Glaukom-Operationen                                                                                                                                    S
+MEL15.05 Katarakt-Operationen                                                                                                                                   S
+MEL15.06 Eingriffe an der Hornhaut                                                                                                                              S
+MEL15.07 Eingriffe an der Netzhaut und am Glaskörper                                                                                                            S
+MEL16.01 Resektionen an der Mamma                                                                                                                               S
+MEL16.02 Plastische Eingriffe an der Mamma                                                                                                                      S
+MEL17.01 Lymphadenektomien                                                                                                                                      S
+MEL17.02 Komplexe Lymphoadenektomien, Entfernung retroperitonealer Raumforderungen                                                                              S
+MEL17.03 Rekonstruktive Eingriffe am Lymphsystem                                                                                                                S
+MEL18.02 Implantation der Niere                                                                                                                                 S
+MEL18.03 Implantation von Leber/Dünndarm                                                                                                                        S
+MEL18.04 Implantation des Pankreas                                                                                                                              S
+MEL18.05 Implantation des Herzens                                                                                                                               S
+MEL18.06 Implantation der Lunge                                                                                                                                 S
+MEL18.07 Implantation von Herz und Lunge                                                                                                                        S
+MEL19.01 Radiochirurgie mit Gammastrahlen                                                                                                                       S
+MEL20.01 Interventionelle Radiologie an den Gefäßen                                                                                                             S
+MEL20.02 Radiofrequenztherapie                                                                                                                                  S
+MEL21.01 Interventionelle Kardiologie - Koronarangiografie                                                                                                      S
+MEL21.03 Interventionelle Kardiologie - Alternative Revaskularisationsverfahren                                                                                 S
+MEL21.04 Interventionelle Kardiologie - Rhythmologie                                                                                                            S
+MEL21.05 Interventionelle Kardiologie - Vitientherapie                                                                                                          S
+MEL21.08 Interventionelle Kardiologie - Thrombusaspiration                                                                                                      S
+MEL21.10 Interventionelle Kardiologie - Distale Protektion                                                                                                      S
+MEL21.11 Interventionelle Kardiologie - Revaskularisation                                                                                                       S
+MEL22.01 Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe A                                                                                           S
+MEL22.02 Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe B                                                                                           S
+MEL22.03 Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe C                                                                                           S
+MEL22.04 Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe D                                                                                           S
+MEL22.05 Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe E                                                                                           S
+MEL22.06 Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe F                                                                                           S
+MEL22.08 Allogene Stammzelltransplantation - verwandte Spender                                                                                                  S
+MEL22.09 Allogene Stammzelltransplantation - unverwandte Spender                                                                                                S
+MEL22.10 Autologe Stammzelltransplantation                                                                                                                      S
+MEL22.11 Gewinnung von Stammzellen aus Knochenmark/Blut - ohne Purging                                                                                          S
+MEL22.13 Andere, zusätzliche oder begleitende onkologische Therapie - Zytokine                                                                                  S
+MEL22.14 Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper                                                                    S
+MEL22.16 Fortsetzung einer Chemotherapie oder Verabreichen nicht kostenrelevanter Zytostatika                                                                   S
+MEL22.18 Zellseperator-Thrombozytenkonzentrat von Einzelspendern                                                                                                S
+MEL22.19 Spezifische Gammaglobulin-Verabreichung nach Stammzelltransplantation                                                                                  S
+MEL22.20 Gabe von Einzelfaktorkonzentraten bei angeborenen Gerinnungsstörungen und Hemmkörperhämophilie                                                         S
+MEL22.21 Graft versus Host Erkrankung (GvHD)                                                                                                                    S
+MEL22.22 Andere spezifische Tumortherapie                                                                                                                       S
+MEL22.23 Radioaktiv markierte Antikörper                                                                                                                        S
+MEL22.24 Verabreichung von Spenderlymphozyten nach allogener Stammzelltransplantation                                                                           S
+MEL22.26 Andere, zusätzliche oder begleitende onkologische Therapien - Sonstige                                                                                 S
+MEL22.27 Onkologische Immuntherapie                                                                                                                             S
+MEL22.28 Pädiatrische onkologische Therapie - Basistherapie                                                                                                     S
+MEL22.29 Pädiatrische onkologische Therapie - spezielle Therapie                                                                                                S
+MEL22.30 Verabreichung von modifizierten Zellen                                                                                                                 S
+MEL22.31 Lokoregionale Hyperthermie                                                                                                                             S
+MEL23.01 Alkoholentwöhnung im Turnus 6 bis 12 Wochen                                                                                                            S
+MEL23.02 Drogenentwöhnungen auf Drogenstationen                                                                                                                 S
+MEL24.01 Nierenersatztherapie                                                                                                                                   S
+MEL24.02 Plasmapherese, Plasmafiltration                                                                                                                        S
+MEL24.03 Adsorptionssystem und Dialyse albumingebundener Substanzen                                                                                             S
+MEL24.04 Photopherese                                                                                                                                           S
+MEL25.02 Brachytherapie                                                                                                                                         S
+MEL25.04 Radionuklidtherapie I                                                                                                                                  S
+MEL25.05 Radionuklidtherapie II                                                                                                                                 S
+MEL25.06 Implantation von radioaktiven Prostataseeds                                                                                                            S
+MEL25.07 Intraoperative Radiotherapie                                                                                                                           S
+MEL25.08 Konventionelle Teletherapie                                                                                                                            S
+MEL25.09 Intensitätsmodulierte Teletherapie und stereotaktische Radiochirurgie                                                                                  S
+MEL25.10 Ergänzende Verfahren in der Strahlentherapie                                                                                                           S
+MEL26.01 Systemische Lysetherapie                                                                                                                               S
+MEL26.02 Akute Insulttherapie auf Schlaganfalleinheiten (stroke unit)                                                                                           S
+MEL27.01 Hyperbare Oxygenation                                                                                                                                  S
+MEL29.01 Extrakorporale/endoskopische Steinbehandlung                                                                                                           S
+MEL29.02 Therapeutische ERCP / endoskopische Prothesenimplantation                                                                                              S
+MEL30.01 AIDS-Behandlung                                                                                                                                        S
+MEL32.01 Behandlung in der PSO im Turnus (Erwachsene)                                                                                                           S
+MEL32.03 Behandlung in der PSO im Turnus (Kinder und Jugendliche)                                                                                               S
