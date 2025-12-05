@@ -1,3 +1,8 @@
+package LKF;
+
+import io.DatReader;
+import io.DataRow;
+import io.DataTypeDefinition;
 import org.jetbrains.annotations.NotNull;
 
 import java.io.BufferedWriter;
@@ -6,10 +11,7 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.charset.Charset;
 import java.text.DecimalFormat;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.function.Function;
 import java.util.function.Predicate;
 
@@ -25,17 +27,17 @@ public class LDFCreator {
             "AMG",
             "APG"
     );
-    private static final Predicate<? super Map<String, String>> AmbulantFilter = record -> {
+    private static final Predicate<? super DataRow> AmbulantFilter = record -> {
                 String group = record.get("Gruppe");
                 return AmbulantCodePrefix.stream().anyMatch(group::startsWith);
             };
     
-    private static final Function<Map<String,String>,Map<String,String>> MapAmbulantRecords = record -> Map.of("Kurz", record.get("Kurz"), "Bezeichnung", record.get("Bezeichnung"));
+    private static final Function<DataRow,Map<String,String>> MapAmbulantRecords = record -> Map.of("Kurz", record.get("Kurz"), "Bezeichnung", record.get("Bezeichnung"));
     
 
     public static void createDrgAT20XxCsv(final @NotNull String ldfFile, final @NotNull String treelistFile, final int year) throws IOException {
-        var ldfRecords = DatReader.readDatFile(ldfFile, DataTypeDefinition.LDFLIST_DEFINITION);
-        var treelistRecords = DatReader.readDatFile(treelistFile, DataTypeDefinition.TREELIST_DEFINITION);
+        var ldfRecords = DatReader.readDatFile(ldfFile, LKFDataTypeDefinitions.LDFLIST_DEFINITION);
+        var treelistRecords = DatReader.readDatFile(treelistFile, LKFDataTypeDefinitions.TREELIST_DEFINITION);
 
         var combined = beideMappenInEine(ldfRecords, treelistRecords);
         var ambulantRecords = combined.stream().filter(AmbulantFilter).map(MapAmbulantRecords).distinct().toList();
@@ -48,15 +50,18 @@ public class LDFCreator {
         }
     }
 
-    private static ArrayList<Map<String, String>> beideMappenInEine(List<Map<String, String>> ldfRecords, List<Map<String, String>> treelistRecords) {
+    private static ArrayList<DataRow> beideMappenInEine(List<DataRow> ldfRecords, List<DataRow> treelistRecords) {
 
-        var result = new ArrayList<Map<String, String>>();
+        var result = new ArrayList<DataRow>();
         for (var ldfRecord : ldfRecords) {
             var group = ldfRecord.get("Gruppe");
             var treeListRecord = treelistRecords.stream().filter(record -> record.get("Gruppe").equals(group)).findFirst().get();
-
-            DecimalFormat df = new DecimalFormat("#.##");
-            var combinedRecord = new HashMap<String, String>();
+            var df = DecimalFormat.getInstance(Locale.US);
+           // DecimalFormat df = new DecimalFormat("#.##");
+            df.setMinimumFractionDigits(0);
+            var combinedRecord = new DataRow(List.of(
+                    "Kurz", "Partition", "Bezeichnung", "DRGCW", "UGV", "OGV", "DVWD", "Gruppe"
+            ));
             combinedRecord.put("Kurz", group);
             combinedRecord.put("Partition", ldfRecord.get("Knoten"));
             combinedRecord.put("Bezeichnung", treeListRecord.get("Bezeichnung"));
@@ -71,38 +76,51 @@ public class LDFCreator {
         return result;
     }
     
-    private static void exportAmbulanteLKF(final @NotNull String outputfilename, List<Map<String, String>> combinedRecords) throws IOException {
-        var file = new File(outputfilename);
-        var fileWriter = new BufferedWriter(new FileWriter(file, Charset.forName("Cp1252")));
-        for (var record : combinedRecords) {
-            fileWriter.write("EXTERNALSERVICE;" + record.get("Kurz") + ";;");
-            fileWriter.newLine();
-            fileWriter.write("EXTERNALSERVICETEXT;" + record.get("Bezeichnung") + ";de");
-            fileWriter.newLine();
+    private static void exportAmbulanteLKF(final @NotNull String outputfilename, List<Map<String,String>> combinedRecords) throws IOException {
+        try (var fileWriter = new BufferedWriter(new FileWriter(outputfilename, Charset.forName("Cp1252")))) {
+            for (var record : combinedRecords) {
+                fileWriter.write("EXTERNALSERVICE;" + record.get("Kurz") + ";;");
+                fileWriter.newLine();
+                fileWriter.write("EXTERNALSERVICETEXT;" + record.get("Bezeichnung") + ";de");
+                fileWriter.newLine();
+            }
         }
-        fileWriter.close();
     }
     
-    private static void exportStationäreLKF(final @NotNull String outputfilename, List<Map<String, String>> combinedRecords) throws IOException {
-        var file = new File(outputfilename);
-        var fileWriter = new BufferedWriter(new FileWriter(file, ANSI));
-        writeHeaderStationär(fileWriter);
-        for (var record : combinedRecords) {
-            fileWriter.write("EXTERNALSERVICE;" + record.get("Kurz") + record.get("Partition") + ";;");
-            fileWriter.newLine();
-            fileWriter.write("EXTERNALSERVICETEXT;" + record.get("Bezeichnung") + " / " + record.get("Partition") + ";de");
-            fileWriter.newLine();
-            fileWriter.write("PRICEDRG;1;" + record.get("DRGCW").replace(',', '.') + ";");
-            fileWriter.write(record.get("DVWD").replace(',', '.') + ";");
-            fileWriter.write(record.get("UGV").replace(',', '.') + ";;");
-            fileWriter.write(record.get("OGV").replace(',', '.') + ";;;;;");
-            fileWriter.write(";;;;");
-            fileWriter.write(";");
-            fileWriter.newLine();
+    private static void exportStationäreLKF(final @NotNull String outputfilename, List<DataRow> combinedRecords) throws IOException {
+        try (var fileWriter = new BufferedWriter(new FileWriter(outputfilename, ANSI))) {
+            writeHeaderStationär(fileWriter);
+            for (var record : combinedRecords) {
+                fileWriter.write(getExternalserivce(record));
+                fileWriter.newLine();
+                fileWriter.write(getExternalserviceText(record));
+                fileWriter.newLine();
+                fileWriter.write(getPriceDrg(record));
+                fileWriter.newLine();
+            }
         }
-        fileWriter.close();
     }
 
+    private static String getExternalserivce(DataRow record) {
+        return String.format("EXTERNALSERVICE;%s%s;;", 
+                record.get("Kurz"), 
+                record.get("Partition"));
+    }
+
+    private static String getExternalserviceText(DataRow record) {
+        return String.format("EXTERNALSERVICETEXT;%s / %s;de", 
+                record.get("Bezeichnung"), 
+                record.get("Partition"));
+    }
+    
+    private static String getPriceDrg(DataRow record) {
+        return String.format("PRICEDRG;1;%s;%s;%s;;%s;;;;;;;;;;", 
+                record.get("DRGCW").replace(',', '.'), 
+                record.get("DVWD"), 
+                record.get("UGV"), 
+                record.get("OGV"));
+    }
+    
     private static void writeHeaderStationär(BufferedWriter fileWriter) throws IOException {
         fileWriter.write("MDC;LDF");
         fileWriter.newLine();

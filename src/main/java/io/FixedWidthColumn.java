@@ -1,4 +1,4 @@
-// java
+package io;// java
 /**
  * Repräsentiert eine fixe Spalte in einer Fixed‑Width Datei.
  *

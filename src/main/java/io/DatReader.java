@@ -1,3 +1,5 @@
+package io;
+
 import java.io.*;
 import java.nio.charset.Charset;
 import java.util.HashMap;
@@ -7,7 +9,7 @@ import org.jetbrains.annotations.NotNull;
 
 public class DatReader {
 
-    private static final Charset ANSI = Charset.forName("Cp1252");
+    public static final Charset ANSI = Charset.forName("Cp1252");
 
     private static final char EN_DASH = '\u2013';
     private static final char MINUS = '-';
@@ -25,11 +27,10 @@ public class DatReader {
         this.skipFirstLine = skipFirstLine;
     }
 
-    public List<Map<String, String>> readFile() throws IOException {
-        var file = new File(filepath);
-        List<Map<String, String>> records = new java.util.ArrayList<>();
+    public List<DataRow> readFile() throws IOException {
+        List<DataRow> records = new java.util.ArrayList<>();
         
-        try (var reader = new BufferedReader(new FileReader(file, ANSI))){
+        try (var reader = new BufferedReader(new FileReader(filepath, ANSI))){
             var line = getNextLine(reader);
             while (line != null) {
 
@@ -40,8 +41,8 @@ public class DatReader {
         return records;
     }
 
-    private Map<String, String> parseLine(final @NotNull String line) {
-        Map<String, String> values = new HashMap<>();
+    private DataRow parseLine(final @NotNull String line) {
+        var values = new DataRow(dataTypeDefinition);
         for (var column : dataTypeDefinition.getColumnDefinitions()) {
             var value = getColumn(column, line);
             values.put(column.name(), value);
@@ -72,7 +73,7 @@ public class DatReader {
         return line.replace(EN_DASH, MINUS);
     }
     
-    public static List<Map<String, String>> readDatFile(final @NotNull String filePath, final @NotNull DataTypeDefinition dataTypeDefinition) throws IOException {
+    public static List<DataRow> readDatFile(final @NotNull String filePath, final @NotNull DataTypeDefinition dataTypeDefinition) throws IOException {
         var datreader = new DatReader(dataTypeDefinition, filePath, false);
         return datreader.readFile();
 

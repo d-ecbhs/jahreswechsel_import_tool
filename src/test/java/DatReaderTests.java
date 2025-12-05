@@ -1,7 +1,9 @@
+import io.DatReader;
+import io.DataTypeDefinition;
+import io.FixedWidthColumn;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-import java.io.IOException;
 import java.nio.charset.Charset;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -30,7 +32,7 @@ public class DatReaderTests {
 
         var records = DatReader.readDatFile(file.toString(), def);
         assertEquals(1, records.size());
-        Map<String, String> rec = records.get(0);
+        var rec = records.get(0);
         assertEquals("abc", rec.get("A"));
         assertEquals("123456", rec.get("B"));
     }

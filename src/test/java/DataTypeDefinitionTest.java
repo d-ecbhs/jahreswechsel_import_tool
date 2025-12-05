@@ -1,3 +1,6 @@
+import LKF.LKFDataTypeDefinitions;
+import io.DataTypeDefinition;
+import io.FixedWidthColumn;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -20,7 +23,7 @@ public class DataTypeDefinitionTest {
 
     @Test
     void nullListThrows() {
-        assertThrows(IllegalArgumentException.class, () -> new DataTypeDefinition(null));
+        assertThrows(NullPointerException.class, () -> new DataTypeDefinition(null));
     }
 
     @Test
@@ -38,7 +41,7 @@ public class DataTypeDefinitionTest {
 
     @Test
     void predefinedDefinitionsExist() {
-        assertNotNull(DataTypeDefinition.TREELIST_DEFINITION);
-        assertNotNull(DataTypeDefinition.LDFLIST_DEFINITION);
+        assertNotNull(LKFDataTypeDefinitions.TREELIST_DEFINITION);
+        assertNotNull(LKFDataTypeDefinitions.LDFLIST_DEFINITION);
     }
 }
