@@ -1,11 +1,11 @@
-package LKF;
+package Austria;
 
 import io.DataTypeDefinition;
 import io.FixedWidthColumn;
 
 import java.util.List;
 
-public class LKFDataTypeDefinitions {
+public class LkfDataTypeDefinitions {
     public static DataTypeDefinition TREELIST_DEFINITION = new DataTypeDefinition(List.of(
             new FixedWidthColumn("Gruppe", 1, 8),
             new FixedWidthColumn("Bezeichnung", 10, 159),
@@ -45,4 +45,6 @@ public class LKFDataTypeDefinitions {
             new FixedWidthColumn("Splitausprägung 7", 314, 323),
             new FixedWidthColumn("Splitbedingung 7", 325, 334)
     ));
+    
+    public static List<String> COMBINED_DEFINITION = List.of("Kurz", "Partition", "Bezeichnung", "DRGCW", "UGV", "OGV", "DVWD", "Gruppe");
 }

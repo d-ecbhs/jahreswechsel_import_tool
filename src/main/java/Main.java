@@ -1,12 +1,9 @@
-import ICD.AustriaICDImportFileGenerator;
 import io.DataTypeDefinition;
 import io.Utils;
 
 import java.io.IOException;
 import java.nio.file.Paths;
 import java.sql.SQLException;
-import java.util.Calendar;
-import java.util.Date;
 import java.util.HashMap;
 import java.util.List;
 

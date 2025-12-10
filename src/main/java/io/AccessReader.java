@@ -1,28 +1,29 @@
 package io;
 
-import org.jetbrains.annotations.NotNull;
+import jakarta.annotation.Nonnull;
+import jdk.jshell.execution.Util;
 
+import java.nio.charset.Charset;
 import java.sql.Connection;
 import java.sql.DriverManager;
-import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.text.MessageFormat;
 import java.util.ArrayList;
-import java.util.List;
-import net.ucanaccess.jdbc.UcanaccessDriver;
 
 public class AccessReader implements AutoCloseable {
 
+    private static final String ACCESS_CONNECTIONSTRING = "jdbc:ucanaccess://%s"; 
+    private static final String SELECT_STATEMENT = "SELECT * FROM [{0}]";
     private static String filePath;
     private Connection connection;
 
-    public AccessReader(final @NotNull String mdbFilePath) throws SQLException {
+    public AccessReader(final @Nonnull String mdbFilePath) throws SQLException {
         filePath = mdbFilePath;
         open();
     }
 
     public void open() throws SQLException {
-        connection = DriverManager.getConnection("jdbc:ucanaccess://" + filePath);
+        connection = DriverManager.getConnection(String.format(ACCESS_CONNECTIONSTRING, filePath));
     }
 
     @Override
@@ -33,22 +34,15 @@ public class AccessReader implements AutoCloseable {
         connection.close();
     }
     
-    public Table readTable(final @NotNull String tableName) {
-        Table result = null;
-        try {
-            result = executeQuery(tableName);
-        } catch (SQLException e) {
-            throw new RuntimeException(e);
-        }
-
-        return  result;
+    public @Nonnull Table readTable(final @Nonnull String tableName) throws SQLException {
+       return executeSelect(tableName);
     }
     
     
-    private Table executeQuery(final @NotNull String tableName) throws SQLException {
+    private @Nonnull Table executeSelect(final @Nonnull String tableName) throws SQLException {
      
         var statement = connection.createStatement();
-        var query = MessageFormat.format("SELECT * FROM [{0}]", tableName);
+        var query = MessageFormat.format(SELECT_STATEMENT, tableName);
         var resultSet = statement.executeQuery(query);
         var metadata = resultSet.getMetaData();
         var columns = new ArrayList<String>();
@@ -59,8 +53,9 @@ public class AccessReader implements AutoCloseable {
         while (resultSet.next()) {
             var row = new DataRow(columns);
             for (var column : columns) {
-                var value = resultSet.getString(column);
-                row.put(column, value != null ? value.trim() : null);
+                var value = resultSet.getString(column).trim();
+                //var value = new String(bytes, Utils.ANSI);
+                row.put(column, value);
             }
             result.addRow(row);
         }

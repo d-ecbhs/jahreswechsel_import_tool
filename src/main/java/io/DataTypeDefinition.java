@@ -1,26 +1,22 @@
 package io;
 
-import org.jetbrains.annotations.NotNull;
+import jakarta.annotation.Nonnull;
 
 import java.util.*;
 
 public class DataTypeDefinition {
 
     private final List<FixedWidthColumn> columnDefinitions;
-    //private HashMap<string, string> values;
 
-    public DataTypeDefinition(@NotNull List<FixedWidthColumn> columnDefinitions) {
+    public DataTypeDefinition(@Nonnull List<FixedWidthColumn> columnDefinitions) {
         validateColumnDefinitions(columnDefinitions);
         this.columnDefinitions = List.copyOf(columnDefinitions);
-        // this.values = new HashMap<string, string>();
     }
 
-    public static void validateColumnDefinitions(List<FixedWidthColumn> columnDefinitions) {
-        Objects.requireNonNull(columnDefinitions, "columnDefinitions must not be null");
+    public static void validateColumnDefinitions(@Nonnull List<FixedWidthColumn> columnDefinitions) {
         if (columnDefinitions.isEmpty()) {
             throw new IllegalArgumentException("columnDefinitions must not be empty");
         }
-        
 
         for (int i = 0; i < columnDefinitions.size(); i++) {
             FixedWidthColumn col = Objects.requireNonNull(columnDefinitions.get(i), "columnDefinitions contains null at index " + i);
@@ -32,8 +28,15 @@ public class DataTypeDefinition {
                 throw new IllegalArgumentException("end must be >= start for column " + name);
             }
         }
+    
+        var overlap = checkIfColumnsDontOverlap(columnDefinitions);
+        if (overlap.isPresent()) {
+            var overlaps = overlap.get();
+            throw new IllegalArgumentException("columns overlap: " + overlaps.first.name + " [" + overlaps.first.start + "," + overlaps.first.end + "] and " + overlaps.second.name + " [" + overlaps.second.start + "," + overlaps.second.end + "]");
+        }
+    }
 
-        // Prüfe Überlappungen: Intervalle [start, end]
+    private static Optional<Overlap> checkIfColumnsDontOverlap(@Nonnull List<FixedWidthColumn> columnDefinitions) {
         List<Interval> intervals = new ArrayList<>();
         for (FixedWidthColumn c : columnDefinitions) {
             intervals.add(new Interval(c.start(), c.end(), c.name()));
@@ -43,24 +46,16 @@ public class DataTypeDefinition {
             Interval prev = intervals.get(i - 1);
             Interval cur = intervals.get(i);
             if (cur.start < prev.end) {
-                throw new IllegalArgumentException("columns overlap: " + prev.name + " [" + prev.start + "," + prev.end + "] and " + cur.name + " [" + cur.start + "," + cur.end + "]");
+                return Optional.of(new Overlap(prev, cur));
             }
         }
+        return Optional.empty();
     }
 
-    private static final class Interval {
-        final int start;
-        final int end;
-        final String name;
+    private record Overlap(Interval first, Interval second) {}
+    private record Interval(int start, int end, String name) { }
 
-        Interval(int start, int end, String name) {
-            this.start = start;
-            this.end = end;
-            this.name = name;
-        }
-    }
-
-    public final List<FixedWidthColumn> getColumnDefinitions() {
+    public final @Nonnull List<FixedWidthColumn> getColumnDefinitions() {
         return columnDefinitions;
     }
 

@@ -1,4 +1,7 @@
 package io;// java
+
+import jakarta.annotation.Nonnull;
+
 /**
  * Repräsentiert eine fixe Spalte in einer Fixed‑Width Datei.
  *
@@ -7,12 +10,9 @@ package io;// java
  * - end ist 1‑basiert und muss >= start sein
  * - für substring: use substring(zeroBasedStart(), zeroBasedEndExclusive())
  */
-public record FixedWidthColumn(String name, int start, int end) {
+public record FixedWidthColumn(@Nonnull String name, int start, int end) {
 
     public FixedWidthColumn {
-        if (name == null || name.isBlank()) {
-            throw new IllegalArgumentException("name must not be null or blank");
-        }
         if (start < 1) {
             throw new IllegalArgumentException("start must be >= 1: " + start);
         }

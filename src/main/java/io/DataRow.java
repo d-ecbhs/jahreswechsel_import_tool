@@ -1,6 +1,6 @@
 package io;
 
-import org.jetbrains.annotations.NotNull;
+import jakarta.annotation.Nonnull;
 
 import java.util.HashMap;
 import java.util.List;
@@ -9,7 +9,12 @@ public class DataRow implements Comparable<DataRow> {
     private final HashMap<String, Integer> columns;
     private String[] content;
 
-    public DataRow(final @NotNull String[] columnNames) {
+    public DataRow(final @Nonnull DataRow dataRow) {
+        columns = dataRow.columns;
+        content = dataRow.content.clone();
+    }
+    
+    public DataRow(final @Nonnull String[] columnNames) {
         this.columns = new HashMap<>();
         content = new String[columnNames.length];
         for (int i = 0; i < columnNames.length; i++) {
@@ -17,14 +22,14 @@ public class DataRow implements Comparable<DataRow> {
         }
     }
     
-    public DataRow(final @NotNull List<String> columnNames) {
+    public DataRow(final @Nonnull List<String> columnNames) {
         this.columns = new HashMap<>();
         content = new String[columnNames.size()];
         for (int i = 0; i < columnNames.size(); i++) {
             columns.put(columnNames.get(i), i);
         }
     }
-    public DataRow(final @NotNull DataTypeDefinition dataTypeDefinition) {
+    public DataRow(final @Nonnull DataTypeDefinition dataTypeDefinition) {
         this.columns = new HashMap<>();
         var colDefs = dataTypeDefinition.getColumnDefinitions();
         content = new String[colDefs.size()];
@@ -33,7 +38,7 @@ public class DataRow implements Comparable<DataRow> {
         }
     }
 
-    public void put(final @NotNull String columnName, final @NotNull String value) {
+    public void put(final @Nonnull String columnName, final @Nonnull String value) {
         if (!columns.containsKey(columnName)) {
             throw new IllegalArgumentException("Column " + columnName + " does not exist in row");
         }
@@ -41,7 +46,7 @@ public class DataRow implements Comparable<DataRow> {
         content[colIndex] = value;
     }
 
-    public String get(final @NotNull String columnName) {
+    public @Nonnull String get(final @Nonnull String columnName) {
         if (!columns.containsKey(columnName)) {
             throw new IllegalArgumentException("Column " + columnName + " does not exist in row");
         }
@@ -49,29 +54,24 @@ public class DataRow implements Comparable<DataRow> {
         return content[colIndex];
     }
 
-    public String get(int columnIndex) {
+    public @Nonnull String get(int columnIndex) {
         if (columnIndex < 0 || columnIndex >= content.length) {
             throw new IndexOutOfBoundsException("Column index " + columnIndex + " is out of bounds");
         }
         return content[columnIndex];
     }
-    /*
-    public void addColumn(final @NotNull String columnName) {
-        columns.put(columnName, columns.size());
-        content = new String[columns.size() + 1];
-        
-    }*/
-
-    @Override
-    public int compareTo(@NotNull DataRow o) {
-        return this.content[0].compareTo(o.content[0]);
-    }
-
-    public void addColumn(final @NotNull  String column, final @NotNull String defaultValue) {
+    
+    public void addColumn(final @Nonnull  String column, final @Nonnull String defaultValue) {
         columns.put(column, columns.size());
         var tmp = new String[columns.size()];
         System.arraycopy(content, 0, tmp, 0, content.length);
         content = tmp;
         content[columns.size() - 1] = defaultValue;
     }
+    
+    @Override
+    public int compareTo(@Nonnull DataRow o) {
+        return this.content[0].compareTo(o.content[0]);
+    }
+  
 }

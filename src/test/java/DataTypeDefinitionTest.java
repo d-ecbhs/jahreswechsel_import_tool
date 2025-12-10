@@ -1,4 +1,4 @@
-import LKF.LKFDataTypeDefinitions;
+import Austria.LkfDataTypeDefinitions;
 import io.DataTypeDefinition;
 import io.FixedWidthColumn;
 import org.junit.jupiter.api.Test;
@@ -41,7 +41,7 @@ public class DataTypeDefinitionTest {
 
     @Test
     void predefinedDefinitionsExist() {
-        assertNotNull(LKFDataTypeDefinitions.TREELIST_DEFINITION);
-        assertNotNull(LKFDataTypeDefinitions.LDFLIST_DEFINITION);
+        assertNotNull(LkfDataTypeDefinitions.TREELIST_DEFINITION);
+        assertNotNull(LkfDataTypeDefinitions.LDFLIST_DEFINITION);
     }
 }
