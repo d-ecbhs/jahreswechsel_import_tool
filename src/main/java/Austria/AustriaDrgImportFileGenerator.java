@@ -90,13 +90,13 @@ public class AustriaDrgImportFileGenerator {
             var group = ldfRecord.get("Gruppe");
             var treeListRecord = treelistRecords.stream().filter(record -> record.get("Gruppe").equals(group)).findFirst().get();
 
-            result.add(extracted(ldfRecord, group, treeListRecord));
+            result.add(createCombinedRecord(ldfRecord, group, treeListRecord));
         }
         result.sort((java.util.Comparator.comparing(record -> record.get("Kurz"))));
         return result;
     }
 
-    private static @Nonnull DataRow extracted(@Nonnull DataRow ldfRecord, @Nonnull String group, @Nonnull DataRow treeListRecord) {
+    private static @Nonnull DataRow createCombinedRecord(@Nonnull DataRow ldfRecord, @Nonnull String group, @Nonnull DataRow treeListRecord) {
         var combinedRecord = new DataRow(LkfDataTypeDefinitions.COMBINED_DEFINITION);
         combinedRecord.put("Kurz", group);
         combinedRecord.put("Partition", ldfRecord.get("Knoten"));

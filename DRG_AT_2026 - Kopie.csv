@@ -1,0 +1,2983 @@
+MDC;LDF
+MDCTEXT;LDF-Pauschale;de
+EXTERNALSERVICE;FEHLER;;
+EXTERNALSERVICETEXT;Keine Zuordnung zu LDF-Pauschalen möglich;de
+EXTERNALSERVICE;PFLEGE;;
+EXTERNALSERVICETEXT;Pflege-Pauschale;de
+EXTERNALSERVICE;KJP;;
+EXTERNALSERVICETEXT;Kinder- und Jugendpsychiatrie Pauschale;de
+EXTERNALSERVICE;VERBLEIB;;
+EXTERNALSERVICETEXT;Überlieger Pauschale (am Jahresende verbleibende Patienten);de
+EXTERNALSERVICE;DIAG0PKT;;
+EXTERNALSERVICETEXT;Ambulante Pauschale;de
+EXTERNALSERVICE;LANGZEIT;;
+EXTERNALSERVICETEXT;Asylierungfall Pauschale;de
+EXTERNALSERVICE;NEURO;;
+EXTERNALSERVICETEXT;Neurologische Pauschale inkl. Neurorehabilitation;de
+EXTERNALSERVICE;GERIAT;;
+EXTERNALSERVICETEXT;Medizinische Geriatrie Pauschale;de
+EXTERNALSERVICE;PALLIAT;;
+EXTERNALSERVICETEXT;Palliativmedizinische Pauschale;de
+EXTERNALSERVICE;REMOB;;
+EXTERNALSERVICETEXT;Remobilisation/Nachsorge Pauschale;de
+EXTERNALSERVICE;HDG01.01A;;
+EXTERNALSERVICETEXT;Infektiöse Erkrankung des Gehirns/Rückenmarks und seiner Häute / A;de
+PRICEDRG;1;6634;10.9;5;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG01.01B;;
+EXTERNALSERVICETEXT;Infektiöse Erkrankung des Gehirns/Rückenmarks und seiner Häute / B;de
+PRICEDRG;1;4881;7.5;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG01.02A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien - Nervensystem / A;de
+PRICEDRG;1;5060;8.5;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG01.02B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien - Nervensystem / B;de
+PRICEDRG;1;4024;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.03A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien und Abszesse - Nervensystem / A;de
+PRICEDRG;1;7114;11.5;6;;17;;;;;;;;;;
+EXTERNALSERVICE;HDG01.03B;;
+EXTERNALSERVICETEXT;Benigne Neoplasien und Abszesse - Nervensystem / B;de
+PRICEDRG;1;3435;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG01.03C;;
+EXTERNALSERVICETEXT;Benigne Neoplasien und Abszesse - Nervensystem / C;de
+PRICEDRG;1;2234;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG01.04A;;
+EXTERNALSERVICETEXT;Zerebrale Degeneration/Kindheit / A;de
+PRICEDRG;1;2463;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG01.05A;;
+EXTERNALSERVICETEXT;Systematrophien und andere Degenerationen des Nervensystems / A;de
+PRICEDRG;1;3539;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG01.05B;;
+EXTERNALSERVICETEXT;Systematrophien und andere Degenerationen des Nervensystems / B;de
+PRICEDRG;1;5050;7.9;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG01.06A;;
+EXTERNALSERVICETEXT;Parkinson-Syndrom / A;de
+PRICEDRG;1;4429;7.5;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG01.07A;;
+EXTERNALSERVICETEXT;Andere extrapyramidale Erkrankungen / A;de
+PRICEDRG;1;4173;6.9;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.07B;;
+EXTERNALSERVICETEXT;Andere extrapyramidale Erkrankungen / B;de
+PRICEDRG;1;2722;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG01.08A;;
+EXTERNALSERVICETEXT;Essentieller Tremor/Tick / A;de
+PRICEDRG;1;3212;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.09A;;
+EXTERNALSERVICETEXT;Hereditäre und idiopathische Erkrankungen / A;de
+PRICEDRG;1;4100;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.09B;;
+EXTERNALSERVICETEXT;Hereditäre und idiopathische Erkrankungen / B;de
+PRICEDRG;1;3167;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.10A;;
+EXTERNALSERVICETEXT;Multiple Sklerose und andere demyelinisierende Erkrankungen des zentralen Nervensystems / A;de
+PRICEDRG;1;4750;7.7;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG01.10B;;
+EXTERNALSERVICETEXT;Multiple Sklerose und andere demyelinisierende Erkrankungen des zentralen Nervensystems / B;de
+PRICEDRG;1;3346;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG01.11A;;
+EXTERNALSERVICETEXT;Zerebrale Kinderlähmung / A;de
+PRICEDRG;1;4043;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.11B;;
+EXTERNALSERVICETEXT;Zerebrale Kinderlähmung / B;de
+PRICEDRG;1;3746;7.6;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG01.12A;;
+EXTERNALSERVICETEXT;Epilepsie / A;de
+PRICEDRG;1;6965;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.12B;;
+EXTERNALSERVICETEXT;Epilepsie / B;de
+PRICEDRG;1;5289;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.12C;;
+EXTERNALSERVICETEXT;Epilepsie / C;de
+PRICEDRG;1;4303;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.12D;;
+EXTERNALSERVICETEXT;Epilepsie / D;de
+PRICEDRG;1;3096;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.12E;;
+EXTERNALSERVICETEXT;Epilepsie / E;de
+PRICEDRG;1;2096;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG01.13A;;
+EXTERNALSERVICETEXT;Primäre Kopfschmerzen / A;de
+PRICEDRG;1;2163;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG01.14A;;
+EXTERNALSERVICETEXT;Erkrankungen der Hirnnerven / A;de
+PRICEDRG;1;2629;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.14B;;
+EXTERNALSERVICETEXT;Erkrankungen der Hirnnerven / B;de
+PRICEDRG;1;3513;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.15A;;
+EXTERNALSERVICETEXT;Erkrankungen der Spinalnerven/Nervenwurzeln / A;de
+PRICEDRG;1;3956;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.15B;;
+EXTERNALSERVICETEXT;Erkrankungen der Spinalnerven/Nervenwurzeln / B;de
+PRICEDRG;1;2961;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.16A;;
+EXTERNALSERVICETEXT;Mononeuropathien / A;de
+PRICEDRG;1;3056;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG01.16B;;
+EXTERNALSERVICETEXT;Mononeuropathien / B;de
+PRICEDRG;1;2556;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.17A;;
+EXTERNALSERVICETEXT;Erkrankungen der Nervengeflechte / A;de
+PRICEDRG;1;2910;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.18A;;
+EXTERNALSERVICETEXT;Polyneuropathien / A;de
+PRICEDRG;1;3476;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.18B;;
+EXTERNALSERVICETEXT;Polyneuropathien / B;de
+PRICEDRG;1;3676;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.19A;;
+EXTERNALSERVICETEXT;Myasthenie und akute Polyradikuloneuritis / A;de
+PRICEDRG;1;6258;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG01.19B;;
+EXTERNALSERVICETEXT;Myasthenie und akute Polyradikuloneuritis / B;de
+PRICEDRG;1;3305;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.20A;;
+EXTERNALSERVICETEXT;Subarachnoidalblutung / A;de
+PRICEDRG;1;7145;9.1;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG01.20B;;
+EXTERNALSERVICETEXT;Subarachnoidalblutung / B;de
+PRICEDRG;1;3850;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.20C;;
+EXTERNALSERVICETEXT;Subarachnoidalblutung / C;de
+PRICEDRG;1;3226;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.21A;;
+EXTERNALSERVICETEXT;Intrazerebrale Blutungen / A;de
+PRICEDRG;1;5580;8.5;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG01.21B;;
+EXTERNALSERVICETEXT;Intrazerebrale Blutungen / B;de
+PRICEDRG;1;4224;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.22A;;
+EXTERNALSERVICETEXT;Ischämische zerebrale Erkrankungen / A;de
+PRICEDRG;1;4561;7.8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG01.23A;;
+EXTERNALSERVICETEXT;Transiente ischämische Attacken / A;de
+PRICEDRG;1;2451;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.24A;;
+EXTERNALSERVICETEXT;Andere Hirngefäßerkrankungen und Spätfolgen / A;de
+PRICEDRG;1;2899;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG01.24B;;
+EXTERNALSERVICETEXT;Andere Hirngefäßerkrankungen und Spätfolgen / B;de
+PRICEDRG;1;2627;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.24C;;
+EXTERNALSERVICETEXT;Andere Hirngefäßerkrankungen und Spätfolgen / C;de
+PRICEDRG;1;3425;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.25A;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien - Nervensystem / A;de
+PRICEDRG;1;3379;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.26A;;
+EXTERNALSERVICETEXT;Schädelfrakturen / A;de
+PRICEDRG;1;3107;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG01.26B;;
+EXTERNALSERVICETEXT;Schädelfrakturen / B;de
+PRICEDRG;1;3136;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG01.27A;;
+EXTERNALSERVICETEXT;Frakturen und Luxationen der Wirbelsäule mit/ohne Rückenmarksverletzungen / A;de
+PRICEDRG;1;3517;6.5;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.27B;;
+EXTERNALSERVICETEXT;Frakturen und Luxationen der Wirbelsäule mit/ohne Rückenmarksverletzungen / B;de
+PRICEDRG;1;2221;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.28A;;
+EXTERNALSERVICETEXT;Commotio cerebri / A;de
+PRICEDRG;1;1824;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG01.29A;;
+EXTERNALSERVICETEXT;Contusio cerebri / A;de
+PRICEDRG;1;2809;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG01.29B;;
+EXTERNALSERVICETEXT;Contusio cerebri / B;de
+PRICEDRG;1;4051;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.30A;;
+EXTERNALSERVICETEXT;Spätfolgen von Verletzungen des Nervensystems / A;de
+PRICEDRG;1;3425;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.31A;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen - Nervensystem / A;de
+PRICEDRG;1;3777;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG01.31B;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen - Nervensystem / B;de
+PRICEDRG;1;1936;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG01.31C;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen - Nervensystem / C;de
+PRICEDRG;1;3996;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG01.31D;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen - Nervensystem / D;de
+PRICEDRG;1;2874;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG01.32A;;
+EXTERNALSERVICETEXT;Lokale und pseudoradikuläre Syndrome der Wirbelsäule / A;de
+PRICEDRG;1;2929;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG01.32B;;
+EXTERNALSERVICETEXT;Lokale und pseudoradikuläre Syndrome der Wirbelsäule / B;de
+PRICEDRG;1;2399;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG01.32C;;
+EXTERNALSERVICETEXT;Lokale und pseudoradikuläre Syndrome der Wirbelsäule / C;de
+PRICEDRG;1;2435;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.33A;;
+EXTERNALSERVICETEXT;Myelopathien unterschiedlicher Genese / A;de
+PRICEDRG;1;2300;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG01.34A;;
+EXTERNALSERVICETEXT;Chronische Schmerzsyndrome / A;de
+PRICEDRG;1;3341;7.2;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG02.01A;;
+EXTERNALSERVICETEXT;Infektionen im Nasen-/Rachenbereich / A;de
+PRICEDRG;1;1960;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG02.02A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien - HNO / A;de
+PRICEDRG;1;3084;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG02.03A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien - HNO / A;de
+PRICEDRG;1;2137;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG02.04A;;
+EXTERNALSERVICETEXT;Erkrankungen des Ohres/Mittelohres / A;de
+PRICEDRG;1;2402;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG02.04B;;
+EXTERNALSERVICETEXT;Erkrankungen des Ohres/Mittelohres / B;de
+PRICEDRG;1;2887;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG02.06A;;
+EXTERNALSERVICETEXT;Komplizierte Mittelohraffektionen / A;de
+PRICEDRG;1;3184;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG02.07A;;
+EXTERNALSERVICETEXT;Otoneuropathien / A;de
+PRICEDRG;1;2240;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG02.08A;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen Nase, Nasennebenhöhlen, Rachen / A;de
+PRICEDRG;1;2390;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG02.08B;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen Nase, Nasennebenhöhlen, Rachen / B;de
+PRICEDRG;1;2010;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG02.09A;;
+EXTERNALSERVICETEXT;Akute Affektionen Nase, NNH, Rachen, obere Luftwege / A;de
+PRICEDRG;1;2086;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG02.09B;;
+EXTERNALSERVICETEXT;Akute Affektionen Nase, NNH, Rachen, obere Luftwege / B;de
+PRICEDRG;1;1977;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG02.10A;;
+EXTERNALSERVICETEXT;Chronische Affektionen der Nase / A;de
+PRICEDRG;1;2052;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG02.11A;;
+EXTERNALSERVICETEXT;Chronische Rachenaffektionen / A;de
+PRICEDRG;1;1805;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG02.12A;;
+EXTERNALSERVICETEXT;Chronische Affektionen des Larynx / A;de
+PRICEDRG;1;1753;2.2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG02.12B;;
+EXTERNALSERVICETEXT;Chronische Affektionen des Larynx / B;de
+PRICEDRG;1;2255;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG02.13A;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien im HNO-Bereich / A;de
+PRICEDRG;1;2900;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG02.13B;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien im HNO-Bereich / B;de
+PRICEDRG;1;2676;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG02.14A;;
+EXTERNALSERVICETEXT;Traumen im HNO-Bereich / A;de
+PRICEDRG;1;1838;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG03.01A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Auges / A;de
+PRICEDRG;1;2277;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG03.02A;;
+EXTERNALSERVICETEXT;Operative Diagnosen am Auge / A;de
+PRICEDRG;1;1947;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG03.03A;;
+EXTERNALSERVICETEXT;Augen-Diagnosen I / A;de
+PRICEDRG;1;2288;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG03.04A;;
+EXTERNALSERVICETEXT;Augen-Diagnosen II / A;de
+PRICEDRG;1;2879;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG03.04B;;
+EXTERNALSERVICETEXT;Augen-Diagnosen II / B;de
+PRICEDRG;1;2767;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG03.05A;;
+EXTERNALSERVICETEXT;Augen-Diagnosen III / A;de
+PRICEDRG;1;1327;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG03.05B;;
+EXTERNALSERVICETEXT;Augen-Diagnosen III / B;de
+PRICEDRG;1;2815;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG03.06A;;
+EXTERNALSERVICETEXT;Augen-Diagnosen IV / A;de
+PRICEDRG;1;2997;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG03.06B;;
+EXTERNALSERVICETEXT;Augen-Diagnosen IV / B;de
+PRICEDRG;1;1760;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG03.07A;;
+EXTERNALSERVICETEXT;Augen-Diagnosen V / A;de
+PRICEDRG;1;3804;7.6;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG03.07B;;
+EXTERNALSERVICETEXT;Augen-Diagnosen V / B;de
+PRICEDRG;1;2645;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG03.08A;;
+EXTERNALSERVICETEXT;Augen-Diagnosen VI / A;de
+PRICEDRG;1;2547;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG04.01A;;
+EXTERNALSERVICETEXT;Akute Affektionen der Mundhöhle / A;de
+PRICEDRG;1;2527;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG04.01B;;
+EXTERNALSERVICETEXT;Akute Affektionen der Mundhöhle / B;de
+PRICEDRG;1;3620;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG04.01C;;
+EXTERNALSERVICETEXT;Akute Affektionen der Mundhöhle / C;de
+PRICEDRG;1;2691;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG04.02A;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen Zähne/Zahnhalteapparat/Mundhöhle / A;de
+PRICEDRG;1;1766;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG04.02B;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen Zähne/Zahnhalteapparat/Mundhöhle / B;de
+PRICEDRG;1;2045;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG04.03A;;
+EXTERNALSERVICETEXT;Krankheiten der Kiefer / A;de
+PRICEDRG;1;2058;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG04.04A;;
+EXTERNALSERVICETEXT;Dentofaziale Anomalien / A;de
+PRICEDRG;1;2832;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG04.04B;;
+EXTERNALSERVICETEXT;Dentofaziale Anomalien / B;de
+PRICEDRG;1;2351;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG04.05A;;
+EXTERNALSERVICETEXT;Frakturen der Gesichtsknochen / A;de
+PRICEDRG;1;2359;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG04.05B;;
+EXTERNALSERVICETEXT;Frakturen der Gesichtsknochen / B;de
+PRICEDRG;1;2136;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG05.01A;;
+EXTERNALSERVICETEXT;Tuberkulose / A;de
+PRICEDRG;1;3547;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.01B;;
+EXTERNALSERVICETEXT;Tuberkulose / B;de
+PRICEDRG;1;9898;15.4;8;;23;;;;;;;;;;
+EXTERNALSERVICE;HDG05.01C;;
+EXTERNALSERVICETEXT;Tuberkulose / C;de
+PRICEDRG;1;2271;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.01D;;
+EXTERNALSERVICETEXT;Tuberkulose / D;de
+PRICEDRG;1;8503;15.9;8;;24;;;;;;;;;;
+EXTERNALSERVICE;HDG05.02A;;
+EXTERNALSERVICETEXT;Akute Affektionen der mittleren Atemwege und Atelektase / A;de
+PRICEDRG;1;2712;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG05.02B;;
+EXTERNALSERVICETEXT;Akute Affektionen der mittleren Atemwege und Atelektase / B;de
+PRICEDRG;1;2694;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG05.02C;;
+EXTERNALSERVICETEXT;Akute Affektionen der mittleren Atemwege und Atelektase / C;de
+PRICEDRG;1;2143;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG05.03A;;
+EXTERNALSERVICETEXT;Pneumonie und Bronchiolitis / A;de
+PRICEDRG;1;9305;13.8;7;;21;;;;;;;;;;
+EXTERNALSERVICE;HDG05.03B;;
+EXTERNALSERVICETEXT;Pneumonie und Bronchiolitis / B;de
+PRICEDRG;1;4046;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG05.03C;;
+EXTERNALSERVICETEXT;Pneumonie und Bronchiolitis / C;de
+PRICEDRG;1;3102;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG05.03D;;
+EXTERNALSERVICETEXT;Pneumonie und Bronchiolitis / D;de
+PRICEDRG;1;2781;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.04A;;
+EXTERNALSERVICETEXT;Chronische Bronchialerkrankungen und Emphysem / A;de
+PRICEDRG;1;3440;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG05.04B;;
+EXTERNALSERVICETEXT;Chronische Bronchialerkrankungen und Emphysem / B;de
+PRICEDRG;1;2903;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG05.04C;;
+EXTERNALSERVICETEXT;Chronische Bronchialerkrankungen und Emphysem / C;de
+PRICEDRG;1;2035;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG05.05A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der unteren Atmungsorgane / A;de
+PRICEDRG;1;3214;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG05.05B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der unteren Atmungsorgane / B;de
+PRICEDRG;1;2824;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.05C;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der unteren Atmungsorgane / C;de
+PRICEDRG;1;3532;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG05.06A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien der unteren Atmungsorgane / A;de
+PRICEDRG;1;2908;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.07A;;
+EXTERNALSERVICETEXT;Diffuse Lungenparenchymerkrankungen / A;de
+PRICEDRG;1;8962;14.5;7;;22;;;;;;;;;;
+EXTERNALSERVICE;HDG05.07B;;
+EXTERNALSERVICETEXT;Diffuse Lungenparenchymerkrankungen / B;de
+PRICEDRG;1;3603;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG05.07C;;
+EXTERNALSERVICETEXT;Diffuse Lungenparenchymerkrankungen / C;de
+PRICEDRG;1;3223;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.08A;;
+EXTERNALSERVICETEXT;Erkrankungen des Pleuraraumes / A;de
+PRICEDRG;1;4997;8.7;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG05.08B;;
+EXTERNALSERVICETEXT;Erkrankungen des Pleuraraumes / B;de
+PRICEDRG;1;3573;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG05.08C;;
+EXTERNALSERVICETEXT;Erkrankungen des Pleuraraumes / C;de
+PRICEDRG;1;2954;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG05.09A;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien der Atmungsorgane / A;de
+PRICEDRG;1;2768;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG05.10A;;
+EXTERNALSERVICETEXT;Larynx- Thoraxverletzungen außer Herz / A;de
+PRICEDRG;1;3572;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG05.10B;;
+EXTERNALSERVICETEXT;Larynx- Thoraxverletzungen außer Herz / B;de
+PRICEDRG;1;2622;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG05.10C;;
+EXTERNALSERVICETEXT;Larynx- Thoraxverletzungen außer Herz / C;de
+PRICEDRG;1;2800;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG05.10D;;
+EXTERNALSERVICETEXT;Larynx- Thoraxverletzungen außer Herz / D;de
+PRICEDRG;1;2050;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG05.11A;;
+EXTERNALSERVICETEXT;Affektionen der Atmungsorgane / A;de
+PRICEDRG;1;11958;19.2;10;;29;;;;;;;;;;
+EXTERNALSERVICE;HDG05.11B;;
+EXTERNALSERVICETEXT;Affektionen der Atmungsorgane / B;de
+PRICEDRG;1;2813;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG05.11C;;
+EXTERNALSERVICETEXT;Affektionen der Atmungsorgane / C;de
+PRICEDRG;1;4462;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG05.11D;;
+EXTERNALSERVICETEXT;Affektionen der Atmungsorgane / D;de
+PRICEDRG;1;2658;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG05.11E;;
+EXTERNALSERVICETEXT;Affektionen der Atmungsorgane / E;de
+PRICEDRG;1;1985;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG06.02A;;
+EXTERNALSERVICETEXT;Hypertonie / A;de
+PRICEDRG;1;2098;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG06.02B;;
+EXTERNALSERVICETEXT;Hypertonie / B;de
+PRICEDRG;1;1902;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03A;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / A;de
+PRICEDRG;1;3757;7.1;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03B;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / B;de
+PRICEDRG;1;2841;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03C;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / C;de
+PRICEDRG;1;3215;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03D;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / D;de
+PRICEDRG;1;2994;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03E;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / E;de
+PRICEDRG;1;2003;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03F;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / F;de
+PRICEDRG;1;2228;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG06.03G;;
+EXTERNALSERVICETEXT;Linksherzinsuffizienz und akute Herzerkrankungen / G;de
+PRICEDRG;1;1919;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG06.04A;;
+EXTERNALSERVICETEXT;Chronische Herzerkrankungen / A;de
+PRICEDRG;1;3669;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG06.04B;;
+EXTERNALSERVICETEXT;Chronische Herzerkrankungen / B;de
+PRICEDRG;1;2790;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG06.04C;;
+EXTERNALSERVICETEXT;Chronische Herzerkrankungen / C;de
+PRICEDRG;1;2958;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG06.04D;;
+EXTERNALSERVICETEXT;Chronische Herzerkrankungen / D;de
+PRICEDRG;1;2536;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG06.04E;;
+EXTERNALSERVICETEXT;Chronische Herzerkrankungen / E;de
+PRICEDRG;1;2324;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG06.05A;;
+EXTERNALSERVICETEXT;Akute entzündliche Herzkrankheiten / A;de
+PRICEDRG;1;8558;16.1;8;;24;;;;;;;;;;
+EXTERNALSERVICE;HDG06.05B;;
+EXTERNALSERVICETEXT;Akute entzündliche Herzkrankheiten / B;de
+PRICEDRG;1;4186;8.2;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG06.05C;;
+EXTERNALSERVICETEXT;Akute entzündliche Herzkrankheiten / C;de
+PRICEDRG;1;2591;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG06.06A;;
+EXTERNALSERVICETEXT;Herzklappenfehler und Kardiomyopathie / A;de
+PRICEDRG;1;2553;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG06.06B;;
+EXTERNALSERVICETEXT;Herzklappenfehler und Kardiomyopathie / B;de
+PRICEDRG;1;2874;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG06.07A;;
+EXTERNALSERVICETEXT;Komplizierte Herzrhythmusstörungen / A;de
+PRICEDRG;1;4792;7.6;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG06.07B;;
+EXTERNALSERVICETEXT;Komplizierte Herzrhythmusstörungen / B;de
+PRICEDRG;1;2619;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG06.07C;;
+EXTERNALSERVICETEXT;Komplizierte Herzrhythmusstörungen / C;de
+PRICEDRG;1;2368;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG06.08A;;
+EXTERNALSERVICETEXT;Herzrhythmusstörungen / A;de
+PRICEDRG;1;2541;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG06.08B;;
+EXTERNALSERVICETEXT;Herzrhythmusstörungen / B;de
+PRICEDRG;1;2091;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG06.09A;;
+EXTERNALSERVICETEXT;Aortenaneurysmen, andere Affektionen der Aorta / A;de
+PRICEDRG;1;3038;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG06.10A;;
+EXTERNALSERVICETEXT;Symptome und Zustände betreffend Herz und Kreislauf / A;de
+PRICEDRG;1;2374;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG06.10B;;
+EXTERNALSERVICETEXT;Symptome und Zustände betreffend Herz und Kreislauf / B;de
+PRICEDRG;1;1792;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG06.11A;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien des Herzens und der großen Gefäße / A;de
+PRICEDRG;1;3744;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG06.11B;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien des Herzens und der großen Gefäße / B;de
+PRICEDRG;1;2584;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG07.01A;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Arterien, außer Aorta / A;de
+PRICEDRG;1;5267;9.5;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG07.01B;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Arterien, außer Aorta / B;de
+PRICEDRG;1;4302;7.7;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG07.01C;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Arterien, außer Aorta / C;de
+PRICEDRG;1;3622;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG07.01D;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Arterien, außer Aorta / D;de
+PRICEDRG;1;3483;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG07.01E;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Arterien, außer Aorta / E;de
+PRICEDRG;1;3618;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG07.01F;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Arterien, außer Aorta / F;de
+PRICEDRG;1;2999;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG07.02A;;
+EXTERNALSERVICETEXT;Entzündliche Affektionen der Arterien / A;de
+PRICEDRG;1;4382;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG07.02B;;
+EXTERNALSERVICETEXT;Entzündliche Affektionen der Arterien / B;de
+PRICEDRG;1;3718;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG07.04A;;
+EXTERNALSERVICETEXT;Affektionen der Venen / A;de
+PRICEDRG;1;4893;9.3;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG07.04B;;
+EXTERNALSERVICETEXT;Affektionen der Venen / B;de
+PRICEDRG;1;2748;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG07.04C;;
+EXTERNALSERVICETEXT;Affektionen der Venen / C;de
+PRICEDRG;1;2291;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG07.05A;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Venen / A;de
+PRICEDRG;1;2398;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG07.06A;;
+EXTERNALSERVICETEXT;Verletzung der peripheren Blutgefäße / A;de
+PRICEDRG;1;2768;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG07.07A;;
+EXTERNALSERVICETEXT;Affektionen des Lymphsystems / A;de
+PRICEDRG;1;2792;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG07.07B;;
+EXTERNALSERVICETEXT;Affektionen des Lymphsystems / B;de
+PRICEDRG;1;2482;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.01A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Gastrointestinums / A;de
+PRICEDRG;1;4229;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.01B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Gastrointestinums / B;de
+PRICEDRG;1;3492;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.01C;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Gastrointestinums / C;de
+PRICEDRG;1;3244;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.01D;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Gastrointestinums / D;de
+PRICEDRG;1;2747;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.01E;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Gastrointestinums / E;de
+PRICEDRG;1;2748;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.01F;;
+EXTERNALSERVICETEXT;Maligne Neoplasien des Gastrointestinums / F;de
+PRICEDRG;1;2307;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.02A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien Leber, Galle, Pankreas / A;de
+PRICEDRG;1;5972;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG08.02B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien Leber, Galle, Pankreas / B;de
+PRICEDRG;1;2726;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.02C;;
+EXTERNALSERVICETEXT;Maligne Neoplasien Leber, Galle, Pankreas / C;de
+PRICEDRG;1;3235;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.03A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien des Gastrointestinaltrakts / A;de
+PRICEDRG;1;2001;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG08.03B;;
+EXTERNALSERVICETEXT;Benigne Neoplasien des Gastrointestinaltrakts / B;de
+PRICEDRG;1;1959;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.04A;;
+EXTERNALSERVICETEXT;Einfache Affektionen Ösophagus, Magen, Duodenum / A;de
+PRICEDRG;1;2864;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.04B;;
+EXTERNALSERVICETEXT;Einfache Affektionen Ösophagus, Magen, Duodenum / B;de
+PRICEDRG;1;2197;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.04C;;
+EXTERNALSERVICETEXT;Einfache Affektionen Ösophagus, Magen, Duodenum / C;de
+PRICEDRG;1;1808;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.05A;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen Ösophagus, Magen, Duodenum / A;de
+PRICEDRG;1;3801;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG08.05B;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen Ösophagus, Magen, Duodenum / B;de
+PRICEDRG;1;4335;6;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG08.05C;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen Ösophagus, Magen, Duodenum / C;de
+PRICEDRG;1;2699;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.06A;;
+EXTERNALSERVICETEXT;Appendicitis und Darmdivertikel / A;de
+PRICEDRG;1;2634;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.07A;;
+EXTERNALSERVICETEXT;Komplizierte abdominale Hernien / A;de
+PRICEDRG;1;2617;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.08A;;
+EXTERNALSERVICETEXT;Chronisch entzündliche Darmerkrankung / A;de
+PRICEDRG;1;5223;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG08.08B;;
+EXTERNALSERVICETEXT;Chronisch entzündliche Darmerkrankung / B;de
+PRICEDRG;1;3113;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.08C;;
+EXTERNALSERVICETEXT;Chronisch entzündliche Darmerkrankung / C;de
+PRICEDRG;1;2224;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG08.08D;;
+EXTERNALSERVICETEXT;Chronisch entzündliche Darmerkrankung / D;de
+PRICEDRG;1;2429;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.09A;;
+EXTERNALSERVICETEXT;Malabsorption / A;de
+PRICEDRG;1;2983;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.10A;;
+EXTERNALSERVICETEXT;Komplizierte Darmerkrankungen / A;de
+PRICEDRG;1;5012;8.5;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG08.10B;;
+EXTERNALSERVICETEXT;Komplizierte Darmerkrankungen / B;de
+PRICEDRG;1;3182;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.10C;;
+EXTERNALSERVICETEXT;Komplizierte Darmerkrankungen / C;de
+PRICEDRG;1;2684;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.10D;;
+EXTERNALSERVICETEXT;Komplizierte Darmerkrankungen / D;de
+PRICEDRG;1;2420;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.11A;;
+EXTERNALSERVICETEXT;Sonstige Magen-Darm Affektionen / A;de
+PRICEDRG;1;2024;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.12A;;
+EXTERNALSERVICETEXT;Komplizierte anorektale Erkrankungen / A;de
+PRICEDRG;1;3001;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.12B;;
+EXTERNALSERVICETEXT;Komplizierte anorektale Erkrankungen / B;de
+PRICEDRG;1;2016;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.13A;;
+EXTERNALSERVICETEXT;Andere anorektale Erkrankungen / A;de
+PRICEDRG;1;2485;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.13B;;
+EXTERNALSERVICETEXT;Andere anorektale Erkrankungen / B;de
+PRICEDRG;1;1992;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.14A;;
+EXTERNALSERVICETEXT;Akute Hepatitis / A;de
+PRICEDRG;1;3519;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG08.14B;;
+EXTERNALSERVICETEXT;Akute Hepatitis / B;de
+PRICEDRG;1;2562;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.15A;;
+EXTERNALSERVICETEXT;Erkrankungen von Leber, Galle, Pankreas / A;de
+PRICEDRG;1;3994;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.15B;;
+EXTERNALSERVICETEXT;Erkrankungen von Leber, Galle, Pankreas / B;de
+PRICEDRG;1;4356;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG08.15C;;
+EXTERNALSERVICETEXT;Erkrankungen von Leber, Galle, Pankreas / C;de
+PRICEDRG;1;6139;8.4;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG08.15D;;
+EXTERNALSERVICETEXT;Erkrankungen von Leber, Galle, Pankreas / D;de
+PRICEDRG;1;3762;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG08.15E;;
+EXTERNALSERVICETEXT;Erkrankungen von Leber, Galle, Pankreas / E;de
+PRICEDRG;1;2225;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG08.15F;;
+EXTERNALSERVICETEXT;Erkrankungen von Leber, Galle, Pankreas / F;de
+PRICEDRG;1;3091;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG08.16A;;
+EXTERNALSERVICETEXT;Komplizierte Erkrankungen von Leber, Galle, Pankreas / A;de
+PRICEDRG;1;4958;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG08.16B;;
+EXTERNALSERVICETEXT;Komplizierte Erkrankungen von Leber, Galle, Pankreas / B;de
+PRICEDRG;1;3275;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG08.16C;;
+EXTERNALSERVICETEXT;Komplizierte Erkrankungen von Leber, Galle, Pankreas / C;de
+PRICEDRG;1;5113;9.5;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG08.17A;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien des Verdauungstraktes / A;de
+PRICEDRG;1;3973;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.18A;;
+EXTERNALSERVICETEXT;Symptome und Zustände betreffend Verdauungssystem / A;de
+PRICEDRG;1;3233;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG08.18B;;
+EXTERNALSERVICETEXT;Symptome und Zustände betreffend Verdauungssystem / B;de
+PRICEDRG;1;2713;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG08.18C;;
+EXTERNALSERVICETEXT;Symptome und Zustände betreffend Verdauungssystem / C;de
+PRICEDRG;1;2108;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG08.19A;;
+EXTERNALSERVICETEXT;Verletzung intraabdominaler Organe und Blutgefäße / A;de
+PRICEDRG;1;4933;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG08.19B;;
+EXTERNALSERVICETEXT;Verletzung intraabdominaler Organe und Blutgefäße / B;de
+PRICEDRG;1;2176;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG09.01A;;
+EXTERNALSERVICETEXT;Andere Infektionen der Urogenitalorgane / A;de
+PRICEDRG;1;4889;6.9;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG09.01B;;
+EXTERNALSERVICETEXT;Andere Infektionen der Urogenitalorgane / B;de
+PRICEDRG;1;3220;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG09.01C;;
+EXTERNALSERVICETEXT;Andere Infektionen der Urogenitalorgane / C;de
+PRICEDRG;1;2675;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.02A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Harnblase, Niere, anderer Harnorgane / A;de
+PRICEDRG;1;2966;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG09.02B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Harnblase, Niere, anderer Harnorgane / B;de
+PRICEDRG;1;3107;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG09.02C;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Harnblase, Niere, anderer Harnorgane / C;de
+PRICEDRG;1;2552;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.03A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien der Niere und anderer Harnorgane / A;de
+PRICEDRG;1;2593;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG09.04A;;
+EXTERNALSERVICETEXT;Nephropathie / A;de
+PRICEDRG;1;3525;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG09.04B;;
+EXTERNALSERVICETEXT;Nephropathie / B;de
+PRICEDRG;1;2900;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG09.04C;;
+EXTERNALSERVICETEXT;Nephropathie / C;de
+PRICEDRG;1;2855;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG09.04D;;
+EXTERNALSERVICETEXT;Nephropathie / D;de
+PRICEDRG;1;2813;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.05A;;
+EXTERNALSERVICETEXT;Urethralsyndrom / A;de
+PRICEDRG;1;3401;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG09.05B;;
+EXTERNALSERVICETEXT;Urethralsyndrom / B;de
+PRICEDRG;1;2468;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.06A;;
+EXTERNALSERVICETEXT;Nephropathie mit schweren systemischen Komplikationen / A;de
+PRICEDRG;1;4038;7.7;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG09.06B;;
+EXTERNALSERVICETEXT;Nephropathie mit schweren systemischen Komplikationen / B;de
+PRICEDRG;1;3429;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG09.07A;;
+EXTERNALSERVICETEXT;Nephrolithiasis / A;de
+PRICEDRG;1;2796;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG09.07B;;
+EXTERNALSERVICETEXT;Nephrolithiasis / B;de
+PRICEDRG;1;2543;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.07C;;
+EXTERNALSERVICETEXT;Nephrolithiasis / C;de
+PRICEDRG;1;1924;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG09.08A;;
+EXTERNALSERVICETEXT;Affektionen der ableitenden Harnwege / A;de
+PRICEDRG;1;2918;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG09.08B;;
+EXTERNALSERVICETEXT;Affektionen der ableitenden Harnwege / B;de
+PRICEDRG;1;3520;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG09.08C;;
+EXTERNALSERVICETEXT;Affektionen der ableitenden Harnwege / C;de
+PRICEDRG;1;2882;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.08D;;
+EXTERNALSERVICETEXT;Affektionen der ableitenden Harnwege / D;de
+PRICEDRG;1;2531;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG09.08E;;
+EXTERNALSERVICETEXT;Affektionen der ableitenden Harnwege / E;de
+PRICEDRG;1;2026;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG09.08F;;
+EXTERNALSERVICETEXT;Affektionen der ableitenden Harnwege / F;de
+PRICEDRG;1;2595;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG09.09A;;
+EXTERNALSERVICETEXT;Verletzungen der Beckenorgane und Niere / A;de
+PRICEDRG;1;3612;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG10.01A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Prostata, Hoden, Penis, andere / A;de
+PRICEDRG;1;3258;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG10.01B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Prostata, Hoden, Penis, andere / B;de
+PRICEDRG;1;2691;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG10.02A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien der Genitalorgane / A;de
+PRICEDRG;1;1911;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG10.03A;;
+EXTERNALSERVICETEXT;Erkrankungen der Prostata und der äußeren Genitale / A;de
+PRICEDRG;1;2631;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG10.03B;;
+EXTERNALSERVICETEXT;Erkrankungen der Prostata und der äußeren Genitale / B;de
+PRICEDRG;1;2559;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG10.03C;;
+EXTERNALSERVICETEXT;Erkrankungen der Prostata und der äußeren Genitale / C;de
+PRICEDRG;1;2302;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG10.04A;;
+EXTERNALSERVICETEXT;Affektionen der äußeren Genitale / A;de
+PRICEDRG;1;2864;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG10.04B;;
+EXTERNALSERVICETEXT;Affektionen der äußeren Genitale / B;de
+PRICEDRG;1;2384;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG10.04C;;
+EXTERNALSERVICETEXT;Affektionen der äußeren Genitale / C;de
+PRICEDRG;1;1790;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG10.05A;;
+EXTERNALSERVICETEXT;Verletzungen der Genitalorgane / A;de
+PRICEDRG;1;2404;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG11.01A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der weiblichen Genitalorgane / A;de
+PRICEDRG;1;3889;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG11.01B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der weiblichen Genitalorgane / B;de
+PRICEDRG;1;3185;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG11.02A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien der weiblichen Genitalorgane / A;de
+PRICEDRG;1;2453;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG11.03A;;
+EXTERNALSERVICETEXT;Akute entzündliche Erkrankungen der weiblichen Genitalorgane / A;de
+PRICEDRG;1;2516;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG11.04A;;
+EXTERNALSERVICETEXT;Chronische entzündliche Erkrankungen der weiblichen Genitalorgane / A;de
+PRICEDRG;1;1580;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG11.04B;;
+EXTERNALSERVICETEXT;Chronische entzündliche Erkrankungen der weiblichen Genitalorgane / B;de
+PRICEDRG;1;2857;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG11.05A;;
+EXTERNALSERVICETEXT;Lageanomalien des Uterus / A;de
+PRICEDRG;1;2798;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG11.06A;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Adnexe / A;de
+PRICEDRG;1;3279;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG11.06B;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen der Adnexe / B;de
+PRICEDRG;1;1926;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG11.07A;;
+EXTERNALSERVICETEXT;Funktionelle Störungen der weiblichen Genitalorgane / A;de
+PRICEDRG;1;1847;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG11.08A;;
+EXTERNALSERVICETEXT;Nichtentzündliche Affektionen des Uterus, Vagina, Vulva inklusive Dysplasien / A;de
+PRICEDRG;1;2329;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG11.09A;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen der weiblichen Genitalorgane / A;de
+PRICEDRG;1;3368;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG11.09B;;
+EXTERNALSERVICETEXT;Sonstige Erkrankungen der weiblichen Genitalorgane / B;de
+PRICEDRG;1;1696;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG11.10A;;
+EXTERNALSERVICETEXT;Kongenitale Anomalien der weiblichen Genitalorgane / A;de
+PRICEDRG;1;2241;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG12.01A;;
+EXTERNALSERVICETEXT;Abortus / A;de
+PRICEDRG;1;2019;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG12.01B;;
+EXTERNALSERVICETEXT;Abortus / B;de
+PRICEDRG;1;1764;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG12.03A;;
+EXTERNALSERVICETEXT;Blutung in der Spätschwangerschaft / A;de
+PRICEDRG;1;2881;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG12.03B;;
+EXTERNALSERVICETEXT;Blutung in der Spätschwangerschaft / B;de
+PRICEDRG;1;2184;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG12.04A;;
+EXTERNALSERVICETEXT;Komplikationen in der Schwangerschaft und im Wochenbett / A;de
+PRICEDRG;1;2930;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG12.04B;;
+EXTERNALSERVICETEXT;Komplikationen in der Schwangerschaft und im Wochenbett / B;de
+PRICEDRG;1;2139;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG12.07A;;
+EXTERNALSERVICETEXT;Peri-/postpartale Komplikationen / A;de
+PRICEDRG;1;2518;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG13.01A;;
+EXTERNALSERVICETEXT;Schwere fetale Schädigungen / A;de
+PRICEDRG;1;36454;60.4;30;;91;;;;;;;;;;
+EXTERNALSERVICE;HDG13.01B;;
+EXTERNALSERVICETEXT;Schwere fetale Schädigungen / B;de
+PRICEDRG;1;22646;37.2;19;;56;;;;;;;;;;
+EXTERNALSERVICE;HDG13.01C;;
+EXTERNALSERVICETEXT;Schwere fetale Schädigungen / C;de
+PRICEDRG;1;17227;28.2;14;;42;;;;;;;;;;
+EXTERNALSERVICE;HDG13.01D;;
+EXTERNALSERVICETEXT;Schwere fetale Schädigungen / D;de
+PRICEDRG;1;13058;19.8;10;;30;;;;;;;;;;
+EXTERNALSERVICE;HDG13.01E;;
+EXTERNALSERVICETEXT;Schwere fetale Schädigungen / E;de
+PRICEDRG;1;7585;11.5;6;;17;;;;;;;;;;
+EXTERNALSERVICE;HDG13.01F;;
+EXTERNALSERVICETEXT;Schwere fetale Schädigungen / F;de
+PRICEDRG;1;3533;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG13.02A;;
+EXTERNALSERVICETEXT;Leichte fetale Schädigungen / A;de
+PRICEDRG;1;2851;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG13.02B;;
+EXTERNALSERVICETEXT;Leichte fetale Schädigungen / B;de
+PRICEDRG;1;2178;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG14.01A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien von Knochen, Bindegewebe und Weichteilen / A;de
+PRICEDRG;1;2296;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG14.01B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien von Knochen, Bindegewebe und Weichteilen / B;de
+PRICEDRG;1;3116;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG14.01C;;
+EXTERNALSERVICETEXT;Maligne Neoplasien von Knochen, Bindegewebe und Weichteilen / C;de
+PRICEDRG;1;2859;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG14.02A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien von Knochen, Bindegewebe und Weichteilen / A;de
+PRICEDRG;1;2033;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG14.03A;;
+EXTERNALSERVICETEXT;Osteomyelitis und akute Arthritis / A;de
+PRICEDRG;1;10056;18.5;9;;28;;;;;;;;;;
+EXTERNALSERVICE;HDG14.03B;;
+EXTERNALSERVICETEXT;Osteomyelitis und akute Arthritis / B;de
+PRICEDRG;1;6141;10.8;5;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG14.03C;;
+EXTERNALSERVICETEXT;Osteomyelitis und akute Arthritis / C;de
+PRICEDRG;1;4929;9.3;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG14.03D;;
+EXTERNALSERVICETEXT;Osteomyelitis und akute Arthritis / D;de
+PRICEDRG;1;4289;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG14.04A;;
+EXTERNALSERVICETEXT;Chronisch entzündliche und degenerative Erkrankungen am Bewegungsapparat / A;de
+PRICEDRG;1;3831;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG14.04B;;
+EXTERNALSERVICETEXT;Chronisch entzündliche und degenerative Erkrankungen am Bewegungsapparat / B;de
+PRICEDRG;1;2710;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG14.04C;;
+EXTERNALSERVICETEXT;Chronisch entzündliche und degenerative Erkrankungen am Bewegungsapparat / C;de
+PRICEDRG;1;2560;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG14.04D;;
+EXTERNALSERVICETEXT;Chronisch entzündliche und degenerative Erkrankungen am Bewegungsapparat / D;de
+PRICEDRG;1;2056;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG14.05A;;
+EXTERNALSERVICETEXT;Affektionen der Weichteile am Bewegungsapparat / A;de
+PRICEDRG;1;3194;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG14.05B;;
+EXTERNALSERVICETEXT;Affektionen der Weichteile am Bewegungsapparat / B;de
+PRICEDRG;1;3338;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG14.05C;;
+EXTERNALSERVICETEXT;Affektionen der Weichteile am Bewegungsapparat / C;de
+PRICEDRG;1;2471;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG14.06A;;
+EXTERNALSERVICETEXT;Anomalien und Deformitäten des Bewegungsapparates / A;de
+PRICEDRG;1;2346;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG14.06B;;
+EXTERNALSERVICETEXT;Anomalien und Deformitäten des Bewegungsapparates / B;de
+PRICEDRG;1;2300;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG14.07A;;
+EXTERNALSERVICETEXT;Andere Affektionen am Bewegungsapparat / A;de
+PRICEDRG;1;2937;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG14.07B;;
+EXTERNALSERVICETEXT;Andere Affektionen am Bewegungsapparat / B;de
+PRICEDRG;1;2118;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG14.07C;;
+EXTERNALSERVICETEXT;Andere Affektionen am Bewegungsapparat / C;de
+PRICEDRG;1;2483;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG14.08A;;
+EXTERNALSERVICETEXT;Spätfolgen von Verletzungen von Muskeln, Skelett, Bindegewebe, Haut / A;de
+PRICEDRG;1;3879;9.9;5;;15;;;;;;;;;;
+EXTERNALSERVICE;HDG14.08B;;
+EXTERNALSERVICETEXT;Spätfolgen von Verletzungen von Muskeln, Skelett, Bindegewebe, Haut / B;de
+PRICEDRG;1;2865;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG14.08C;;
+EXTERNALSERVICETEXT;Spätfolgen von Verletzungen von Muskeln, Skelett, Bindegewebe, Haut / C;de
+PRICEDRG;1;2997;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG14.08D;;
+EXTERNALSERVICETEXT;Spätfolgen von Verletzungen von Muskeln, Skelett, Bindegewebe, Haut / D;de
+PRICEDRG;1;2194;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG15.01A;;
+EXTERNALSERVICETEXT;Frakturen der oberen Extremität, außer Hand / A;de
+PRICEDRG;1;3559;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG15.01B;;
+EXTERNALSERVICETEXT;Frakturen der oberen Extremität, außer Hand / B;de
+PRICEDRG;1;2570;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG15.01C;;
+EXTERNALSERVICETEXT;Frakturen der oberen Extremität, außer Hand / C;de
+PRICEDRG;1;1809;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG15.02A;;
+EXTERNALSERVICETEXT;Frakturen Hand/Vorfuß / A;de
+PRICEDRG;1;2044;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG15.02B;;
+EXTERNALSERVICETEXT;Frakturen Hand/Vorfuß / B;de
+PRICEDRG;1;1861;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG15.03A;;
+EXTERNALSERVICETEXT;Frakturen der unteren Extremität/Becken, außer Vorfuß / A;de
+PRICEDRG;1;3797;7;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG15.03B;;
+EXTERNALSERVICETEXT;Frakturen der unteren Extremität/Becken, außer Vorfuß / B;de
+PRICEDRG;1;2630;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG15.03C;;
+EXTERNALSERVICETEXT;Frakturen der unteren Extremität/Becken, außer Vorfuß / C;de
+PRICEDRG;1;2035;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG15.04A;;
+EXTERNALSERVICETEXT;Luxationen, Distorsionen, Kontusionen, Quetschungen / A;de
+PRICEDRG;1;2528;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG15.04B;;
+EXTERNALSERVICETEXT;Luxationen, Distorsionen, Kontusionen, Quetschungen / B;de
+PRICEDRG;1;1859;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG15.04C;;
+EXTERNALSERVICETEXT;Luxationen, Distorsionen, Kontusionen, Quetschungen / C;de
+PRICEDRG;1;1571;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG15.05A;;
+EXTERNALSERVICETEXT;Kniegelenkschädigungen / A;de
+PRICEDRG;1;1822;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG15.06A;;
+EXTERNALSERVICETEXT;Hautverletzungen, Verbrennungen Grad I-II / A;de
+PRICEDRG;1;2268;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG15.06B;;
+EXTERNALSERVICETEXT;Hautverletzungen, Verbrennungen Grad I-II / B;de
+PRICEDRG;1;1736;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG15.06C;;
+EXTERNALSERVICETEXT;Hautverletzungen, Verbrennungen Grad I-II / C;de
+PRICEDRG;1;2525;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG15.07A;;
+EXTERNALSERVICETEXT;Verbrennungen großflächig, Grad III-IV / A;de
+PRICEDRG;1;3797;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG15.08A;;
+EXTERNALSERVICETEXT;Traumatische Amputationen / A;de
+PRICEDRG;1;1746;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG16.01A;;
+EXTERNALSERVICETEXT;Komplizierte Infektionen des Verdauungstraktes / A;de
+PRICEDRG;1;4777;8.9;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG16.01B;;
+EXTERNALSERVICETEXT;Komplizierte Infektionen des Verdauungstraktes / B;de
+PRICEDRG;1;2435;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG16.02A;;
+EXTERNALSERVICETEXT;Andere Infektionen des Verdauungstraktes / A;de
+PRICEDRG;1;3024;6;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG16.02B;;
+EXTERNALSERVICETEXT;Andere Infektionen des Verdauungstraktes / B;de
+PRICEDRG;1;2079;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG16.02C;;
+EXTERNALSERVICETEXT;Andere Infektionen des Verdauungstraktes / C;de
+PRICEDRG;1;2570;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG16.02D;;
+EXTERNALSERVICETEXT;Andere Infektionen des Verdauungstraktes / D;de
+PRICEDRG;1;1886;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG16.03A;;
+EXTERNALSERVICETEXT;Bakterielle Zoonosen / A;de
+PRICEDRG;1;4282;8.1;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG16.04A;;
+EXTERNALSERVICETEXT;Andere bakterielle Krankheiten / A;de
+PRICEDRG;1;2260;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG16.04B;;
+EXTERNALSERVICETEXT;Andere bakterielle Krankheiten / B;de
+PRICEDRG;1;4018;7.9;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG16.04C;;
+EXTERNALSERVICETEXT;Andere bakterielle Krankheiten / C;de
+PRICEDRG;1;2528;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG16.05A;;
+EXTERNALSERVICETEXT;Komplizierte bakterielle Infektionen, Sepsis / A;de
+PRICEDRG;1;5611;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG16.05B;;
+EXTERNALSERVICETEXT;Komplizierte bakterielle Infektionen, Sepsis / B;de
+PRICEDRG;1;5341;9.4;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG16.06A;;
+EXTERNALSERVICETEXT;Virusinfektionen / A;de
+PRICEDRG;1;3633;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG16.06B;;
+EXTERNALSERVICETEXT;Virusinfektionen / B;de
+PRICEDRG;1;2449;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG16.06C;;
+EXTERNALSERVICETEXT;Virusinfektionen / C;de
+PRICEDRG;1;2246;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG16.07A;;
+EXTERNALSERVICETEXT;Nichtheimische Infektionen durch Protozoen / A;de
+PRICEDRG;1;2658;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG16.07B;;
+EXTERNALSERVICETEXT;Nichtheimische Infektionen durch Protozoen / B;de
+PRICEDRG;1;5616;10.9;5;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG16.07C;;
+EXTERNALSERVICETEXT;Nichtheimische Infektionen durch Protozoen / C;de
+PRICEDRG;1;4351;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG16.08A;;
+EXTERNALSERVICETEXT;Mykosen / A;de
+PRICEDRG;1;6588;10.8;5;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG16.09A;;
+EXTERNALSERVICETEXT;Andere infektiöse und parasitäre Krankheiten / A;de
+PRICEDRG;1;3614;6.9;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG16.09B;;
+EXTERNALSERVICETEXT;Andere infektiöse und parasitäre Krankheiten / B;de
+PRICEDRG;1;2270;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG16.09C;;
+EXTERNALSERVICETEXT;Andere infektiöse und parasitäre Krankheiten / C;de
+PRICEDRG;1;2606;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG16.10A;;
+EXTERNALSERVICETEXT;Helminthosen / A;de
+PRICEDRG;1;3050;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG16.11A;;
+EXTERNALSERVICETEXT;Befunde und Zustände betreffend Infektionen / A;de
+PRICEDRG;1;4070;6.9;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG16.11B;;
+EXTERNALSERVICETEXT;Befunde und Zustände betreffend Infektionen / B;de
+PRICEDRG;1;2493;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG16.11C;;
+EXTERNALSERVICETEXT;Befunde und Zustände betreffend Infektionen / C;de
+PRICEDRG;1;3261;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG16.12A;;
+EXTERNALSERVICETEXT;AIDS-Erkrankung / A;de
+PRICEDRG;1;15891;26;26;;26;;;;;;;;;;
+EXTERNALSERVICE;HDG16.13A;;
+EXTERNALSERVICETEXT;HIV-Infektion und assoziierte Erkrankungen / A;de
+PRICEDRG;1;5257;10;5;;15;;;;;;;;;;
+EXTERNALSERVICE;HDG17.01A;;
+EXTERNALSERVICETEXT;Akute Leukämie / A;de
+PRICEDRG;1;4900;6.5;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG17.01B;;
+EXTERNALSERVICETEXT;Akute Leukämie / B;de
+PRICEDRG;1;3970;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG17.02A;;
+EXTERNALSERVICETEXT;Hochmaligne Non-Hodgkin Lymphome / A;de
+PRICEDRG;1;3682;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG17.02B;;
+EXTERNALSERVICETEXT;Hochmaligne Non-Hodgkin Lymphome / B;de
+PRICEDRG;1;2994;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG17.03A;;
+EXTERNALSERVICETEXT;Morbus Hodgkin / A;de
+PRICEDRG;1;2567;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG17.04A;;
+EXTERNALSERVICETEXT;Andere hämatologische Neoplasien / A;de
+PRICEDRG;1;7262;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG17.04B;;
+EXTERNALSERVICETEXT;Andere hämatologische Neoplasien / B;de
+PRICEDRG;1;3447;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG17.05A;;
+EXTERNALSERVICETEXT;Mangelanämien / A;de
+PRICEDRG;1;2823;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG17.05B;;
+EXTERNALSERVICETEXT;Mangelanämien / B;de
+PRICEDRG;1;2126;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG17.06A;;
+EXTERNALSERVICETEXT;Andere Erkrankungen des Blutes / A;de
+PRICEDRG;1;5973;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG17.06B;;
+EXTERNALSERVICETEXT;Andere Erkrankungen des Blutes / B;de
+PRICEDRG;1;3321;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG17.06C;;
+EXTERNALSERVICETEXT;Andere Erkrankungen des Blutes / C;de
+PRICEDRG;1;2753;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG17.07A;;
+EXTERNALSERVICETEXT;Aplastische Anämien / A;de
+PRICEDRG;1;3589;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG17.07B;;
+EXTERNALSERVICETEXT;Aplastische Anämien / B;de
+PRICEDRG;1;2974;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG17.08A;;
+EXTERNALSERVICETEXT;Koagulopathien / A;de
+PRICEDRG;1;2758;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG18.01A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien anderer endokriner Drüsen / A;de
+PRICEDRG;1;3110;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG18.01B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien anderer endokriner Drüsen / B;de
+PRICEDRG;1;1866;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG18.02A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien anderer endokriner Drüsen / A;de
+PRICEDRG;1;2496;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG18.03A;;
+EXTERNALSERVICETEXT;Erkrankungen der Schilddrüse und Nebenschilddrüse / A;de
+PRICEDRG;1;3431;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG18.03B;;
+EXTERNALSERVICETEXT;Erkrankungen der Schilddrüse und Nebenschilddrüse / B;de
+PRICEDRG;1;2534;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG18.04A;;
+EXTERNALSERVICETEXT;Diabetisches Koma u. komplizierte Stoffwechselstörungen / A;de
+PRICEDRG;1;6699;10.3;5;;15;;;;;;;;;;
+EXTERNALSERVICE;HDG18.04B;;
+EXTERNALSERVICETEXT;Diabetisches Koma u. komplizierte Stoffwechselstörungen / B;de
+PRICEDRG;1;6670;8.9;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG18.04C;;
+EXTERNALSERVICETEXT;Diabetisches Koma u. komplizierte Stoffwechselstörungen / C;de
+PRICEDRG;1;4554;8.6;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG18.04D;;
+EXTERNALSERVICETEXT;Diabetisches Koma u. komplizierte Stoffwechselstörungen / D;de
+PRICEDRG;1;3064;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG18.05A;;
+EXTERNALSERVICETEXT;Erkrankungen der Bauchspeicheldrüse / A;de
+PRICEDRG;1;4823;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG18.05B;;
+EXTERNALSERVICETEXT;Erkrankungen der Bauchspeicheldrüse / B;de
+PRICEDRG;1;3078;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG18.05C;;
+EXTERNALSERVICETEXT;Erkrankungen der Bauchspeicheldrüse / C;de
+PRICEDRG;1;2618;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG18.06A;;
+EXTERNALSERVICETEXT;Sekretionsstörungen der Hypophyse und Nebenniere / A;de
+PRICEDRG;1;4134;7.6;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG18.06B;;
+EXTERNALSERVICETEXT;Sekretionsstörungen der Hypophyse und Nebenniere / B;de
+PRICEDRG;1;2994;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG18.07A;;
+EXTERNALSERVICETEXT;Funktionsstörungen der Gonaden / A;de
+PRICEDRG;1;1843;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG18.08A;;
+EXTERNALSERVICETEXT;Andere endokrine Störungen / A;de
+PRICEDRG;1;2359;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG18.09A;;
+EXTERNALSERVICETEXT;Mangelerkrankungen und Störungen des Flüssigkeitshaushaltes / A;de
+PRICEDRG;1;2676;4.2;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG18.09B;;
+EXTERNALSERVICETEXT;Mangelerkrankungen und Störungen des Flüssigkeitshaushaltes / B;de
+PRICEDRG;1;3197;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG18.09C;;
+EXTERNALSERVICETEXT;Mangelerkrankungen und Störungen des Flüssigkeitshaushaltes / C;de
+PRICEDRG;1;2080;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG18.10A;;
+EXTERNALSERVICETEXT;Stoffwechselstörungen / A;de
+PRICEDRG;1;2962;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG18.10B;;
+EXTERNALSERVICETEXT;Stoffwechselstörungen / B;de
+PRICEDRG;1;2924;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG18.10C;;
+EXTERNALSERVICETEXT;Stoffwechselstörungen / C;de
+PRICEDRG;1;1799;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.03A;;
+EXTERNALSERVICETEXT;Andere Erkrankungen der Mamma / A;de
+PRICEDRG;1;2543;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.04A;;
+EXTERNALSERVICETEXT;Virale Infektionen der Haut / A;de
+PRICEDRG;1;2110;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.04B;;
+EXTERNALSERVICETEXT;Virale Infektionen der Haut / B;de
+PRICEDRG;1;3608;7.2;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG19.04C;;
+EXTERNALSERVICETEXT;Virale Infektionen der Haut / C;de
+PRICEDRG;1;3217;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG19.05A;;
+EXTERNALSERVICETEXT;Geschlechtskrankheiten / A;de
+PRICEDRG;1;4346;7.1;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG19.06A;;
+EXTERNALSERVICETEXT;Einfache Mykosen / A;de
+PRICEDRG;1;3231;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG19.06B;;
+EXTERNALSERVICETEXT;Einfache Mykosen / B;de
+PRICEDRG;1;2883;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG19.07A;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Haut / A;de
+PRICEDRG;1;4468;8.6;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG19.07B;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Haut / B;de
+PRICEDRG;1;3679;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG19.07C;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Haut / C;de
+PRICEDRG;1;3304;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG19.07D;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Haut / D;de
+PRICEDRG;1;2335;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.07E;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Haut / E;de
+PRICEDRG;1;4105;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG19.07F;;
+EXTERNALSERVICETEXT;Komplizierte Affektionen der Haut / F;de
+PRICEDRG;1;2715;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG19.08A;;
+EXTERNALSERVICETEXT;Einfache Affektionen der Haut / A;de
+PRICEDRG;1;2236;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG19.08B;;
+EXTERNALSERVICETEXT;Einfache Affektionen der Haut / B;de
+PRICEDRG;1;3101;6;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG19.08C;;
+EXTERNALSERVICETEXT;Einfache Affektionen der Haut / C;de
+PRICEDRG;1;2395;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG19.08D;;
+EXTERNALSERVICETEXT;Einfache Affektionen der Haut / D;de
+PRICEDRG;1;1977;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.09A;;
+EXTERNALSERVICETEXT;Kollagenosen und Sarkoidose / A;de
+PRICEDRG;1;2695;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG19.09B;;
+EXTERNALSERVICETEXT;Kollagenosen und Sarkoidose / B;de
+PRICEDRG;1;2919;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.09C;;
+EXTERNALSERVICETEXT;Kollagenosen und Sarkoidose / C;de
+PRICEDRG;1;2881;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG19.10A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Haut / A;de
+PRICEDRG;1;3467;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG19.10B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Haut / B;de
+PRICEDRG;1;2003;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG19.11A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien der Haut / A;de
+PRICEDRG;1;1597;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG19.12A;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Mamma / A;de
+PRICEDRG;1;3708;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG19.12B;;
+EXTERNALSERVICETEXT;Maligne Neoplasien der Mamma / B;de
+PRICEDRG;1;2795;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG19.13A;;
+EXTERNALSERVICETEXT;Benigne Neoplasien der Mamma / A;de
+PRICEDRG;1;1409;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;HDG20.01A;;
+EXTERNALSERVICETEXT;Alzheimersche Krankheit und nicht-vaskuläre Demenzen / A;de
+PRICEDRG;1;3755;6.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG20.01B;;
+EXTERNALSERVICETEXT;Alzheimersche Krankheit und nicht-vaskuläre Demenzen / B;de
+PRICEDRG;1;6442;12.4;6;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG20.01C;;
+EXTERNALSERVICETEXT;Alzheimersche Krankheit und nicht-vaskuläre Demenzen / C;de
+PRICEDRG;1;7578;14.3;7;;19;;;;;;;;;;
+EXTERNALSERVICE;HDG20.02A;;
+EXTERNALSERVICETEXT;Demenzen mit psychiatrischen Syndromen / A;de
+PRICEDRG;1;10371;16.4;8;;21;;;;;;;;;;
+EXTERNALSERVICE;HDG20.02B;;
+EXTERNALSERVICETEXT;Demenzen mit psychiatrischen Syndromen / B;de
+PRICEDRG;1;4994;9.4;5;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG20.03A;;
+EXTERNALSERVICETEXT;Vaskuläre Demenz / A;de
+PRICEDRG;1;6469;13.4;7;;17;;;;;;;;;;
+EXTERNALSERVICE;HDG20.03B;;
+EXTERNALSERVICETEXT;Vaskuläre Demenz / B;de
+PRICEDRG;1;3125;6.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG20.04A;;
+EXTERNALSERVICETEXT;Alkoholentzugssyndrom und -psychosen / A;de
+PRICEDRG;1;1945;4.4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG20.04B;;
+EXTERNALSERVICETEXT;Alkoholentzugssyndrom und -psychosen / B;de
+PRICEDRG;1;2035;3.9;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG20.04C;;
+EXTERNALSERVICETEXT;Alkoholentzugssyndrom und -psychosen / C;de
+PRICEDRG;1;6730;13;7;;17;;;;;;;;;;
+EXTERNALSERVICE;HDG20.04D;;
+EXTERNALSERVICETEXT;Alkoholentzugssyndrom und -psychosen / D;de
+PRICEDRG;1;6074;11.9;6;;15;;;;;;;;;;
+EXTERNALSERVICE;HDG20.04E;;
+EXTERNALSERVICETEXT;Alkoholentzugssyndrom und -psychosen / E;de
+PRICEDRG;1;4225;8.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG20.04F;;
+EXTERNALSERVICETEXT;Alkoholentzugssyndrom und -psychosen / F;de
+PRICEDRG;1;2687;6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG20.06A;;
+EXTERNALSERVICETEXT;Drogenentzugssyndrome und -psychosen / A;de
+PRICEDRG;1;4819;9.9;5;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG20.06B;;
+EXTERNALSERVICETEXT;Drogenentzugssyndrome und -psychosen / B;de
+PRICEDRG;1;1484;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG20.08A;;
+EXTERNALSERVICETEXT;Akute exogene Reaktionstypen/ Psychogene Reaktion / A;de
+PRICEDRG;1;4828;10.3;5;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG20.08B;;
+EXTERNALSERVICETEXT;Akute exogene Reaktionstypen/ Psychogene Reaktion / B;de
+PRICEDRG;1;2796;5.9;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG20.08C;;
+EXTERNALSERVICETEXT;Akute exogene Reaktionstypen/ Psychogene Reaktion / C;de
+PRICEDRG;1;2389;6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG20.08D;;
+EXTERNALSERVICETEXT;Akute exogene Reaktionstypen/ Psychogene Reaktion / D;de
+PRICEDRG;1;1771;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG20.09A;;
+EXTERNALSERVICETEXT;Schizophrene Psychosen / A;de
+PRICEDRG;1;7526;15.3;8;;20;;;;;;;;;;
+EXTERNALSERVICE;HDG20.09B;;
+EXTERNALSERVICETEXT;Schizophrene Psychosen / B;de
+PRICEDRG;1;4216;12;6;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG20.10A;;
+EXTERNALSERVICETEXT;Affektive Psychosen / A;de
+PRICEDRG;1;8396;17.9;9;;23;;;;;;;;;;
+EXTERNALSERVICE;HDG20.10B;;
+EXTERNALSERVICETEXT;Affektive Psychosen / B;de
+PRICEDRG;1;6121;13.8;7;;18;;;;;;;;;;
+EXTERNALSERVICE;HDG20.10C;;
+EXTERNALSERVICETEXT;Affektive Psychosen / C;de
+PRICEDRG;1;5746;12;6;;16;;;;;;;;;;
+EXTERNALSERVICE;HDG20.10D;;
+EXTERNALSERVICETEXT;Affektive Psychosen / D;de
+PRICEDRG;1;2346;5.9;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG20.11A;;
+EXTERNALSERVICETEXT;Psychosen des Kindesalters / A;de
+PRICEDRG;1;6081;10.2;5;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG20.11B;;
+EXTERNALSERVICETEXT;Psychosen des Kindesalters / B;de
+PRICEDRG;1;2532;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12A;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / A;de
+PRICEDRG;1;8884;18.3;9;;24;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12B;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / B;de
+PRICEDRG;1;7021;16.2;8;;21;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12C;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / C;de
+PRICEDRG;1;4388;7.8;4;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12D;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / D;de
+PRICEDRG;1;3579;7.4;4;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12E;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / E;de
+PRICEDRG;1;2234;4.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12F;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / F;de
+PRICEDRG;1;2395;6.6;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12G;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / G;de
+PRICEDRG;1;1924;3.1;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG20.12H;;
+EXTERNALSERVICETEXT;Neurosen/Persönlichkeitsstörungen/Eßstörungen / H;de
+PRICEDRG;1;1690;4.4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG20.13A;;
+EXTERNALSERVICETEXT;Alkoholismus / A;de
+PRICEDRG;1;5085;11;6;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG20.13B;;
+EXTERNALSERVICETEXT;Alkoholismus / B;de
+PRICEDRG;1;2304;7.9;4;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG20.14A;;
+EXTERNALSERVICETEXT;Medikamenten-, Drogenabhängigkeit / A;de
+PRICEDRG;1;6534;14.2;7;;18;;;;;;;;;;
+EXTERNALSERVICE;HDG20.14B;;
+EXTERNALSERVICETEXT;Medikamenten-, Drogenabhängigkeit / B;de
+PRICEDRG;1;3874;8.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;HDG20.14C;;
+EXTERNALSERVICETEXT;Medikamenten-, Drogenabhängigkeit / C;de
+PRICEDRG;1;2863;9.4;5;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG20.14D;;
+EXTERNALSERVICETEXT;Medikamenten-, Drogenabhängigkeit / D;de
+PRICEDRG;1;1852;5.4;3;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG20.15A;;
+EXTERNALSERVICETEXT;Funktionelle Störungen psychischen Ursprungs / A;de
+PRICEDRG;1;7095;16.2;8;;21;;;;;;;;;;
+EXTERNALSERVICE;HDG20.15B;;
+EXTERNALSERVICETEXT;Funktionelle Störungen psychischen Ursprungs / B;de
+PRICEDRG;1;2155;5;3;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG20.15C;;
+EXTERNALSERVICETEXT;Funktionelle Störungen psychischen Ursprungs / C;de
+PRICEDRG;1;2445;3.9;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG20.15D;;
+EXTERNALSERVICETEXT;Funktionelle Störungen psychischen Ursprungs / D;de
+PRICEDRG;1;5566;10.9;5;;14;;;;;;;;;;
+EXTERNALSERVICE;HDG20.15E;;
+EXTERNALSERVICETEXT;Funktionelle Störungen psychischen Ursprungs / E;de
+PRICEDRG;1;3777;7.4;4;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG20.16A;;
+EXTERNALSERVICETEXT;Spezielle emotionale Störungen des Kindes- und Jugendalters / A;de
+PRICEDRG;1;7061;15;8;;20;;;;;;;;;;
+EXTERNALSERVICE;HDG20.16B;;
+EXTERNALSERVICETEXT;Spezielle emotionale Störungen des Kindes- und Jugendalters / B;de
+PRICEDRG;1;2439;4.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG20.17A;;
+EXTERNALSERVICETEXT;Oligophrenien / A;de
+PRICEDRG;1;3917;6.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG20.17B;;
+EXTERNALSERVICETEXT;Oligophrenien / B;de
+PRICEDRG;1;2182;4.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;HDG21.01A;;
+EXTERNALSERVICETEXT;Vergiftungen / A;de
+PRICEDRG;1;3149;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG21.01B;;
+EXTERNALSERVICETEXT;Vergiftungen / B;de
+PRICEDRG;1;1953;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG21.03A;;
+EXTERNALSERVICETEXT;Toxische Wirkungen exogener Noxen / A;de
+PRICEDRG;1;2933;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG21.03B;;
+EXTERNALSERVICETEXT;Toxische Wirkungen exogener Noxen / B;de
+PRICEDRG;1;1997;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG22.01A;;
+EXTERNALSERVICETEXT;Schwerwiegende akute Zustände und Komplikationen / A;de
+PRICEDRG;1;4216;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG22.01B;;
+EXTERNALSERVICETEXT;Schwerwiegende akute Zustände und Komplikationen / B;de
+PRICEDRG;1;3335;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG22.01C;;
+EXTERNALSERVICETEXT;Schwerwiegende akute Zustände und Komplikationen / C;de
+PRICEDRG;1;2977;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;HDG22.01D;;
+EXTERNALSERVICETEXT;Schwerwiegende akute Zustände und Komplikationen / D;de
+PRICEDRG;1;1945;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG22.03A;;
+EXTERNALSERVICETEXT;Tod und Todesursachen / A;de
+PRICEDRG;1;910;1;1;;1;;;;;;;;;;
+EXTERNALSERVICE;HDG22.04A;;
+EXTERNALSERVICETEXT;Komplikationen nach Verletzungen und chirurgischen Eingriffen / A;de
+PRICEDRG;1;4032;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;HDG22.04B;;
+EXTERNALSERVICETEXT;Komplikationen nach Verletzungen und chirurgischen Eingriffen / B;de
+PRICEDRG;1;3314;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG22.04C;;
+EXTERNALSERVICETEXT;Komplikationen nach Verletzungen und chirurgischen Eingriffen / C;de
+PRICEDRG;1;2939;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG22.04D;;
+EXTERNALSERVICETEXT;Komplikationen nach Verletzungen und chirurgischen Eingriffen / D;de
+PRICEDRG;1;1886;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG22.05A;;
+EXTERNALSERVICETEXT;Schädigungen durch äußere Einflüsse / A;de
+PRICEDRG;1;3865;6.9;3;;10;;;;;;;;;;
+EXTERNALSERVICE;HDG22.05B;;
+EXTERNALSERVICETEXT;Schädigungen durch äußere Einflüsse / B;de
+PRICEDRG;1;2470;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG23.02A;;
+EXTERNALSERVICETEXT;Verdacht auf Neoplasie / A;de
+PRICEDRG;1;2895;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG23.02B;;
+EXTERNALSERVICETEXT;Verdacht auf Neoplasie / B;de
+PRICEDRG;1;2248;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG23.03A;;
+EXTERNALSERVICETEXT;Andere Faktoren zur Inanspruchnahme des Gesundheitswesens / A;de
+PRICEDRG;1;2594;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;HDG23.03B;;
+EXTERNALSERVICETEXT;Andere Faktoren zur Inanspruchnahme des Gesundheitswesens / B;de
+PRICEDRG;1;2142;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG24.01A;;
+EXTERNALSERVICETEXT;Chromosomenanomalien / A;de
+PRICEDRG;1;6083;8.5;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG24.01B;;
+EXTERNALSERVICETEXT;Chromosomenanomalien / B;de
+PRICEDRG;1;4937;8.5;4;;13;;;;;;;;;;
+EXTERNALSERVICE;HDG24.02A;;
+EXTERNALSERVICETEXT;Andere kongenitale Anomalien / A;de
+PRICEDRG;1;4362;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;HDG24.02B;;
+EXTERNALSERVICETEXT;Andere kongenitale Anomalien / B;de
+PRICEDRG;1;2297;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;HDG24.02C;;
+EXTERNALSERVICETEXT;Andere kongenitale Anomalien / C;de
+PRICEDRG;1;2715;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG24.03A;;
+EXTERNALSERVICETEXT;Sonstige unspezifische Befunde / A;de
+PRICEDRG;1;1801;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;HDG24.03B;;
+EXTERNALSERVICETEXT;Sonstige unspezifische Befunde / B;de
+PRICEDRG;1;2704;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL01.01A;;
+EXTERNALSERVICETEXT;Eingriffe an der Schädeldecke / A;de
+PRICEDRG;1;15738;21.4;11;;32;;;;;;;;;;
+EXTERNALSERVICE;MEL01.01B;;
+EXTERNALSERVICETEXT;Eingriffe an der Schädeldecke / B;de
+PRICEDRG;1;12162;13.4;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL01.02A;;
+EXTERNALSERVICETEXT;Eingriffe am Gehirnschädel und oberflächliche intrakranielle Eingriffe, stereotaktische Eingriffe / A;de
+PRICEDRG;1;31965;42.6;21;;64;;;;;;;;;;
+EXTERNALSERVICE;MEL01.02B;;
+EXTERNALSERVICETEXT;Eingriffe am Gehirnschädel und oberflächliche intrakranielle Eingriffe, stereotaktische Eingriffe / B;de
+PRICEDRG;1;14604;16.6;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL01.02C;;
+EXTERNALSERVICETEXT;Eingriffe am Gehirnschädel und oberflächliche intrakranielle Eingriffe, stereotaktische Eingriffe / C;de
+PRICEDRG;1;14716;9.4;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL01.02D;;
+EXTERNALSERVICETEXT;Eingriffe am Gehirnschädel und oberflächliche intrakranielle Eingriffe, stereotaktische Eingriffe / D;de
+PRICEDRG;1;7964;9.3;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL01.03A;;
+EXTERNALSERVICETEXT;Tiefe intrakranielle Eingriffe I / A;de
+PRICEDRG;1;12219;12.1;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL01.04A;;
+EXTERNALSERVICETEXT;Tiefe intrakranielle Eingriffe II / A;de
+PRICEDRG;1;14059;14.2;7;;21;;;;;;;;;;
+EXTERNALSERVICE;MEL01.04B;;
+EXTERNALSERVICETEXT;Tiefe intrakranielle Eingriffe II / B;de
+PRICEDRG;1;9029;9.2;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL01.06A;;
+EXTERNALSERVICETEXT;Laminektomien und Bandscheiben-Eingriffe / Eingriffe bei Sakralteratom / A;de
+PRICEDRG;1;5141;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL01.07A;;
+EXTERNALSERVICETEXT;Eingriffe am Rückenmark und seinen Hüllen / A;de
+PRICEDRG;1;10517;11.3;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL01.08A;;
+EXTERNALSERVICETEXT;Funktionelle Eingriffe an Rückenmark, Nerven und vegetativem Nervensystem / Implantation von Pumpensystemen / A;de
+PRICEDRG;1;14908;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL01.08B;;
+EXTERNALSERVICETEXT;Funktionelle Eingriffe an Rückenmark, Nerven und vegetativem Nervensystem / Implantation von Pumpensystemen / B;de
+PRICEDRG;1;3722;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL01.08C;;
+EXTERNALSERVICETEXT;Funktionelle Eingriffe an Rückenmark, Nerven und vegetativem Nervensystem / Implantation von Pumpensystemen / C;de
+PRICEDRG;1;3380;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL01.09A;;
+EXTERNALSERVICETEXT;Eingriffe zur Stabilisierung der Wirbelsäule I / A;de
+PRICEDRG;1;7698;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL01.09B;;
+EXTERNALSERVICETEXT;Eingriffe zur Stabilisierung der Wirbelsäule I / B;de
+PRICEDRG;1;9843;10.7;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL01.09C;;
+EXTERNALSERVICETEXT;Eingriffe zur Stabilisierung der Wirbelsäule I / C;de
+PRICEDRG;1;6743;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL01.10A;;
+EXTERNALSERVICETEXT;Eingriffe zur Stabilisierung der Wirbelsäule II / A;de
+PRICEDRG;1;22350;16.2;8;;24;;;;;;;;;;
+EXTERNALSERVICE;MEL01.10B;;
+EXTERNALSERVICETEXT;Eingriffe zur Stabilisierung der Wirbelsäule II / B;de
+PRICEDRG;1;11789;10.6;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL01.11A;;
+EXTERNALSERVICETEXT;Zervikale Bandscheiben-Operation / A;de
+PRICEDRG;1;6333;6;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL01.12A;;
+EXTERNALSERVICETEXT;Implantation von Elektroden zur Epilepsiediagnostik / A;de
+PRICEDRG;1;14049;15.4;8;;23;;;;;;;;;;
+EXTERNALSERVICE;MEL01.12B;;
+EXTERNALSERVICETEXT;Implantation von Elektroden zur Epilepsiediagnostik / B;de
+PRICEDRG;1;4347;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL01.13A;;
+EXTERNALSERVICETEXT;Implantation von Elektroden zur Hinterstrangstimulation und Stimulation peripherer Nerven / A;de
+PRICEDRG;1;5292;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL01.14A;;
+EXTERNALSERVICETEXT;Implantation von Elektroden zur Tiefenhirnstimulation / A;de
+PRICEDRG;1;15086;10.3;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL01.14B;;
+EXTERNALSERVICETEXT;Implantation von Elektroden zur Tiefenhirnstimulation / B;de
+PRICEDRG;1;13798;12.8;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL01.15A;;
+EXTERNALSERVICETEXT;Implantation eines Impulsgenerators am Nervensystem / A;de
+PRICEDRG;1;29093;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL01.15B;;
+EXTERNALSERVICETEXT;Implantation eines Impulsgenerators am Nervensystem / B;de
+PRICEDRG;1;22492;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL01.15C;;
+EXTERNALSERVICETEXT;Implantation eines Impulsgenerators am Nervensystem / C;de
+PRICEDRG;1;10676;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL01.16A;;
+EXTERNALSERVICETEXT;Implantation eines Systems zur N. Vagusstimulation / A;de
+PRICEDRG;1;16067;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL01.17A;;
+EXTERNALSERVICETEXT;Minimal-invasive Eingriffe im Bereich der Wirbelsäule / A;de
+PRICEDRG;1;5430;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL01.18A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an der Wirbelsäule / A;de
+PRICEDRG;1;52214;13;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL01.18B;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an der Wirbelsäule / B;de
+PRICEDRG;1;30486;11.9;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL01.19A;;
+EXTERNALSERVICETEXT;Teilimplantation eines Impulsgenerators / A;de
+PRICEDRG;1;11837;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL01.20A;;
+EXTERNALSERVICETEXT;Transkranielle Eingriffe / A;de
+PRICEDRG;1;7576;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL02.01A;;
+EXTERNALSERVICETEXT;Eingriffe an den peripheren Nerven / A;de
+PRICEDRG;1;3308;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL02.02A;;
+EXTERNALSERVICETEXT;Funktionell-plastische Eingriffe mit Beteiligung der peripheren Nerven / A;de
+PRICEDRG;1;5597;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL02.03A;;
+EXTERNALSERVICETEXT;Kleine Eingriffe an Bindegewebe, Haut und Weichteilen / A;de
+PRICEDRG;1;3236;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL02.03B;;
+EXTERNALSERVICETEXT;Kleine Eingriffe an Bindegewebe, Haut und Weichteilen / B;de
+PRICEDRG;1;2753;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL02.03C;;
+EXTERNALSERVICETEXT;Kleine Eingriffe an Bindegewebe, Haut und Weichteilen / C;de
+PRICEDRG;1;2891;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL02.04A;;
+EXTERNALSERVICETEXT;Plexuseingriffe / A;de
+PRICEDRG;1;5933;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL03.01A;;
+EXTERNALSERVICETEXT;Osteotomie, Resektion und Osteosynthese am Gesichtsschädel und Kiefer / A;de
+PRICEDRG;1;7207;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL03.01B;;
+EXTERNALSERVICETEXT;Osteotomie, Resektion und Osteosynthese am Gesichtsschädel und Kiefer / B;de
+PRICEDRG;1;5286;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL03.02A;;
+EXTERNALSERVICETEXT;Rekonstruktive Eingriffe an Gesicht, Lippen und Mundhöhle / A;de
+PRICEDRG;1;23177;22.5;11;;34;;;;;;;;;;
+EXTERNALSERVICE;MEL03.02B;;
+EXTERNALSERVICETEXT;Rekonstruktive Eingriffe an Gesicht, Lippen und Mundhöhle / B;de
+PRICEDRG;1;22724;14.9;7;;22;;;;;;;;;;
+EXTERNALSERVICE;MEL03.02C;;
+EXTERNALSERVICETEXT;Rekonstruktive Eingriffe an Gesicht, Lippen und Mundhöhle / C;de
+PRICEDRG;1;5142;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL03.02D;;
+EXTERNALSERVICETEXT;Rekonstruktive Eingriffe an Gesicht, Lippen und Mundhöhle / D;de
+PRICEDRG;1;6107;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL03.02E;;
+EXTERNALSERVICETEXT;Rekonstruktive Eingriffe an Gesicht, Lippen und Mundhöhle / E;de
+PRICEDRG;1;2874;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL03.03A;;
+EXTERNALSERVICETEXT;Eingriff zur Korrektur von Deformitäten an Ober- und Unterkiefer / A;de
+PRICEDRG;1;7403;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL03.04A;;
+EXTERNALSERVICETEXT;Eingriffe zur Korrektur kraniofazialer Deformitäten / A;de
+PRICEDRG;1;11676;8.6;4;;13;;;;;;;;;;
+EXTERNALSERVICE;MEL04.01A;;
+EXTERNALSERVICETEXT;Eingriffe am äußeren Ohr und Mittelohr, Eingriffe zur Versorgung einer Liquorrhoe / A;de
+PRICEDRG;1;6480;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL04.01B;;
+EXTERNALSERVICETEXT;Eingriffe am äußeren Ohr und Mittelohr, Eingriffe zur Versorgung einer Liquorrhoe / B;de
+PRICEDRG;1;3848;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.01C;;
+EXTERNALSERVICETEXT;Eingriffe am äußeren Ohr und Mittelohr, Eingriffe zur Versorgung einer Liquorrhoe / C;de
+PRICEDRG;1;2879;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL04.02A;;
+EXTERNALSERVICETEXT;Eingriffe am intrakraniellen Innenohr / A;de
+PRICEDRG;1;8145;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL04.03A;;
+EXTERNALSERVICETEXT;Eingriffe an der Nase und Nasennebenhöhlen / A;de
+PRICEDRG;1;3864;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.03B;;
+EXTERNALSERVICETEXT;Eingriffe an der Nase und Nasennebenhöhlen / B;de
+PRICEDRG;1;2803;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL04.04A;;
+EXTERNALSERVICETEXT;Tonsillektomie, Adenotomie, Paracentese / A;de
+PRICEDRG;1;3036;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.04B;;
+EXTERNALSERVICETEXT;Tonsillektomie, Adenotomie, Paracentese / B;de
+PRICEDRG;1;2393;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL04.04C;;
+EXTERNALSERVICETEXT;Tonsillektomie, Adenotomie, Paracentese / C;de
+PRICEDRG;1;2432;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL04.05A;;
+EXTERNALSERVICETEXT;Mikrochirurgische und endoskopische Eingriffe an den Nasennebenhöhlen / A;de
+PRICEDRG;1;3104;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.06A;;
+EXTERNALSERVICETEXT;Eingriffe an den Speicheldrüsen / A;de
+PRICEDRG;1;4144;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL04.06B;;
+EXTERNALSERVICETEXT;Eingriffe an den Speicheldrüsen / B;de
+PRICEDRG;1;5099;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL04.07A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Hals und den oberen Atemwegen / A;de
+PRICEDRG;1;20084;23.6;12;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL04.07B;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Hals und den oberen Atemwegen / B;de
+PRICEDRG;1;14610;16.6;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL04.07C;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Hals und den oberen Atemwegen / C;de
+PRICEDRG;1;7384;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL04.07D;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Hals und den oberen Atemwegen / D;de
+PRICEDRG;1;5055;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL04.08A;;
+EXTERNALSERVICETEXT;Eingriffe an den oberen Atemwegen / A;de
+PRICEDRG;1;5781;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL04.08B;;
+EXTERNALSERVICETEXT;Eingriffe an den oberen Atemwegen / B;de
+PRICEDRG;1;2768;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL04.09A;;
+EXTERNALSERVICETEXT;Cochlearimplantat und elektronisches Mittelohrimplantat / A;de
+PRICEDRG;1;25864;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.09B;;
+EXTERNALSERVICETEXT;Cochlearimplantat und elektronisches Mittelohrimplantat / B;de
+PRICEDRG;1;14276;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.10A;;
+EXTERNALSERVICETEXT;Eingriffe an der Schilddrüse und Nebenschilddrüse / A;de
+PRICEDRG;1;4756;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL04.10B;;
+EXTERNALSERVICETEXT;Eingriffe an der Schilddrüse und Nebenschilddrüse / B;de
+PRICEDRG;1;3945;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL05.01A;;
+EXTERNALSERVICETEXT;Eingriffe am Ösophagus, Magen und Zwerchfell / A;de
+PRICEDRG;1;27524;36.8;18;;55;;;;;;;;;;
+EXTERNALSERVICE;MEL05.01B;;
+EXTERNALSERVICETEXT;Eingriffe am Ösophagus, Magen und Zwerchfell / B;de
+PRICEDRG;1;10655;13.2;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL05.01C;;
+EXTERNALSERVICETEXT;Eingriffe am Ösophagus, Magen und Zwerchfell / C;de
+PRICEDRG;1;6575;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL05.01D;;
+EXTERNALSERVICETEXT;Eingriffe am Ösophagus, Magen und Zwerchfell / D;de
+PRICEDRG;1;6169;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL05.01E;;
+EXTERNALSERVICETEXT;Eingriffe am Ösophagus, Magen und Zwerchfell / E;de
+PRICEDRG;1;5934;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL05.01F;;
+EXTERNALSERVICETEXT;Eingriffe am Ösophagus, Magen und Zwerchfell / F;de
+PRICEDRG;1;4957;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL05.02A;;
+EXTERNALSERVICETEXT;Ösophagusresektion / A;de
+PRICEDRG;1;18950;19.6;10;;29;;;;;;;;;;
+EXTERNALSERVICE;MEL05.03A;;
+EXTERNALSERVICETEXT;Magenteilresektion / A;de
+PRICEDRG;1;17993;22.2;11;;33;;;;;;;;;;
+EXTERNALSERVICE;MEL05.03B;;
+EXTERNALSERVICETEXT;Magenteilresektion / B;de
+PRICEDRG;1;13761;15;8;;23;;;;;;;;;;
+EXTERNALSERVICE;MEL05.03C;;
+EXTERNALSERVICETEXT;Magenteilresektion / C;de
+PRICEDRG;1;9416;10.3;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL05.03D;;
+EXTERNALSERVICETEXT;Magenteilresektion / D;de
+PRICEDRG;1;6451;5.8;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL05.04A;;
+EXTERNALSERVICETEXT;Totale und subtotale Gastrektomie / A;de
+PRICEDRG;1;14872;16.4;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL05.04B;;
+EXTERNALSERVICETEXT;Totale und subtotale Gastrektomie / B;de
+PRICEDRG;1;13877;13.7;7;;21;;;;;;;;;;
+EXTERNALSERVICE;MEL05.05A;;
+EXTERNALSERVICETEXT;Cholezystektomie / A;de
+PRICEDRG;1;10869;12.9;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL05.05B;;
+EXTERNALSERVICETEXT;Cholezystektomie / B;de
+PRICEDRG;1;8564;8.6;4;;13;;;;;;;;;;
+EXTERNALSERVICE;MEL05.05C;;
+EXTERNALSERVICETEXT;Cholezystektomie / C;de
+PRICEDRG;1;5250;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL05.05D;;
+EXTERNALSERVICETEXT;Cholezystektomie / D;de
+PRICEDRG;1;4105;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL05.06A;;
+EXTERNALSERVICETEXT;Eingriffe am Gallengangsystem / A;de
+PRICEDRG;1;17771;20.6;10;;31;;;;;;;;;;
+EXTERNALSERVICE;MEL05.06B;;
+EXTERNALSERVICETEXT;Eingriffe am Gallengangsystem / B;de
+PRICEDRG;1;12597;15.3;8;;23;;;;;;;;;;
+EXTERNALSERVICE;MEL05.06C;;
+EXTERNALSERVICETEXT;Eingriffe am Gallengangsystem / C;de
+PRICEDRG;1;11284;12.2;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL05.07A;;
+EXTERNALSERVICETEXT;Eingriffe an Milz, Leber, Duodenum und Pankreas / A;de
+PRICEDRG;1;20090;30.4;15;;46;;;;;;;;;;
+EXTERNALSERVICE;MEL05.07B;;
+EXTERNALSERVICETEXT;Eingriffe an Milz, Leber, Duodenum und Pankreas / B;de
+PRICEDRG;1;13386;14;7;;21;;;;;;;;;;
+EXTERNALSERVICE;MEL05.07C;;
+EXTERNALSERVICETEXT;Eingriffe an Milz, Leber, Duodenum und Pankreas / C;de
+PRICEDRG;1;10370;12.5;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL05.07D;;
+EXTERNALSERVICETEXT;Eingriffe an Milz, Leber, Duodenum und Pankreas / D;de
+PRICEDRG;1;6545;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL05.07E;;
+EXTERNALSERVICETEXT;Eingriffe an Milz, Leber, Duodenum und Pankreas / E;de
+PRICEDRG;1;9672;10.1;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL05.08A;;
+EXTERNALSERVICETEXT;Eingriffe am Pankreas / A;de
+PRICEDRG;1;19085;21;11;;32;;;;;;;;;;
+EXTERNALSERVICE;MEL05.08B;;
+EXTERNALSERVICETEXT;Eingriffe am Pankreas / B;de
+PRICEDRG;1;12947;14.6;7;;22;;;;;;;;;;
+EXTERNALSERVICE;MEL06.01A;;
+EXTERNALSERVICETEXT;Appendektomie / A;de
+PRICEDRG;1;4652;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL06.01B;;
+EXTERNALSERVICETEXT;Appendektomie / B;de
+PRICEDRG;1;4347;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL06.01C;;
+EXTERNALSERVICETEXT;Appendektomie / C;de
+PRICEDRG;1;3699;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL06.02A;;
+EXTERNALSERVICETEXT;Eingriffe an Dünndarm und Dickdarm / A;de
+PRICEDRG;1;24065;30.8;15;;46;;;;;;;;;;
+EXTERNALSERVICE;MEL06.02B;;
+EXTERNALSERVICETEXT;Eingriffe an Dünndarm und Dickdarm / B;de
+PRICEDRG;1;10774;12.6;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL06.02C;;
+EXTERNALSERVICETEXT;Eingriffe an Dünndarm und Dickdarm / C;de
+PRICEDRG;1;30962;42.2;21;;63;;;;;;;;;;
+EXTERNALSERVICE;MEL06.02D;;
+EXTERNALSERVICETEXT;Eingriffe an Dünndarm und Dickdarm / D;de
+PRICEDRG;1;8599;10.6;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL06.03A;;
+EXTERNALSERVICETEXT;Eingriffe an Dickdarm und Rektum / A;de
+PRICEDRG;1;12058;13.4;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL06.03B;;
+EXTERNALSERVICETEXT;Eingriffe an Dickdarm und Rektum / B;de
+PRICEDRG;1;11211;11.4;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL06.03C;;
+EXTERNALSERVICETEXT;Eingriffe an Dickdarm und Rektum / C;de
+PRICEDRG;1;13436;16.8;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL06.03D;;
+EXTERNALSERVICETEXT;Eingriffe an Dickdarm und Rektum / D;de
+PRICEDRG;1;11765;14;7;;21;;;;;;;;;;
+EXTERNALSERVICE;MEL06.04A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Dickdarm und Rektum / A;de
+PRICEDRG;1;17250;19;10;;29;;;;;;;;;;
+EXTERNALSERVICE;MEL06.04B;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Dickdarm und Rektum / B;de
+PRICEDRG;1;15458;16;8;;24;;;;;;;;;;
+EXTERNALSERVICE;MEL06.04C;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Dickdarm und Rektum / C;de
+PRICEDRG;1;12059;12.7;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL06.04D;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Dickdarm und Rektum / D;de
+PRICEDRG;1;10383;10;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL06.05A;;
+EXTERNALSERVICETEXT;Eingriffe an der Bauchwand, Laparotomie / A;de
+PRICEDRG;1;20299;25.1;13;;38;;;;;;;;;;
+EXTERNALSERVICE;MEL06.05B;;
+EXTERNALSERVICETEXT;Eingriffe an der Bauchwand, Laparotomie / B;de
+PRICEDRG;1;13720;10;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL06.05C;;
+EXTERNALSERVICETEXT;Eingriffe an der Bauchwand, Laparotomie / C;de
+PRICEDRG;1;12997;14.4;7;;22;;;;;;;;;;
+EXTERNALSERVICE;MEL06.05D;;
+EXTERNALSERVICETEXT;Eingriffe an der Bauchwand, Laparotomie / D;de
+PRICEDRG;1;14207;20.8;10;;31;;;;;;;;;;
+EXTERNALSERVICE;MEL06.05E;;
+EXTERNALSERVICETEXT;Eingriffe an der Bauchwand, Laparotomie / E;de
+PRICEDRG;1;9057;10.8;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL06.06A;;
+EXTERNALSERVICETEXT;Eingriffe bei Bauchwandhernien, Leistenhernien beim Kind / A;de
+PRICEDRG;1;2791;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL06.06B;;
+EXTERNALSERVICETEXT;Eingriffe bei Bauchwandhernien, Leistenhernien beim Kind / B;de
+PRICEDRG;1;4042;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL06.06C;;
+EXTERNALSERVICETEXT;Eingriffe bei Bauchwandhernien, Leistenhernien beim Kind / C;de
+PRICEDRG;1;3673;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL06.08A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Rektum und Anus / A;de
+PRICEDRG;1;3977;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL06.09A;;
+EXTERNALSERVICETEXT;Eingriffe an Rektum und Anus / A;de
+PRICEDRG;1;3864;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL06.09B;;
+EXTERNALSERVICETEXT;Eingriffe an Rektum und Anus / B;de
+PRICEDRG;1;2674;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL06.11A;;
+EXTERNALSERVICETEXT;Laparoskopie diagnostisch/therapeutisch / A;de
+PRICEDRG;1;5778;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL06.11B;;
+EXTERNALSERVICETEXT;Laparoskopie diagnostisch/therapeutisch / B;de
+PRICEDRG;1;4289;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL07.01A;;
+EXTERNALSERVICETEXT;Anatomische Lungenresektion / A;de
+PRICEDRG;1;11414;9.6;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL07.01B;;
+EXTERNALSERVICETEXT;Anatomische Lungenresektion / B;de
+PRICEDRG;1;7675;7.1;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL07.02A;;
+EXTERNALSERVICETEXT;Einfache thoraxchirurgische Eingriffe / A;de
+PRICEDRG;1;10905;13.2;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL07.02B;;
+EXTERNALSERVICETEXT;Einfache thoraxchirurgische Eingriffe / B;de
+PRICEDRG;1;6562;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL07.03A;;
+EXTERNALSERVICETEXT;Erweiterte anatomische Lungenresektionen / A;de
+PRICEDRG;1;15947;11.9;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL07.04A;;
+EXTERNALSERVICETEXT;Eingriffe an der Thoraxwand / A;de
+PRICEDRG;1;12530;11.9;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL07.04B;;
+EXTERNALSERVICETEXT;Eingriffe an der Thoraxwand / B;de
+PRICEDRG;1;7659;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL07.05A;;
+EXTERNALSERVICETEXT;Implantation eines Zwerchfell-Schrittmachers / A;de
+PRICEDRG;1;30066;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL07.06A;;
+EXTERNALSERVICETEXT;Bronchoskopische Lungenvolumenreduktion / A;de
+PRICEDRG;1;16186;11.5;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL08.01A;;
+EXTERNALSERVICETEXT;Eingriffe am Herzen ohne Herz-Lungen-Maschine / A;de
+PRICEDRG;1;26342;40;20;;60;;;;;;;;;;
+EXTERNALSERVICE;MEL08.01B;;
+EXTERNALSERVICETEXT;Eingriffe am Herzen ohne Herz-Lungen-Maschine / B;de
+PRICEDRG;1;8793;11.6;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL08.02A;;
+EXTERNALSERVICETEXT;Koronare Revaskularisation und andere Eingriffe am Herzen mit HLM / A;de
+PRICEDRG;1;18676;16.7;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL08.02B;;
+EXTERNALSERVICETEXT;Koronare Revaskularisation und andere Eingriffe am Herzen mit HLM / B;de
+PRICEDRG;1;15724;12.3;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL08.02C;;
+EXTERNALSERVICETEXT;Koronare Revaskularisation und andere Eingriffe am Herzen mit HLM / C;de
+PRICEDRG;1;13081;10.8;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL08.02D;;
+EXTERNALSERVICETEXT;Koronare Revaskularisation und andere Eingriffe am Herzen mit HLM / D;de
+PRICEDRG;1;12499;13.6;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL08.03A;;
+EXTERNALSERVICETEXT;Eingriffe an den Herzklappen und Aorta ascendens mit HLM / A;de
+PRICEDRG;1;17767;7.8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL08.03B;;
+EXTERNALSERVICETEXT;Eingriffe an den Herzklappen und Aorta ascendens mit HLM / B;de
+PRICEDRG;1;16590;14.6;7;;22;;;;;;;;;;
+EXTERNALSERVICE;MEL08.03C;;
+EXTERNALSERVICETEXT;Eingriffe an den Herzklappen und Aorta ascendens mit HLM / C;de
+PRICEDRG;1;14530;14.8;7;;22;;;;;;;;;;
+EXTERNALSERVICE;MEL08.05A;;
+EXTERNALSERVICETEXT;Rekonstruktion der Aorta ascendens und des Aortenbogens mit Kreislaufstillstand, Korrektur komplexer Herzfehler / A;de
+PRICEDRG;1;22191;19.6;10;;29;;;;;;;;;;
+EXTERNALSERVICE;MEL08.05B;;
+EXTERNALSERVICETEXT;Rekonstruktion der Aorta ascendens und des Aortenbogens mit Kreislaufstillstand, Korrektur komplexer Herzfehler / B;de
+PRICEDRG;1;22648;20.3;10;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL08.05C;;
+EXTERNALSERVICETEXT;Rekonstruktion der Aorta ascendens und des Aortenbogens mit Kreislaufstillstand, Korrektur komplexer Herzfehler / C;de
+PRICEDRG;1;18438;18;9;;27;;;;;;;;;;
+EXTERNALSERVICE;MEL08.06A;;
+EXTERNALSERVICETEXT;Ventrikelersatz / A;de
+PRICEDRG;1;152840;100;100;;100;;;;;;;;;;
+EXTERNALSERVICE;MEL08.06B;;
+EXTERNALSERVICETEXT;Ventrikelersatz / B;de
+PRICEDRG;1;105822;100;100;;100;;;;;;;;;;
+EXTERNALSERVICE;MEL08.06C;;
+EXTERNALSERVICETEXT;Ventrikelersatz / C;de
+PRICEDRG;1;91577;100;100;;100;;;;;;;;;;
+EXTERNALSERVICE;MEL08.06D;;
+EXTERNALSERVICETEXT;Ventrikelersatz / D;de
+PRICEDRG;1;74728;100;100;;100;;;;;;;;;;
+EXTERNALSERVICE;MEL08.06E;;
+EXTERNALSERVICETEXT;Ventrikelersatz / E;de
+PRICEDRG;1;59508;100;100;;100;;;;;;;;;;
+EXTERNALSERVICE;MEL08.07A;;
+EXTERNALSERVICETEXT;Rekonstruktionen an der thorakalen-thorakoabdominellen Aorta / A;de
+PRICEDRG;1;23048;21;11;;32;;;;;;;;;;
+EXTERNALSERVICE;MEL08.08A;;
+EXTERNALSERVICETEXT;Thorakoskopische Eingriffe / A;de
+PRICEDRG;1;5190;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL08.08B;;
+EXTERNALSERVICETEXT;Thorakoskopische Eingriffe / B;de
+PRICEDRG;1;8309;9.5;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL08.09A;;
+EXTERNALSERVICETEXT;Implantation eines Aortenstents / A;de
+PRICEDRG;1;30849;10.3;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL08.09B;;
+EXTERNALSERVICETEXT;Implantation eines Aortenstents / B;de
+PRICEDRG;1;19090;10;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL08.10A;;
+EXTERNALSERVICETEXT;Implantation eines Systems zur extrakorporalen Membranoxygenierung (ECMO) / A;de
+PRICEDRG;1;45639;65;65;;65;;;;;;;;;;
+EXTERNALSERVICE;MEL08.11A;;
+EXTERNALSERVICETEXT;Implantation eines herzunterstützenden Systems / A;de
+PRICEDRG;1;9260;13.2;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL09.01A;;
+EXTERNALSERVICETEXT;Rekonstruktionen an den peripheren Gefäßen / A;de
+PRICEDRG;1;6591;7;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL09.01B;;
+EXTERNALSERVICETEXT;Rekonstruktionen an den peripheren Gefäßen / B;de
+PRICEDRG;1;14890;16.6;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL09.01C;;
+EXTERNALSERVICETEXT;Rekonstruktionen an den peripheren Gefäßen / C;de
+PRICEDRG;1;11290;12.6;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL09.01D;;
+EXTERNALSERVICETEXT;Rekonstruktionen an den peripheren Gefäßen / D;de
+PRICEDRG;1;12411;14.3;7;;21;;;;;;;;;;
+EXTERNALSERVICE;MEL09.01E;;
+EXTERNALSERVICETEXT;Rekonstruktionen an den peripheren Gefäßen / E;de
+PRICEDRG;1;8561;10.1;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL09.02A;;
+EXTERNALSERVICETEXT;Rekonstruktionen an der abdominellen Aorta und den viszeralen Gefäßen / A;de
+PRICEDRG;1;14656;14.6;7;;22;;;;;;;;;;
+EXTERNALSERVICE;MEL09.02B;;
+EXTERNALSERVICETEXT;Rekonstruktionen an der abdominellen Aorta und den viszeralen Gefäßen / B;de
+PRICEDRG;1;12733;13.8;7;;21;;;;;;;;;;
+EXTERNALSERVICE;MEL09.03A;;
+EXTERNALSERVICETEXT;Eingriffe an den peripheren Gefäßen / A;de
+PRICEDRG;1;9333;10.6;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL09.03B;;
+EXTERNALSERVICETEXT;Eingriffe an den peripheren Gefäßen / B;de
+PRICEDRG;1;3085;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL09.03C;;
+EXTERNALSERVICETEXT;Eingriffe an den peripheren Gefäßen / C;de
+PRICEDRG;1;9016;13;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL09.03D;;
+EXTERNALSERVICETEXT;Eingriffe an den peripheren Gefäßen / D;de
+PRICEDRG;1;7325;10;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL09.04A;;
+EXTERNALSERVICETEXT;Isolierte Organperfusion / A;de
+PRICEDRG;1;3791;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL09.05A;;
+EXTERNALSERVICETEXT;Implantation eines Loop-Recorders / A;de
+PRICEDRG;1;7162;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL10.01A;;
+EXTERNALSERVICETEXT;Implantation eines Schrittmachers / A;de
+PRICEDRG;1;5992;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL10.01B;;
+EXTERNALSERVICETEXT;Implantation eines Schrittmachers / B;de
+PRICEDRG;1;5574;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL10.01C;;
+EXTERNALSERVICETEXT;Implantation eines Schrittmachers / C;de
+PRICEDRG;1;3738;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL10.01D;;
+EXTERNALSERVICETEXT;Implantation eines Schrittmachers / D;de
+PRICEDRG;1;3041;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL10.01E;;
+EXTERNALSERVICETEXT;Implantation eines Schrittmachers / E;de
+PRICEDRG;1;3550;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL10.02A;;
+EXTERNALSERVICETEXT;Implantation eines Defibrillators / A;de
+PRICEDRG;1;25285;7.9;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL10.02B;;
+EXTERNALSERVICETEXT;Implantation eines Defibrillators / B;de
+PRICEDRG;1;13148;7.9;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL10.02C;;
+EXTERNALSERVICETEXT;Implantation eines Defibrillators / C;de
+PRICEDRG;1;10908;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL10.03A;;
+EXTERNALSERVICETEXT;Implantation von Systemen zur kardialen Resynchronisation / A;de
+PRICEDRG;1;9587;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL10.03B;;
+EXTERNALSERVICETEXT;Implantation von Systemen zur kardialen Resynchronisation / B;de
+PRICEDRG;1;5814;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL10.04A;;
+EXTERNALSERVICETEXT;Implantation eines automatischen Kardioverters -Defibrillators mit kardialer Resynchronisationsfunktion / A;de
+PRICEDRG;1;16002;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL10.04B;;
+EXTERNALSERVICETEXT;Implantation eines automatischen Kardioverters -Defibrillators mit kardialer Resynchronisationsfunktion / B;de
+PRICEDRG;1;12421;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL10.05A;;
+EXTERNALSERVICETEXT;Extraktion von Schrittmachersonden / A;de
+PRICEDRG;1;11226;7.2;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL11.01A;;
+EXTERNALSERVICETEXT;Eingriffe an Niere und Harnleiter I / A;de
+PRICEDRG;1;9437;8.8;4;;13;;;;;;;;;;
+EXTERNALSERVICE;MEL11.01B;;
+EXTERNALSERVICETEXT;Eingriffe an Niere und Harnleiter I / B;de
+PRICEDRG;1;8419;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL11.02A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an der Harnblase / A;de
+PRICEDRG;1;17826;18.7;9;;28;;;;;;;;;;
+EXTERNALSERVICE;MEL11.03A;;
+EXTERNALSERVICETEXT;Eingriffe an Niere und Harnleiter II / A;de
+PRICEDRG;1;2674;2.1;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL11.03B;;
+EXTERNALSERVICETEXT;Eingriffe an Niere und Harnleiter II / B;de
+PRICEDRG;1;7964;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL11.04A;;
+EXTERNALSERVICETEXT;Eingriffe an Niere und Harnleiter III / A;de
+PRICEDRG;1;6825;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL11.05A;;
+EXTERNALSERVICETEXT;Eingriffe an Harnblase und Urethra / A;de
+PRICEDRG;1;8213;7.8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL11.05B;;
+EXTERNALSERVICETEXT;Eingriffe an Harnblase und Urethra / B;de
+PRICEDRG;1;6486;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL11.05C;;
+EXTERNALSERVICETEXT;Eingriffe an Harnblase und Urethra / C;de
+PRICEDRG;1;6796;7.1;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL11.05D;;
+EXTERNALSERVICETEXT;Eingriffe an Harnblase und Urethra / D;de
+PRICEDRG;1;5550;5.6;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL11.06A;;
+EXTERNALSERVICETEXT;Funktionseingriffe an Harnblase und Urethra / A;de
+PRICEDRG;1;10350;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL11.07A;;
+EXTERNALSERVICETEXT;Transurethrale Resektion der Harnblase / A;de
+PRICEDRG;1;4113;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL11.07B;;
+EXTERNALSERVICETEXT;Transurethrale Resektion der Harnblase / B;de
+PRICEDRG;1;3303;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL12.01A;;
+EXTERNALSERVICETEXT;Prostatektomie / A;de
+PRICEDRG;1;8938;7.5;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL12.01B;;
+EXTERNALSERVICETEXT;Prostatektomie / B;de
+PRICEDRG;1;8032;8.6;4;;13;;;;;;;;;;
+EXTERNALSERVICE;MEL12.02A;;
+EXTERNALSERVICETEXT;Implantation Penisprothese / A;de
+PRICEDRG;1;11653;6.5;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL12.02B;;
+EXTERNALSERVICETEXT;Implantation Penisprothese / B;de
+PRICEDRG;1;6554;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL12.03A;;
+EXTERNALSERVICETEXT;Transurethrale Resektion der Prostata / A;de
+PRICEDRG;1;5165;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL12.03B;;
+EXTERNALSERVICETEXT;Transurethrale Resektion der Prostata / B;de
+PRICEDRG;1;3460;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL12.03C;;
+EXTERNALSERVICETEXT;Transurethrale Resektion der Prostata / C;de
+PRICEDRG;1;4527;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL12.03D;;
+EXTERNALSERVICETEXT;Transurethrale Resektion der Prostata / D;de
+PRICEDRG;1;4111;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL12.04A;;
+EXTERNALSERVICETEXT;Eingriffe am äußeren männlichen Genitale / A;de
+PRICEDRG;1;5685;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL12.04B;;
+EXTERNALSERVICETEXT;Eingriffe am äußeren männlichen Genitale / B;de
+PRICEDRG;1;2741;2.1;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL12.05A;;
+EXTERNALSERVICETEXT;Einfache Eingriffe am äußeren männlichen Genitale / A;de
+PRICEDRG;1;3772;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL12.05B;;
+EXTERNALSERVICETEXT;Einfache Eingriffe am äußeren männlichen Genitale / B;de
+PRICEDRG;1;3009;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL12.05C;;
+EXTERNALSERVICETEXT;Einfache Eingriffe am äußeren männlichen Genitale / C;de
+PRICEDRG;1;3042;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL13.01A;;
+EXTERNALSERVICETEXT;Komplexe Hysterektomien / intraabdominelle Tumorreduktion / A;de
+PRICEDRG;1;11156;10.1;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL13.01B;;
+EXTERNALSERVICETEXT;Komplexe Hysterektomien / intraabdominelle Tumorreduktion / B;de
+PRICEDRG;1;6922;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL13.02A;;
+EXTERNALSERVICETEXT;Eingriffe am Uterus / A;de
+PRICEDRG;1;5717;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL13.03A;;
+EXTERNALSERVICETEXT;Laparoskopische Eingriffe an den weiblichen Beckenorganen / A;de
+PRICEDRG;1;3687;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL13.03B;;
+EXTERNALSERVICETEXT;Laparoskopische Eingriffe an den weiblichen Beckenorganen / B;de
+PRICEDRG;1;3858;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL13.04A;;
+EXTERNALSERVICETEXT;Eingriffe an den weiblichen Beckenorganen und Beckenboden I / A;de
+PRICEDRG;1;6886;7;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL13.05A;;
+EXTERNALSERVICETEXT;Eingriffe an den weiblichen Beckenorganen und Beckenboden II / A;de
+PRICEDRG;1;5821;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL13.05B;;
+EXTERNALSERVICETEXT;Eingriffe an den weiblichen Beckenorganen und Beckenboden II / B;de
+PRICEDRG;1;4643;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL13.05C;;
+EXTERNALSERVICETEXT;Eingriffe an den weiblichen Beckenorganen und Beckenboden II / C;de
+PRICEDRG;1;4171;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL13.06A;;
+EXTERNALSERVICETEXT;Hysterektomien / A;de
+PRICEDRG;1;5247;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL13.06B;;
+EXTERNALSERVICETEXT;Hysterektomien / B;de
+PRICEDRG;1;7017;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL13.06C;;
+EXTERNALSERVICETEXT;Hysterektomien / C;de
+PRICEDRG;1;5667;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL13.07A;;
+EXTERNALSERVICETEXT;Einfache Eingriffe am Uterus / A;de
+PRICEDRG;1;4605;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL13.07B;;
+EXTERNALSERVICETEXT;Einfache Eingriffe am Uterus / B;de
+PRICEDRG;1;2502;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL13.09A;;
+EXTERNALSERVICETEXT;Entbindung / A;de
+PRICEDRG;1;4654;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL13.09B;;
+EXTERNALSERVICETEXT;Entbindung / B;de
+PRICEDRG;1;3901;4;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL13.09C;;
+EXTERNALSERVICETEXT;Entbindung / C;de
+PRICEDRG;1;3298;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL13.10A;;
+EXTERNALSERVICETEXT;Eingriffe an den Adnexen / A;de
+PRICEDRG;1;7057;6.8;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL13.10B;;
+EXTERNALSERVICETEXT;Eingriffe an den Adnexen / B;de
+PRICEDRG;1;5786;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL13.13A;;
+EXTERNALSERVICETEXT;Fetoskopische Eingriffe / A;de
+PRICEDRG;1;5481;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.01A;;
+EXTERNALSERVICETEXT;Osteosynthesen und Osteotomien an Schulter, Oberarm und Ellbogen / A;de
+PRICEDRG;1;4715;3.8;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL14.01B;;
+EXTERNALSERVICETEXT;Osteosynthesen und Osteotomien an Schulter, Oberarm und Ellbogen / B;de
+PRICEDRG;1;4951;2.2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL14.01C;;
+EXTERNALSERVICETEXT;Osteosynthesen und Osteotomien an Schulter, Oberarm und Ellbogen / C;de
+PRICEDRG;1;7644;8.2;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL14.01D;;
+EXTERNALSERVICETEXT;Osteosynthesen und Osteotomien an Schulter, Oberarm und Ellbogen / D;de
+PRICEDRG;1;5545;4.6;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL14.02A;;
+EXTERNALSERVICETEXT;Eingriffe an Schulter, Oberarm und Ellbogen / A;de
+PRICEDRG;1;5692;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.02B;;
+EXTERNALSERVICETEXT;Eingriffe an Schulter, Oberarm und Ellbogen / B;de
+PRICEDRG;1;3924;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.02C;;
+EXTERNALSERVICETEXT;Eingriffe an Schulter, Oberarm und Ellbogen / C;de
+PRICEDRG;1;3058;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.03A;;
+EXTERNALSERVICETEXT;Eingriffe an Unterarm, Handwurzel und Hand / A;de
+PRICEDRG;1;4804;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL14.03B;;
+EXTERNALSERVICETEXT;Eingriffe an Unterarm, Handwurzel und Hand / B;de
+PRICEDRG;1;3956;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.03C;;
+EXTERNALSERVICETEXT;Eingriffe an Unterarm, Handwurzel und Hand / C;de
+PRICEDRG;1;3278;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.03D;;
+EXTERNALSERVICETEXT;Eingriffe an Unterarm, Handwurzel und Hand / D;de
+PRICEDRG;1;3291;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.04A;;
+EXTERNALSERVICETEXT;Endoprothetik des Schultergelenks / A;de
+PRICEDRG;1;9991;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.04B;;
+EXTERNALSERVICETEXT;Endoprothetik des Schultergelenks / B;de
+PRICEDRG;1;10056;7.3;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.04C;;
+EXTERNALSERVICETEXT;Endoprothetik des Schultergelenks / C;de
+PRICEDRG;1;8823;12.3;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL14.05A;;
+EXTERNALSERVICETEXT;Endoprothetik des Ellbogengelenks / A;de
+PRICEDRG;1;9819;6.5;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL14.05B;;
+EXTERNALSERVICETEXT;Endoprothetik des Ellbogengelenks / B;de
+PRICEDRG;1;8673;6.5;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL14.05C;;
+EXTERNALSERVICETEXT;Endoprothetik des Ellbogengelenks / C;de
+PRICEDRG;1;7919;8.5;4;;13;;;;;;;;;;
+EXTERNALSERVICE;MEL14.06A;;
+EXTERNALSERVICETEXT;Endoprothetik der Hand / A;de
+PRICEDRG;1;3788;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.06B;;
+EXTERNALSERVICETEXT;Endoprothetik der Hand / B;de
+PRICEDRG;1;4553;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.06C;;
+EXTERNALSERVICETEXT;Endoprothetik der Hand / C;de
+PRICEDRG;1;5449;7.8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL14.07A;;
+EXTERNALSERVICETEXT;Teilendoprothetik des Hüftgelenks / A;de
+PRICEDRG;1;10833;12.3;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL14.07B;;
+EXTERNALSERVICETEXT;Teilendoprothetik des Hüftgelenks / B;de
+PRICEDRG;1;10032;12.3;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL14.07C;;
+EXTERNALSERVICETEXT;Teilendoprothetik des Hüftgelenks / C;de
+PRICEDRG;1;14648;22.3;11;;33;;;;;;;;;;
+EXTERNALSERVICE;MEL14.08A;;
+EXTERNALSERVICETEXT;Totalendoprothetik des Hüftgelenks / A;de
+PRICEDRG;1;9688;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.08B;;
+EXTERNALSERVICETEXT;Totalendoprothetik des Hüftgelenks / B;de
+PRICEDRG;1;7804;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.08C;;
+EXTERNALSERVICETEXT;Totalendoprothetik des Hüftgelenks / C;de
+PRICEDRG;1;18893;30.1;15;;45;;;;;;;;;;
+EXTERNALSERVICE;MEL14.09A;;
+EXTERNALSERVICETEXT;Teilendoprothetik des Kniegelenks / A;de
+PRICEDRG;1;7361;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL14.09B;;
+EXTERNALSERVICETEXT;Teilendoprothetik des Kniegelenks / B;de
+PRICEDRG;1;7137;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL14.09C;;
+EXTERNALSERVICETEXT;Teilendoprothetik des Kniegelenks / C;de
+PRICEDRG;1;10796;16.3;8;;24;;;;;;;;;;
+EXTERNALSERVICE;MEL14.10A;;
+EXTERNALSERVICETEXT;Totalendoprothetik des Kniegelenks / A;de
+PRICEDRG;1;12501;7.6;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.10B;;
+EXTERNALSERVICETEXT;Totalendoprothetik des Kniegelenks / B;de
+PRICEDRG;1;8708;7.6;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.10C;;
+EXTERNALSERVICETEXT;Totalendoprothetik des Kniegelenks / C;de
+PRICEDRG;1;12942;18.9;9;;28;;;;;;;;;;
+EXTERNALSERVICE;MEL14.11A;;
+EXTERNALSERVICETEXT;Endoprothetik des Sprunggelenks / A;de
+PRICEDRG;1;8547;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL14.11B;;
+EXTERNALSERVICETEXT;Endoprothetik des Sprunggelenks / B;de
+PRICEDRG;1;9238;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL14.11C;;
+EXTERNALSERVICETEXT;Endoprothetik des Sprunggelenks / C;de
+PRICEDRG;1;9239;11.3;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL14.12A;;
+EXTERNALSERVICETEXT;Wechsel von Prothesenteilen / A;de
+PRICEDRG;1;9664;13.2;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL14.12B;;
+EXTERNALSERVICETEXT;Wechsel von Prothesenteilen / B;de
+PRICEDRG;1;6444;6.9;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL14.13A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Knie und Unterschenkel / A;de
+PRICEDRG;1;5096;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.13B;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Knie und Unterschenkel / B;de
+PRICEDRG;1;9056;11.5;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL14.13C;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe an Knie und Unterschenkel / C;de
+PRICEDRG;1;5936;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL14.14A;;
+EXTERNALSERVICETEXT;Eingriffe an Knie und Unterschenkel / A;de
+PRICEDRG;1;10296;15.8;8;;24;;;;;;;;;;
+EXTERNALSERVICE;MEL14.14B;;
+EXTERNALSERVICETEXT;Eingriffe an Knie und Unterschenkel / B;de
+PRICEDRG;1;4316;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.14C;;
+EXTERNALSERVICETEXT;Eingriffe an Knie und Unterschenkel / C;de
+PRICEDRG;1;6896;9.5;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL14.14D;;
+EXTERNALSERVICETEXT;Eingriffe an Knie und Unterschenkel / D;de
+PRICEDRG;1;4531;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.14E;;
+EXTERNALSERVICETEXT;Eingriffe an Knie und Unterschenkel / E;de
+PRICEDRG;1;4377;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL14.15A;;
+EXTERNALSERVICETEXT;Eingriffe an Fuß, Mittelfuß und Zehen / A;de
+PRICEDRG;1;3031;2.8;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.15B;;
+EXTERNALSERVICETEXT;Eingriffe an Fuß, Mittelfuß und Zehen / B;de
+PRICEDRG;1;4132;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL14.15C;;
+EXTERNALSERVICETEXT;Eingriffe an Fuß, Mittelfuß und Zehen / C;de
+PRICEDRG;1;2754;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.16A;;
+EXTERNALSERVICETEXT;Amputationen / A;de
+PRICEDRG;1;14496;20.9;10;;31;;;;;;;;;;
+EXTERNALSERVICE;MEL14.16B;;
+EXTERNALSERVICETEXT;Amputationen / B;de
+PRICEDRG;1;12964;18.7;9;;28;;;;;;;;;;
+EXTERNALSERVICE;MEL14.16C;;
+EXTERNALSERVICETEXT;Amputationen / C;de
+PRICEDRG;1;11057;18.3;9;;27;;;;;;;;;;
+EXTERNALSERVICE;MEL14.17A;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Beckenring / A;de
+PRICEDRG;1;9839;7.9;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL14.17B;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Beckenring / B;de
+PRICEDRG;1;13502;16.9;8;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL14.17C;;
+EXTERNALSERVICETEXT;Komplexe Eingriffe am Beckenring / C;de
+PRICEDRG;1;12685;17.8;9;;27;;;;;;;;;;
+EXTERNALSERVICE;MEL14.18A;;
+EXTERNALSERVICETEXT;Eingriffe an Hüfte und Oberschenkel / A;de
+PRICEDRG;1;9559;10.7;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL14.18B;;
+EXTERNALSERVICETEXT;Eingriffe an Hüfte und Oberschenkel / B;de
+PRICEDRG;1;8104;10.7;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL14.18C;;
+EXTERNALSERVICETEXT;Eingriffe an Hüfte und Oberschenkel / C;de
+PRICEDRG;1;7014;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL14.18D;;
+EXTERNALSERVICETEXT;Eingriffe an Hüfte und Oberschenkel / D;de
+PRICEDRG;1;5703;7.2;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.19A;;
+EXTERNALSERVICETEXT;Replantationseingriffe / A;de
+PRICEDRG;1;7296;7.5;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.19B;;
+EXTERNALSERVICETEXT;Replantationseingriffe / B;de
+PRICEDRG;1;13342;12.7;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL14.21A;;
+EXTERNALSERVICETEXT;Arthroskopische Eingriffe / A;de
+PRICEDRG;1;12328;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.21B;;
+EXTERNALSERVICETEXT;Arthroskopische Eingriffe / B;de
+PRICEDRG;1;6107;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.21C;;
+EXTERNALSERVICETEXT;Arthroskopische Eingriffe / C;de
+PRICEDRG;1;4931;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.21D;;
+EXTERNALSERVICETEXT;Arthroskopische Eingriffe / D;de
+PRICEDRG;1;3303;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.21E;;
+EXTERNALSERVICETEXT;Arthroskopische Eingriffe / E;de
+PRICEDRG;1;2908;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.22A;;
+EXTERNALSERVICETEXT;Eingriffe an Bewegungsapparat und Haut / A;de
+PRICEDRG;1;8099;9.8;5;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL14.22B;;
+EXTERNALSERVICETEXT;Eingriffe an Bewegungsapparat und Haut / B;de
+PRICEDRG;1;7153;10.9;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL14.22C;;
+EXTERNALSERVICETEXT;Eingriffe an Bewegungsapparat und Haut / C;de
+PRICEDRG;1;4253;3.6;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.22D;;
+EXTERNALSERVICETEXT;Eingriffe an Bewegungsapparat und Haut / D;de
+PRICEDRG;1;3419;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL14.23A;;
+EXTERNALSERVICETEXT;Entfernung von Osteosynthesematerial / A;de
+PRICEDRG;1;4431;6.2;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL14.23B;;
+EXTERNALSERVICETEXT;Entfernung von Osteosynthesematerial / B;de
+PRICEDRG;1;2801;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL14.24A;;
+EXTERNALSERVICETEXT;Komplexe plastische Eingriffe an der Haut/ Lappenchirurgie / A;de
+PRICEDRG;1;17877;18.8;9;;28;;;;;;;;;;
+EXTERNALSERVICE;MEL14.24B;;
+EXTERNALSERVICETEXT;Komplexe plastische Eingriffe an der Haut/ Lappenchirurgie / B;de
+PRICEDRG;1;10237;12.7;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL14.24C;;
+EXTERNALSERVICETEXT;Komplexe plastische Eingriffe an der Haut/ Lappenchirurgie / C;de
+PRICEDRG;1;6043;5.3;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL14.25A;;
+EXTERNALSERVICETEXT;Komplexe orthopädische Eingriffe / A;de
+PRICEDRG;1;21592;8;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL14.25B;;
+EXTERNALSERVICETEXT;Komplexe orthopädische Eingriffe / B;de
+PRICEDRG;1;13212;8.2;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL14.25C;;
+EXTERNALSERVICETEXT;Komplexe orthopädische Eingriffe / C;de
+PRICEDRG;1;4031;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL14.26A;;
+EXTERNALSERVICETEXT;Implantation von Spezialprothesen / A;de
+PRICEDRG;1;19126;15.9;8;;24;;;;;;;;;;
+EXTERNALSERVICE;MEL14.26B;;
+EXTERNALSERVICETEXT;Implantation von Spezialprothesen / B;de
+PRICEDRG;1;14725;11;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL14.27A;;
+EXTERNALSERVICETEXT;Endoprothetik Mittelfuß und Zehen / A;de
+PRICEDRG;1;3782;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.27B;;
+EXTERNALSERVICETEXT;Endoprothetik Mittelfuß und Zehen / B;de
+PRICEDRG;1;3730;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL14.27C;;
+EXTERNALSERVICETEXT;Endoprothetik Mittelfuß und Zehen / C;de
+PRICEDRG;1;4420;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL14.28A;;
+EXTERNALSERVICETEXT;Endoprothetik des Kiefergelenks / A;de
+PRICEDRG;1;14162;7;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.28B;;
+EXTERNALSERVICETEXT;Endoprothetik des Kiefergelenks / B;de
+PRICEDRG;1;14162;7;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL14.28C;;
+EXTERNALSERVICETEXT;Endoprothetik des Kiefergelenks / C;de
+PRICEDRG;1;8302;12;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL15.01A;;
+EXTERNALSERVICETEXT;Plastische Eingriffe am äußeren Auge / A;de
+PRICEDRG;1;2649;2.9;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL15.01B;;
+EXTERNALSERVICETEXT;Plastische Eingriffe am äußeren Auge / B;de
+PRICEDRG;1;1948;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL15.02A;;
+EXTERNALSERVICETEXT;Eingriffe an der Orbita und am Bulbus / A;de
+PRICEDRG;1;5175;5.1;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL15.03A;;
+EXTERNALSERVICETEXT;Schiel-Operationen / A;de
+PRICEDRG;1;2599;2;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL15.04A;;
+EXTERNALSERVICETEXT;Glaukom-Operationen / A;de
+PRICEDRG;1;2758;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL15.04B;;
+EXTERNALSERVICETEXT;Glaukom-Operationen / B;de
+PRICEDRG;1;2236;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL15.05A;;
+EXTERNALSERVICETEXT;Katarakt-Operationen / A;de
+PRICEDRG;1;2009;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL15.06A;;
+EXTERNALSERVICETEXT;Eingriffe an der Hornhaut / A;de
+PRICEDRG;1;5385;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL15.06B;;
+EXTERNALSERVICETEXT;Eingriffe an der Hornhaut / B;de
+PRICEDRG;1;2185;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL15.07A;;
+EXTERNALSERVICETEXT;Eingriffe an der Netzhaut und am Glaskörper / A;de
+PRICEDRG;1;3268;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL15.07B;;
+EXTERNALSERVICETEXT;Eingriffe an der Netzhaut und am Glaskörper / B;de
+PRICEDRG;1;3403;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL15.07C;;
+EXTERNALSERVICETEXT;Eingriffe an der Netzhaut und am Glaskörper / C;de
+PRICEDRG;1;2723;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL16.01A;;
+EXTERNALSERVICETEXT;Resektionen an der Mamma / A;de
+PRICEDRG;1;6274;6.4;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL16.01B;;
+EXTERNALSERVICETEXT;Resektionen an der Mamma / B;de
+PRICEDRG;1;4961;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL16.01C;;
+EXTERNALSERVICETEXT;Resektionen an der Mamma / C;de
+PRICEDRG;1;3630;3.2;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL16.01D;;
+EXTERNALSERVICETEXT;Resektionen an der Mamma / D;de
+PRICEDRG;1;2851;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL16.02A;;
+EXTERNALSERVICETEXT;Plastische Eingriffe an der Mamma / A;de
+PRICEDRG;1;12923;9.6;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL16.02B;;
+EXTERNALSERVICETEXT;Plastische Eingriffe an der Mamma / B;de
+PRICEDRG;1;8249;6.3;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL16.02C;;
+EXTERNALSERVICETEXT;Plastische Eingriffe an der Mamma / C;de
+PRICEDRG;1;5424;4.5;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL17.01A;;
+EXTERNALSERVICETEXT;Lymphadenektomien / A;de
+PRICEDRG;1;6721;8.2;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL17.01B;;
+EXTERNALSERVICETEXT;Lymphadenektomien / B;de
+PRICEDRG;1;4742;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL17.01C;;
+EXTERNALSERVICETEXT;Lymphadenektomien / C;de
+PRICEDRG;1;3540;3.4;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL17.02A;;
+EXTERNALSERVICETEXT;Komplexe Lymphoadenektomien, Entfernung retroperitonealer Raumforderungen / A;de
+PRICEDRG;1;7462;7;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL17.02B;;
+EXTERNALSERVICETEXT;Komplexe Lymphoadenektomien, Entfernung retroperitonealer Raumforderungen / B;de
+PRICEDRG;1;8290;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL17.03A;;
+EXTERNALSERVICETEXT;Rekonstruktive Eingriffe am Lymphsystem / A;de
+PRICEDRG;1;5674;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL18.02A;;
+EXTERNALSERVICETEXT;Implantation der Niere / A;de
+PRICEDRG;1;28083;19.3;10;;29;;;;;;;;;;
+EXTERNALSERVICE;MEL18.02B;;
+EXTERNALSERVICETEXT;Implantation der Niere / B;de
+PRICEDRG;1;19002;19.3;10;;29;;;;;;;;;;
+EXTERNALSERVICE;MEL18.03A;;
+EXTERNALSERVICETEXT;Implantation von Leber/Dünndarm / A;de
+PRICEDRG;1;39202;29.9;15;;45;;;;;;;;;;
+EXTERNALSERVICE;MEL18.03B;;
+EXTERNALSERVICETEXT;Implantation von Leber/Dünndarm / B;de
+PRICEDRG;1;29772;29.9;15;;45;;;;;;;;;;
+EXTERNALSERVICE;MEL18.03C;;
+EXTERNALSERVICETEXT;Implantation von Leber/Dünndarm / C;de
+PRICEDRG;1;27362;29.9;15;;45;;;;;;;;;;
+EXTERNALSERVICE;MEL18.04A;;
+EXTERNALSERVICETEXT;Implantation des Pankreas / A;de
+PRICEDRG;1;24559;24.1;12;;36;;;;;;;;;;
+EXTERNALSERVICE;MEL18.05A;;
+EXTERNALSERVICETEXT;Implantation des Herzens / A;de
+PRICEDRG;1;92571;48.1;24;;72;;;;;;;;;;
+EXTERNALSERVICE;MEL18.05B;;
+EXTERNALSERVICETEXT;Implantation des Herzens / B;de
+PRICEDRG;1;47052;48.1;24;;72;;;;;;;;;;
+EXTERNALSERVICE;MEL18.06A;;
+EXTERNALSERVICETEXT;Implantation der Lunge / A;de
+PRICEDRG;1;73534;33.4;17;;50;;;;;;;;;;
+EXTERNALSERVICE;MEL18.06B;;
+EXTERNALSERVICETEXT;Implantation der Lunge / B;de
+PRICEDRG;1;48626;33.4;17;;50;;;;;;;;;;
+EXTERNALSERVICE;MEL18.07A;;
+EXTERNALSERVICETEXT;Implantation von Herz und Lunge / A;de
+PRICEDRG;1;50511;38.1;19;;57;;;;;;;;;;
+EXTERNALSERVICE;MEL19.01A;;
+EXTERNALSERVICETEXT;Radiochirurgie mit Gammastrahlen / A;de
+PRICEDRG;1;3787;2;2;;2;;;;;;;;;;
+EXTERNALSERVICE;MEL20.01A;;
+EXTERNALSERVICETEXT;Interventionelle Radiologie an den Gefäßen / A;de
+PRICEDRG;1;16579;10.4;5;;16;;;;;;;;;;
+EXTERNALSERVICE;MEL20.01B;;
+EXTERNALSERVICETEXT;Interventionelle Radiologie an den Gefäßen / B;de
+PRICEDRG;1;11632;4.3;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL20.01C;;
+EXTERNALSERVICETEXT;Interventionelle Radiologie an den Gefäßen / C;de
+PRICEDRG;1;10488;9;5;;14;;;;;;;;;;
+EXTERNALSERVICE;MEL20.01D;;
+EXTERNALSERVICETEXT;Interventionelle Radiologie an den Gefäßen / D;de
+PRICEDRG;1;8594;5.7;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL20.01E;;
+EXTERNALSERVICETEXT;Interventionelle Radiologie an den Gefäßen / E;de
+PRICEDRG;1;7298;7.1;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL20.01F;;
+EXTERNALSERVICETEXT;Interventionelle Radiologie an den Gefäßen / F;de
+PRICEDRG;1;6050;4.7;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL20.02A;;
+EXTERNALSERVICETEXT;Radiofrequenztherapie / A;de
+PRICEDRG;1;5996;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL20.02B;;
+EXTERNALSERVICETEXT;Radiofrequenztherapie / B;de
+PRICEDRG;1;5066;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL21.01A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Koronarangiografie / A;de
+PRICEDRG;1;4960;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL21.01B;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Koronarangiografie / B;de
+PRICEDRG;1;3359;5.4;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL21.01C;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Koronarangiografie / C;de
+PRICEDRG;1;3929;4.1;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL21.01D;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Koronarangiografie / D;de
+PRICEDRG;1;2593;3.7;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL21.03A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Alternative Revaskularisationsverfahren / A;de
+PRICEDRG;1;6362;7.1;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL21.03B;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Alternative Revaskularisationsverfahren / B;de
+PRICEDRG;1;5133;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL21.04A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Rhythmologie / A;de
+PRICEDRG;1;9574;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL21.04B;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Rhythmologie / B;de
+PRICEDRG;1;5868;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL21.04C;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Rhythmologie / C;de
+PRICEDRG;1;3828;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL21.05A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Vitientherapie / A;de
+PRICEDRG;1;25040;7.7;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL21.05B;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Vitientherapie / B;de
+PRICEDRG;1;15567;4.4;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL21.05C;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Vitientherapie / C;de
+PRICEDRG;1;7067;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL21.05D;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Vitientherapie / D;de
+PRICEDRG;1;9548;7.7;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL21.05E;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Vitientherapie / E;de
+PRICEDRG;1;6223;5.9;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL21.08A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Thrombusaspiration / A;de
+PRICEDRG;1;4189;6.6;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL21.10A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Distale Protektion / A;de
+PRICEDRG;1;2561;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL21.11A;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Revaskularisation / A;de
+PRICEDRG;1;3651;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL21.11B;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Revaskularisation / B;de
+PRICEDRG;1;3009;4.9;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL21.11C;;
+EXTERNALSERVICETEXT;Interventionelle Kardiologie - Revaskularisation / C;de
+PRICEDRG;1;2424;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL22.01A;;
+EXTERNALSERVICETEXT;Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe A / A;de
+PRICEDRG;1;5778;9;9;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL22.02A;;
+EXTERNALSERVICETEXT;Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe B / A;de
+PRICEDRG;1;6001;9;9;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL22.03A;;
+EXTERNALSERVICETEXT;Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe C / A;de
+PRICEDRG;1;6724;9;9;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL22.04A;;
+EXTERNALSERVICETEXT;Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe D / A;de
+PRICEDRG;1;11993;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.05A;;
+EXTERNALSERVICETEXT;Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe E / A;de
+PRICEDRG;1;25061;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.06A;;
+EXTERNALSERVICETEXT;Chemotherapie bei malignen Erkrankungen d. Leistungsgruppe F / A;de
+PRICEDRG;1;33596;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.08A;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - verwandte Spender / A;de
+PRICEDRG;1;191819;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.08B;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - verwandte Spender / B;de
+PRICEDRG;1;136543;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.08C;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - verwandte Spender / C;de
+PRICEDRG;1;189866;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.08D;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - verwandte Spender / D;de
+PRICEDRG;1;134590;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.09A;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - unverwandte Spender / A;de
+PRICEDRG;1;212243;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.09B;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - unverwandte Spender / B;de
+PRICEDRG;1;153248;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.09C;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - unverwandte Spender / C;de
+PRICEDRG;1;210291;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.09D;;
+EXTERNALSERVICETEXT;Allogene Stammzelltransplantation - unverwandte Spender / D;de
+PRICEDRG;1;151296;90;90;;90;;;;;;;;;;
+EXTERNALSERVICE;MEL22.10A;;
+EXTERNALSERVICETEXT;Autologe Stammzelltransplantation / A;de
+PRICEDRG;1;57595;40;40;;40;;;;;;;;;;
+EXTERNALSERVICE;MEL22.10B;;
+EXTERNALSERVICETEXT;Autologe Stammzelltransplantation / B;de
+PRICEDRG;1;33521;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.11A;;
+EXTERNALSERVICETEXT;Gewinnung von Stammzellen aus Knochenmark/Blut - ohne Purging / A;de
+PRICEDRG;1;10345;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.13A;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - Zytokine / A;de
+PRICEDRG;1;12051;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.13B;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - Zytokine / B;de
+PRICEDRG;1;6775;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.13C;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - Zytokine / C;de
+PRICEDRG;1;12861;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.13D;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - Zytokine / D;de
+PRICEDRG;1;9624;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14A;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / A;de
+PRICEDRG;1;42660;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14B;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / B;de
+PRICEDRG;1;36525;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14C;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / C;de
+PRICEDRG;1;31209;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14D;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / D;de
+PRICEDRG;1;21856;25;25;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14E;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / E;de
+PRICEDRG;1;13870;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14F;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / F;de
+PRICEDRG;1;12531;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14G;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / G;de
+PRICEDRG;1;11473;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.14H;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapie - monoklonale Antikörper / H;de
+PRICEDRG;1;9844;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.16A;;
+EXTERNALSERVICETEXT;Fortsetzung einer Chemotherapie oder Verabreichen nicht kostenrelevanter Zytostatika / A;de
+PRICEDRG;1;9086;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.18A;;
+EXTERNALSERVICETEXT;Zellseperator-Thrombozytenkonzentrat von Einzelspendern / A;de
+PRICEDRG;1;26035;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.19A;;
+EXTERNALSERVICETEXT;Spezifische Gammaglobulin-Verabreichung nach Stammzelltransplantation / A;de
+PRICEDRG;1;55282;70;70;;70;;;;;;;;;;
+EXTERNALSERVICE;MEL22.20A;;
+EXTERNALSERVICETEXT;Gabe von Einzelfaktorkonzentraten bei angeborenen Gerinnungsstörungen und Hemmkörperhämophilie / A;de
+PRICEDRG;1;19686;25;25;;25;;;;;;;;;;
+EXTERNALSERVICE;MEL22.21A;;
+EXTERNALSERVICETEXT;Graft versus Host Erkrankung (GvHD) / A;de
+PRICEDRG;1;72035;60;60;;60;;;;;;;;;;
+EXTERNALSERVICE;MEL22.21B;;
+EXTERNALSERVICETEXT;Graft versus Host Erkrankung (GvHD) / B;de
+PRICEDRG;1;15922;15;15;;15;;;;;;;;;;
+EXTERNALSERVICE;MEL22.22A;;
+EXTERNALSERVICETEXT;Andere spezifische Tumortherapie / A;de
+PRICEDRG;1;15160;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.22B;;
+EXTERNALSERVICETEXT;Andere spezifische Tumortherapie / B;de
+PRICEDRG;1;13549;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.22C;;
+EXTERNALSERVICETEXT;Andere spezifische Tumortherapie / C;de
+PRICEDRG;1;13031;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.23A;;
+EXTERNALSERVICETEXT;Radioaktiv markierte Antikörper / A;de
+PRICEDRG;1;16361;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.23B;;
+EXTERNALSERVICETEXT;Radioaktiv markierte Antikörper / B;de
+PRICEDRG;1;10448;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.24A;;
+EXTERNALSERVICETEXT;Verabreichung von Spenderlymphozyten nach allogener Stammzelltransplantation / A;de
+PRICEDRG;1;31581;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.26A;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapien - Sonstige / A;de
+PRICEDRG;1;87580;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.26B;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapien - Sonstige / B;de
+PRICEDRG;1;17173;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.26C;;
+EXTERNALSERVICETEXT;Andere, zusätzliche oder begleitende onkologische Therapien - Sonstige / C;de
+PRICEDRG;1;13863;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL22.27A;;
+EXTERNALSERVICETEXT;Onkologische Immuntherapie / A;de
+PRICEDRG;1;8983;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.28A;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - Basistherapie / A;de
+PRICEDRG;1;517;1;1;;1;;;;;;;;;;
+EXTERNALSERVICE;MEL22.28B;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - Basistherapie / B;de
+PRICEDRG;1;10085;10;10;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL22.29A;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - spezielle Therapie / A;de
+PRICEDRG;1;42577;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.29B;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - spezielle Therapie / B;de
+PRICEDRG;1;34087;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.29C;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - spezielle Therapie / C;de
+PRICEDRG;1;31457;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.29D;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - spezielle Therapie / D;de
+PRICEDRG;1;30353;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.29E;;
+EXTERNALSERVICETEXT;Pädiatrische onkologische Therapie - spezielle Therapie / E;de
+PRICEDRG;1;29528;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL22.30A;;
+EXTERNALSERVICETEXT;Verabreichung von modifizierten Zellen / A;de
+PRICEDRG;1;457570;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.30B;;
+EXTERNALSERVICETEXT;Verabreichung von modifizierten Zellen / B;de
+PRICEDRG;1;363600;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL22.31A;;
+EXTERNALSERVICETEXT;Lokoregionale Hyperthermie / A;de
+PRICEDRG;1;4218;5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL23.01A;;
+EXTERNALSERVICETEXT;Alkoholentwöhnung im Turnus 6 bis 12 Wochen / A;de
+PRICEDRG;1;23464;84;84;;84;;;;;;;;;;
+EXTERNALSERVICE;MEL23.02A;;
+EXTERNALSERVICETEXT;Drogenentwöhnungen auf Drogenstationen / A;de
+PRICEDRG;1;48557;120;120;;120;;;;;;;;;;
+EXTERNALSERVICE;MEL24.01A;;
+EXTERNALSERVICETEXT;Nierenersatztherapie / A;de
+PRICEDRG;1;3379;5.5;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL24.01B;;
+EXTERNALSERVICETEXT;Nierenersatztherapie / B;de
+PRICEDRG;1;10446;17.2;9;;26;;;;;;;;;;
+EXTERNALSERVICE;MEL24.01C;;
+EXTERNALSERVICETEXT;Nierenersatztherapie / C;de
+PRICEDRG;1;4961;8.3;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL24.02A;;
+EXTERNALSERVICETEXT;Plasmapherese, Plasmafiltration / A;de
+PRICEDRG;1;42368;65;65;;65;;;;;;;;;;
+EXTERNALSERVICE;MEL24.02B;;
+EXTERNALSERVICETEXT;Plasmapherese, Plasmafiltration / B;de
+PRICEDRG;1;22147;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL24.02C;;
+EXTERNALSERVICETEXT;Plasmapherese, Plasmafiltration / C;de
+PRICEDRG;1;18046;30;30;;30;;;;;;;;;;
+EXTERNALSERVICE;MEL24.03A;;
+EXTERNALSERVICETEXT;Adsorptionssystem und Dialyse albumingebundener Substanzen / A;de
+PRICEDRG;1;31118;45;45;;45;;;;;;;;;;
+EXTERNALSERVICE;MEL24.04A;;
+EXTERNALSERVICETEXT;Photopherese / A;de
+PRICEDRG;1;6719;7.4;4;;11;;;;;;;;;;
+EXTERNALSERVICE;MEL25.02A;;
+EXTERNALSERVICETEXT;Brachytherapie / A;de
+PRICEDRG;1;2584;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL25.02B;;
+EXTERNALSERVICETEXT;Brachytherapie / B;de
+PRICEDRG;1;2065;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL25.02C;;
+EXTERNALSERVICETEXT;Brachytherapie / C;de
+PRICEDRG;1;2715;3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL25.04A;;
+EXTERNALSERVICETEXT;Radionuklidtherapie I / A;de
+PRICEDRG;1;5913;3.9;2;;6;;;;;;;;;;
+EXTERNALSERVICE;MEL25.04B;;
+EXTERNALSERVICETEXT;Radionuklidtherapie I / B;de
+PRICEDRG;1;5211;4.8;2;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL25.04C;;
+EXTERNALSERVICETEXT;Radionuklidtherapie I / C;de
+PRICEDRG;1;3452;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL25.05A;;
+EXTERNALSERVICETEXT;Radionuklidtherapie II / A;de
+PRICEDRG;1;20024;3.1;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL25.05B;;
+EXTERNALSERVICETEXT;Radionuklidtherapie II / B;de
+PRICEDRG;1;11676;2.6;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL25.05C;;
+EXTERNALSERVICETEXT;Radionuklidtherapie II / C;de
+PRICEDRG;1;6397;2.5;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL25.05D;;
+EXTERNALSERVICETEXT;Radionuklidtherapie II / D;de
+PRICEDRG;1;3843;2.4;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL25.06A;;
+EXTERNALSERVICETEXT;Implantation von radioaktiven Prostataseeds / A;de
+PRICEDRG;1;6420;2.3;2;;3;;;;;;;;;;
+EXTERNALSERVICE;MEL25.07A;;
+EXTERNALSERVICETEXT;Intraoperative Radiotherapie / A;de
+PRICEDRG;1;6318;3.3;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL25.08A;;
+EXTERNALSERVICETEXT;Konventionelle Teletherapie / A;de
+PRICEDRG;1;7398;11;10;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL25.08B;;
+EXTERNALSERVICETEXT;Konventionelle Teletherapie / B;de
+PRICEDRG;1;4542;7.8;7;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL25.09A;;
+EXTERNALSERVICETEXT;Intensitätsmodulierte Teletherapie und stereotaktische Radiochirurgie / A;de
+PRICEDRG;1;7727;11;10;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL25.09B;;
+EXTERNALSERVICETEXT;Intensitätsmodulierte Teletherapie und stereotaktische Radiochirurgie / B;de
+PRICEDRG;1;3579;6.1;5;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL25.09C;;
+EXTERNALSERVICETEXT;Intensitätsmodulierte Teletherapie und stereotaktische Radiochirurgie / C;de
+PRICEDRG;1;3902;5.8;5;;7;;;;;;;;;;
+EXTERNALSERVICE;MEL25.10A;;
+EXTERNALSERVICETEXT;Ergänzende Verfahren in der Strahlentherapie / A;de
+PRICEDRG;1;168;2;2;;2;;;;;;;;;;
+EXTERNALSERVICE;MEL25.10B;;
+EXTERNALSERVICETEXT;Ergänzende Verfahren in der Strahlentherapie / B;de
+PRICEDRG;1;130;2;2;;2;;;;;;;;;;
+EXTERNALSERVICE;MEL25.10C;;
+EXTERNALSERVICETEXT;Ergänzende Verfahren in der Strahlentherapie / C;de
+PRICEDRG;1;56;2;2;;2;;;;;;;;;;
+EXTERNALSERVICE;MEL25.10D;;
+EXTERNALSERVICETEXT;Ergänzende Verfahren in der Strahlentherapie / D;de
+PRICEDRG;1;4113;2;2;;2;;;;;;;;;;
+EXTERNALSERVICE;MEL26.01A;;
+EXTERNALSERVICETEXT;Systemische Lysetherapie / A;de
+PRICEDRG;1;6763;8.1;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL26.01B;;
+EXTERNALSERVICETEXT;Systemische Lysetherapie / B;de
+PRICEDRG;1;7510;11.6;6;;17;;;;;;;;;;
+EXTERNALSERVICE;MEL26.01C;;
+EXTERNALSERVICETEXT;Systemische Lysetherapie / C;de
+PRICEDRG;1;5279;6.1;3;;9;;;;;;;;;;
+EXTERNALSERVICE;MEL26.02A;;
+EXTERNALSERVICETEXT;Akute Insulttherapie auf Schlaganfalleinheiten (stroke unit) / A;de
+PRICEDRG;1;6440;7.9;4;;12;;;;;;;;;;
+EXTERNALSERVICE;MEL27.01A;;
+EXTERNALSERVICETEXT;Hyperbare Oxygenation / A;de
+PRICEDRG;1;13792;20;20;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL29.01A;;
+EXTERNALSERVICETEXT;Extrakorporale/endoskopische Steinbehandlung / A;de
+PRICEDRG;1;5670;5.2;3;;8;;;;;;;;;;
+EXTERNALSERVICE;MEL29.01B;;
+EXTERNALSERVICETEXT;Extrakorporale/endoskopische Steinbehandlung / B;de
+PRICEDRG;1;3169;2.7;2;;4;;;;;;;;;;
+EXTERNALSERVICE;MEL29.01C;;
+EXTERNALSERVICETEXT;Extrakorporale/endoskopische Steinbehandlung / C;de
+PRICEDRG;1;2580;3.5;2;;5;;;;;;;;;;
+EXTERNALSERVICE;MEL29.02A;;
+EXTERNALSERVICETEXT;Therapeutische ERCP / endoskopische Prothesenimplantation / A;de
+PRICEDRG;1;13045;12.6;6;;19;;;;;;;;;;
+EXTERNALSERVICE;MEL29.02B;;
+EXTERNALSERVICETEXT;Therapeutische ERCP / endoskopische Prothesenimplantation / B;de
+PRICEDRG;1;11769;13;7;;20;;;;;;;;;;
+EXTERNALSERVICE;MEL29.02C;;
+EXTERNALSERVICETEXT;Therapeutische ERCP / endoskopische Prothesenimplantation / C;de
+PRICEDRG;1;9160;11.7;6;;18;;;;;;;;;;
+EXTERNALSERVICE;MEL29.02D;;
+EXTERNALSERVICETEXT;Therapeutische ERCP / endoskopische Prothesenimplantation / D;de
+PRICEDRG;1;7996;8.7;4;;13;;;;;;;;;;
+EXTERNALSERVICE;MEL29.02E;;
+EXTERNALSERVICETEXT;Therapeutische ERCP / endoskopische Prothesenimplantation / E;de
+PRICEDRG;1;5710;6.7;3;;10;;;;;;;;;;
+EXTERNALSERVICE;MEL30.01A;;
+EXTERNALSERVICETEXT;AIDS-Behandlung / A;de
+PRICEDRG;1;26074;35;35;;35;;;;;;;;;;
+EXTERNALSERVICE;MEL32.01A;;
+EXTERNALSERVICETEXT;Behandlung in der PSO im Turnus (Erwachsene) / A;de
+PRICEDRG;1;29757;84;84;;84;;;;;;;;;;
+EXTERNALSERVICE;MEL32.03A;;
+EXTERNALSERVICETEXT;Behandlung in der PSO im Turnus (Kinder und Jugendliche) / A;de
+PRICEDRG;1;60672;84;84;;84;;;;;;;;;;
